@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2002-12-17, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2003-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2002-12-17
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2003-04-06
 
 ## Contents
 
@@ -16,7 +16,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2002-12-17
 - [reg. 6 Earnings period for earnings to be aggregated where the earnings periods for those earnings otherwise would be of different lengths](regulation/6.md)
 - [reg. 7 Treatment of earnings paid otherwise than at regular intervals](regulation/7.md)
 - [reg. 8 Earnings periods for directors](regulation/8.md)
-- [reg. 9 Earnings period for statutory maternity pay and statutory sick pay paid by the Board](regulation/9.md)
+- [reg. 9 Earnings period for statutory maternity pay, statutory paternity pay, statutory adoption pay and statutory sick pay paid by the Board](regulation/9.md)
 - [reg. 10 Earnings limits and thresholds](regulation/10.md)
 - [reg. 11 Prescribed equivalents](regulation/11.md)
 - [reg. 12 Calculation of earnings-related contributions](regulation/12.md)
@@ -28,7 +28,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2002-12-17
 - [reg. 18 Change of earnings period](regulation/18.md)
 - [reg. 19 Holiday payments](regulation/19.md)
 - [reg. 20 Joint employment of husband and wife](regulation/20.md)
-- [reg. 21 Annual maximum](regulation/21.md)
+- [reg. 21 Annual maxima for those with more than one employment](regulation/21.md)
 - [reg. 22 Payment to be treated as earnings](regulation/22.md)
 - [reg. 23 Manner of making sickness payments treated as remuneration](regulation/23.md)
 - [reg. 24 Calculation of earnings for the purposes of earnings-related contributions](regulation/24.md)
@@ -92,7 +92,6 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2002-12-17
 - [reg. 82 Application of the Management Act to penalties for failure to make a return and incorrect returns](regulation/82.md)
 - [reg. 83 Set-off of Class 1A contributions falling to be repaid against earnings-related contributions](regulation/83.md)
 - [reg. 84 Special provisions relating to primary Class 1 contributions](regulation/84.md)
-- [reg. 85 Exception in relation to earnings to which regulation 84 applies](regulation/85.md)
 - [reg. 86 Special provisions relating to culpable employed earners and to secondary contributors or employers exempted by treaty etc., from enforcement of the Act or liability under it](regulation/86.md)
 - [reg. 87 Notification of commencement or cessation of payment of Class 2 or Class 3 contributions](regulation/87.md)
 - [reg. 88 Notification of change of address](regulation/88.md)
@@ -101,7 +100,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2002-12-17
 - [reg. 91 Exception from Class 4 liability of persons over pensionable age and persons not resident in the United Kingdom](regulation/91.md)
 - [reg. 92 Exception of divers and diving supervisors from liability for Class 4 contributions](regulation/92.md)
 - [reg. 93 Exception of persons under the age of 16 from liability for Class 4 contributions](regulation/93.md)
-- [reg. 94 Exception from Class 4 liability by reference to Class 1 contributions paid on earnings chargeable to income tax under Schedule D](regulation/94.md)
+- [reg. 94 Exception from Class 4 liability in respect of earnings from employed earner’s employment chargeable to income tax under Schedule D.](regulation/94.md)
 - [reg. 95 Deferment of Class 4 liability where such liability is in doubt](regulation/95.md)
 - [reg. 96 Application for deferment of Class 4 liability](regulation/96.md)
 - [reg. 97 General conditions for application for, and issue of, certificates of exception and deferment](regulation/97.md)
@@ -138,7 +137,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2002-12-17
 - [reg. 128 Duration of effect of election](regulation/128.md)
 - [reg. 129 Continuation of elections under regulation 91 of the 1975 Regulations](regulation/129.md)
 - [reg. 130 Continuation of elections on widowhood](regulation/130.md)
-- [reg. 131 Reduced rate](regulation/131.md)
+- [reg. 131 Reduced rate of primary Class 1 contributions otherwise payable at the main primary percentage](regulation/131.md)
 - [reg. 132 Class 3 contributions](regulation/132.md)
 - [reg. 133 Certificates of election](regulation/133.md)
 - [reg. 134 Special transitional provisions consequent upon passing of the Social Security Pensions Act 1975](regulation/134.md)
