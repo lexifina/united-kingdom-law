@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 1988-09-05, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1988-09-12, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/1988-09-05
+Source: https://www.legislation.gov.uk/uksi/1987/1967/1988-09-12
 
 ## Contents
 
@@ -84,6 +84,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1988-09-05
 - [reg. 75 Modifications in the calculation of income](regulation/75.md)
 - [reg. 76 Reduction in certain cases](regulation/76.md)
 - [reg. 77 Modification of section 23(5) of the Act](regulation/77.md)
+- [reg. 13A Persons under 18 years](regulation/13A.md)
 - [Sch. 1, para. 1 Lone parents](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2 Single persons looking after foster children](schedule/1/paragraph/2.md)
 - [Sch. 1, para. 3 Persons temporarily looking after another person](schedule/1/paragraph/3.md)
@@ -105,6 +106,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1988-09-05
 - [Sch. 1, para. 19 Persons affected by a trade dispute](schedule/1/paragraph/19.md)
 - [Sch. 1, para. 20 Persons from abroad](schedule/1/paragraph/20.md)
 - [Sch. 1, para. 21 Persons in custody](schedule/1/paragraph/21.md)
+- [Sch. 1, para. 22 Member of couple looking after children while other member temporarily abroad](schedule/1/paragraph/22.md)
 - [Sch. 2, para. 1](schedule/2/paragraph/1.md)
 - [Sch. 2, para. 2](schedule/2/paragraph/2.md)
 - [Sch. 2, para. 3](schedule/2/paragraph/3.md)
@@ -120,6 +122,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1988-09-05
 - [Sch. 2, para. 13 Severe Disability Premium](schedule/2/paragraph/13.md)
 - [Sch. 2, para. 14 Disabled Child Premium](schedule/2/paragraph/14.md)
 - [Sch. 2, para. 16](schedule/2/paragraph/16.md)
+- [Sch. 2, para. 14A Persons in receipt of concessionary payments](schedule/2/paragraph/14A.md)
 - [Sch. 3, para. 1 Eligible Housing Costs](schedule/3/paragraph/1.md)
 - [Sch. 3, para. 2 Basic condition of entitlement to housing costs](schedule/3/paragraph/2.md)
 - [Sch. 3, para. 3 Circumstances in which a person is treated as responsible for housing costs](schedule/3/paragraph/3.md)
@@ -220,6 +223,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1988-09-05
 - [Sch. 9, para. 37](schedule/9/paragraph/37.md)
 - [Sch. 9, para. 38](schedule/9/paragraph/38.md)
 - [Sch. 9, para. 39](schedule/9/paragraph/39.md)
+- [Sch. 9, para. 40](schedule/9/paragraph/40.md)
 - [Sch. 9, para. 4A](schedule/9/paragraph/4A.md)
 - [Sch. 10, para. 1](schedule/10/paragraph/1.md)
 - [Sch. 10, para. 2](schedule/10/paragraph/2.md)
@@ -249,3 +253,16 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1988-09-05
 - [Sch. 10, para. 26](schedule/10/paragraph/26.md)
 - [Sch. 10, para. 27](schedule/10/paragraph/27.md)
 - [Sch. 10, para. 28](schedule/10/paragraph/28.md)
+- [Sch. 10, para. 29](schedule/10/paragraph/29.md)
+- [Sch. 10, para. 30](schedule/10/paragraph/30.md)
+- [Sch. 10, para. 31](schedule/10/paragraph/31.md)
+- [Sch. 1A, para. 1](schedule/1A/paragraph/1.md)
+- [Sch. 1A, para. 2](schedule/1A/paragraph/2.md)
+- [Sch. 1A, para. 3](schedule/1A/paragraph/3.md)
+- [Sch. 1A, para. 4](schedule/1A/paragraph/4.md)
+- [Sch. 1A, para. 5](schedule/1A/paragraph/5.md)
+- [Sch. 1A, para. 6](schedule/1A/paragraph/6.md)
+- [Sch. 1A, para. 7](schedule/1A/paragraph/7.md)
+- [Sch. 1A, para. 8](schedule/1A/paragraph/8.md)
+- [Sch. 1A, para. 9](schedule/1A/paragraph/9.md)
+- [Sch. 1A, para. 10](schedule/1A/paragraph/10.md)
