@@ -2,9 +2,9 @@
 
 S.I. 1998/1870. Made 1998-07-31.
 
-The files here are the text legislation.gov.uk publishes as in force from 2001-12-19, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2002-04-06, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1998/1870/2001-12-19
+Source: https://www.legislation.gov.uk/uksi/1998/1870/2002-04-06
 
 ## Contents
 
