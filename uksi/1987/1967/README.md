@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 1997-12-01, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1998-01-05, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/1997-12-01
+Source: https://www.legislation.gov.uk/uksi/1987/1967/1998-01-05
 
 ## Contents
 
@@ -221,6 +221,8 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1997-12-01
 - [Sch. 9, para. 59](schedule/9/paragraph/59.md)
 - [Sch. 9, para. 60](schedule/9/paragraph/60.md)
 - [Sch. 9, para. 61](schedule/9/paragraph/61.md)
+- [Sch. 9, para. 62](schedule/9/paragraph/62.md)
+- [Sch. 9, para. 63](schedule/9/paragraph/63.md)
 - [Sch. 9, para. 15A](schedule/9/paragraph/15A.md)
 - [Sch. 9, para. 15B](schedule/9/paragraph/15B.md)
 - [Sch. 9, para. 30A](schedule/9/paragraph/30A.md)
@@ -273,6 +275,8 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1997-12-01
 - [Sch. 10, para. 47](schedule/10/paragraph/47.md)
 - [Sch. 10, para. 48](schedule/10/paragraph/48.md)
 - [Sch. 10, para. 49](schedule/10/paragraph/49.md)
+- [Sch. 10, para. 50](schedule/10/paragraph/50.md)
+- [Sch. 10, para. 51](schedule/10/paragraph/51.md)
 - [Sch. 10, para. 23A](schedule/10/paragraph/23A.md)
 - [Sch. 1B, para. 1 Lone parents](schedule/1B/paragraph/1.md)
 - [Sch. 1B, para. 2 Single persons looking after foster children](schedule/1B/paragraph/2.md)
