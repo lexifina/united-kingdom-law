@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 1995-09-04, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1995-10-02, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/1995-09-04
+Source: https://www.legislation.gov.uk/uksi/1987/1967/1995-10-02
 
 ## Contents
 
@@ -137,21 +137,25 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1995-09-04
 - [Sch. 2, para. 14ZA Carer premium](schedule/2/paragraph/14ZA.md)
 - [Sch. 2, para. 2An2](schedule/2/paragraph/2An2.md)
 - [Sch. 2, para. 9A Pensioner premium for persons 75 and over](schedule/2/paragraph/9A.md)
-- [Sch. 3, para. 1 Eligible Housing Costs](schedule/3/paragraph/1.md)
-- [Sch. 3, para. 2 Basic condition of entitlement to housing costs](schedule/3/paragraph/2.md)
-- [Sch. 3, para. 3 Circumstances in which a person is treated as responsible for housing costs](schedule/3/paragraph/3.md)
-- [Sch. 3, para. 4 Circumstances in which a person is or is not to be treated as occupying a dwelling as his home](schedule/3/paragraph/4.md)
-- [Sch. 3, para. 5 Circumstances in which no amount of housing costs may be met](schedule/3/paragraph/5.md)
-- [Sch. 3, para. 6 Apportionment of housing costs](schedule/3/paragraph/6.md)
-- [Sch. 3, para. 7 Interest on loans to acquire an interest in the dwelling occupied as the home](schedule/3/paragraph/7.md)
-- [Sch. 3, para. 8 Interest on loans for repairs and improvements to the dwelling occupied as the home](schedule/3/paragraph/8.md)
-- [Sch. 3, para. 9 Other housing costs](schedule/3/paragraph/9.md)
-- [Sch. 3, para. 10 Restriction on meeting housing costs under this Schedule](schedule/3/paragraph/10.md)
-- [Sch. 3, para. 11 Non-dependant deductions](schedule/3/paragraph/11.md)
-- [Sch. 3, para. 12 Rounding of fractions](schedule/3/paragraph/12.md)
-- [Sch. 3, para. 5A Other Housing Costs which are not met](schedule/3/paragraph/5A.md)
-- [Sch. 3, para. 7A Apportionment of qualifying loans](schedule/3/paragraph/7A.md)
-- [Sch. 3, para. 7B Disabled Persons](schedule/3/paragraph/7B.md)
+- [Sch. 3, para. 1 Housing Costs](schedule/3/paragraph/1.md)
+- [Sch. 3, para. 2 Circumstances in which a person is liable to meet housing costs](schedule/3/paragraph/2.md)
+- [Sch. 3, para. 3 Circumstances in which a person is to be treated as occupying a dwelling as his home](schedule/3/paragraph/3.md)
+- [Sch. 3, para. 4 Housing costs not met](schedule/3/paragraph/4.md)
+- [Sch. 3, para. 5 Apportionment of housing costs](schedule/3/paragraph/5.md)
+- [Sch. 3, para. 6 Existing housing costs](schedule/3/paragraph/6.md)
+- [Sch. 3, para. 7 Transitional Protection](schedule/3/paragraph/7.md)
+- [Sch. 3, para. 8 New housing costs](schedule/3/paragraph/8.md)
+- [Sch. 3, para. 9 General exclusions from paragraphs 6 and 8](schedule/3/paragraph/9.md)
+- [Sch. 3, para. 10 The calculation for loans](schedule/3/paragraph/10.md)
+- [Sch. 3, para. 11 General provisions applying to new and existing housing costs](schedule/3/paragraph/11.md)
+- [Sch. 3, para. 12 The standard rate](schedule/3/paragraph/12.md)
+- [Sch. 3, para. 13 Excessive Housing Costs](schedule/3/paragraph/13.md)
+- [Sch. 3, para. 14 Linking rule](schedule/3/paragraph/14.md)
+- [Sch. 3, para. 15 Loans on residential property](schedule/3/paragraph/15.md)
+- [Sch. 3, para. 16 Loans for repairs and improvements to the dwelling occupied as the home](schedule/3/paragraph/16.md)
+- [Sch. 3, para. 17 Other housing costs](schedule/3/paragraph/17.md)
+- [Sch. 3, para. 18 Non-dependant deductions](schedule/3/paragraph/18.md)
+- [Sch. 3, para. 19 Rounding of fractions](schedule/3/paragraph/19.md)
 - [Sch. 4, para. 1](schedule/4/paragraph/1.md)
 - [Sch. 4, para. 2](schedule/4/paragraph/2.md)
 - [Sch. 4, para. 3](schedule/4/paragraph/3.md)
@@ -200,7 +204,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1995-09-04
 - [Sch. 9, para. 11](schedule/9/paragraph/11.md)
 - [Sch. 9, para. 12](schedule/9/paragraph/12.md)
 - [Sch. 9, para. 13](schedule/9/paragraph/13.md)
-- [Sch. 9, para. 14](schedule/9/paragraph/14.md)
 - [Sch. 9, para. 15](schedule/9/paragraph/15.md)
 - [Sch. 9, para. 16](schedule/9/paragraph/16.md)
 - [Sch. 9, para. 17](schedule/9/paragraph/17.md)
@@ -289,6 +292,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1995-09-04
 - [Sch. 10, para. 43](schedule/10/paragraph/43.md)
 - [Sch. 10, para. 44](schedule/10/paragraph/44.md)
 - [Sch. 10, para. 45](schedule/10/paragraph/45.md)
+- [Sch. 10, para. 23A](schedule/10/paragraph/23A.md)
 - [Sch. 1A, para. 1](schedule/1A/paragraph/1.md)
 - [Sch. 1A, para. 2](schedule/1A/paragraph/2.md)
 - [Sch. 1A, para. 3](schedule/1A/paragraph/3.md)
