@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2004-09-28, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2004-12-08, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2004-09-28
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2004-12-08
 
 ## Contents
 
@@ -472,6 +472,10 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2004-09-28
   - Part 1 Land transaction returns
     - Contents of return
       - [Sch. 10 para. 1](schedule/10/paragraph/1.md)
+    - Declaration by agent
+      - [Sch. 10 para. 1A](schedule/10/paragraph/1A.md)
+    - Declaration by the relevant Official Solicitor
+      - [Sch. 10 para. 1B](schedule/10/paragraph/1B.md)
     - Meaning of filing date and delivery of return
       - [Sch. 10 para. 2](schedule/10/paragraph/2.md)
     - Failure to deliver return: flat-rate penalty
