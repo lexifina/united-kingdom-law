@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2002-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2002-10-08, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2002-04-06
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2002-10-08
 
 ## Contents
 
@@ -38,7 +38,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2002-04-06
 - [reg. 28 Liability for Class 1 contributions in respect of earnings normally paid after pensionable age](regulation/28.md)
 - [reg. 29 Liability for Class 1 contributions of persons over pensionable age](regulation/29.md)
 - [reg. 30 Abnormal pay practices](regulation/30.md)
-- [reg. 31 Practices avoiding or reducing liability](regulation/31.md)
+- [reg. 31 Practices avoiding or reducing liability for contributions](regulation/31.md)
 - [reg. 32 Interpretation for the purposes of this Part](regulation/32.md)
 - [reg. 33 Exception from liability to pay Class 1A contributions in respect of cars made available to members of an employed earner’s family or household in certain circumstances](regulation/33.md)
 - [reg. 34 Class 1A contributions payable where two or more cars are made available concurrently](regulation/34.md)
@@ -165,6 +165,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2002-04-06
 - [reg. 155 Treatment of contribution week falling in two years](regulation/155.md)
 - [reg. 156 Northern Ireland](regulation/156.md)
 - [reg. 157 Revocations](regulation/157.md)
+- [reg. 155A Decisions taken by officers of the Inland Revenue in respect of contributions which are prescribed for the purposes of section 8(1)(m) of the Transfer Act](regulation/155A.md)
 - [reg. 22A Amounts to be treated as earnings in connection with the use of qualifying vehicles other than cycles](regulation/22A.md)
 - [reg. 80A Returns rendered electronically on another’s behalf](regulation/80A.md)
 - [Sch. 2, para. 1 Calculation of earnings](schedule/2/paragraph/1.md)
