@@ -2,9 +2,9 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 1994-09-01, one file per provision. This is the oldest version in this history; later versions follow it.
+The files here are the text legislation.gov.uk publishes as in force from 1994-09-02, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/1994/22/1994-09-01
+Source: https://www.legislation.gov.uk/ukpga/1994/22/1994-09-02
 
 ## Contents
 
@@ -372,5 +372,3 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/1994-09-01
   - Part I Repeals
   - Part II Revocations
 - TABLE OF DERIVATIONS
-  - [Sch. 2 para. 23](schedule/2/paragraph/23.md)
-  - [Sch. 3 para. 21](schedule/3/paragraph/21.md)
