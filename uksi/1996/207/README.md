@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 1999-10-05, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1999-10-18, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/1999-10-05
+Source: https://www.legislation.gov.uk/uksi/1996/207/1999-10-18
 
 ## Contents
 
@@ -39,7 +39,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/1999-10-05
 - [reg. 29 Matters to be taken into account in determining whether a claimant has good cause for failing to provide a signed declaration](regulation/29.md)
 - [reg. 30 Circumstances in which a claimant is to be regarded as having good cause for failing to comply with a notice under regulation 23](regulation/30.md)
 - [reg. 31 Contents of Jobseeker’s Agreement](regulation/31.md)
-- [reg. 32 Back-dating of a Jobseeker’s Agreement by an Adjudication Officer](regulation/32.md)
+- [reg. 32 Back-dating of a Jobseeker’s Agreement ...](regulation/32.md)
 - [reg. 33 Notification of Determinations and Directions under Section 9](regulation/33.md)
 - [reg. 34 Jobseeker’s Agreement treated as having been made](regulation/34.md)
 - [reg. 35 Automatic Back-dating of Jobseeker’s Agreement](regulation/35.md)
@@ -48,11 +48,6 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/1999-10-05
 - [reg. 38 Direction to vary Agreement: time for compliance](regulation/38.md)
 - [reg. 39 Variation of Agreement: matters to be taken into account](regulation/39.md)
 - [reg. 40 Notification of Determinations and Directions under Section 10](regulation/40.md)
-- [reg. 41 Procedure for Reviews](regulation/41.md)
-- [reg. 42 Appeals to Social Security Appeal Tribunal](regulation/42.md)
-- [reg. 43 Direction of Social Security Appeal Tribunal: time limit for compliance](regulation/43.md)
-- [reg. 44 Appeals to the Commissioner](regulation/44.md)
-- [reg. 45 Appropriate person](regulation/45.md)
 - [reg. 46 Waiting Days](regulation/46.md)
 - [reg. 47 Jobseeking Period](regulation/47.md)
 - [reg. 48 Linking Periods](regulation/48.md)
