@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2003-05-21, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2003-12-01, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2003-05-21
+Source: https://www.legislation.gov.uk/uksi/2001/544/2003-12-01
 
 ## Contents
 
@@ -100,6 +100,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2003-05-21
 - [art. 90 Consequential amendments of the Consumer Credit Act 1974](article/90.md)
 - [art. 91 Consequential amendments of subordinate legislation under the Consumer Credit Act 1974](article/91.md)
 - [art. 12A Information society services](article/12A.md)
+- [art. 18A Dealing by a company in its own shares](article/18A.md)
 - [art. 51A Information society services](article/51A.md)
 - [art. 52A Information society services](article/52A.md)
 - [art. 58A Information society services](article/58A.md)
