@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2003-09-17, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2003-10-01, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2003-09-17
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2003-10-01
 
 ## Contents
 
@@ -224,6 +224,8 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2003-09-17
 - [Sch. 3, para. 5 Retraining courses for recipients of jobseeker’s allowance](schedule/3/part/VII/paragraph/5.md)
 - [Sch. 3, para. 6 Payments to Jobmatch participants](schedule/3/part/VII/paragraph/6.md)
 - [Sch. 3, para. 7 Vouchers provided to Jobmatch participants](schedule/3/part/VII/paragraph/7.md)
+- [Sch. 3, para. 8 Employment Retention and Advancement payments](schedule/3/part/VII/paragraph/8.md)
+- [Sch. 3, para. 9 Incapacity Benefit Return to Work Credit payments](schedule/3/part/VII/paragraph/9.md)
 - [Sch. 3, para. 1 Travelling, relocation and incidental expenses disregarded](schedule/3/part/VIII/paragraph/1.md)
 - [Sch. 3, para. 2 Relocation expenses](schedule/3/part/VIII/paragraph/2.md)
 - [Sch. 3, para. 3 Travelling expenses—general](schedule/3/part/VIII/paragraph/3.md)
