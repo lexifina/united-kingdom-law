@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 1997-09-21, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1997-10-06, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/1997-09-21
+Source: https://www.legislation.gov.uk/uksi/1987/1967/1997-10-06
 
 ## Contents
 
@@ -140,8 +140,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1997-09-21
 - [Sch. 4, para. 13 Personal allowances](schedule/4/paragraph/13.md)
 - [Sch. 4, para. 14](schedule/4/paragraph/14.md)
 - [Sch. 4, para. 15](schedule/4/paragraph/15.md)
-- [Sch. 4, para. 16](schedule/4/paragraph/16.md)
-- [Sch. 4, para. 17](schedule/4/paragraph/17.md)
 - [Sch. 4, para. 18](schedule/4/paragraph/18.md)
 - [Sch. 8, para. 1](schedule/8/paragraph/1.md)
 - [Sch. 8, para. 2](schedule/8/paragraph/2.md)

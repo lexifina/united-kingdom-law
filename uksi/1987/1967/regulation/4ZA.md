@@ -3,8 +3,8 @@ title: Income Support (General) Regulations 1987, reg. 4ZA
 heading: Prescribed categories of person
 status: In force
 extent: E+W+S
-version: 1996-10-07
-source: https://www.legislation.gov.uk/uksi/1987/1967/regulation/4ZA/1996-10-07
+version: 1997-10-06
+source: https://www.legislation.gov.uk/uksi/1987/1967/regulation/4ZA/1997-10-06
 ---
 
 # 4ZA Prescribed categories of person
@@ -18,3 +18,5 @@ source: https://www.legislation.gov.uk/uksi/1987/1967/regulation/4ZA/1996-10-07
 - (a) regulation 70(3)(a) applies to him; or
 - (b) paragraph 1, 2, 10, 11, 12, or 18 of Schedule 1B applies to him; or
 - (c) any other paragraph of Schedule 1B applies to him and he has a partner who is also a student, and either he or his partner is treated as responsible for a child or young person, but this provision shall apply only for the period of the summer vacation appropriate to his course.
+
+(4) A person who falls within a prescribed category in Schedule 1B for the purposes of this regulation for any day in a benefit week, shall fall within that category for the whole of that week.
