@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2003-11-27, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2003-12-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2003-11-27
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2003-12-01
 
 ## Contents
 
@@ -87,13 +87,16 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2003-11-27
     - [s. 56 Amount of tax chargeable: rent](section/56.md)
   - Reliefs
     - [s. 57 Disadvantaged areas relief](section/57.md)
+    - [s. 57A Sale and leaseback arrangements](section/57A.md)
     - [s. 58 Relief for certain exchanges of residential property](section/58.md)
+    - [s. 58A Relief for certain acquisitions of residential property](section/58A.md)
     - [s. 59 Relocation relief](section/59.md)
     - [s. 60 Compulsory purchase facilitating development](section/60.md)
     - [s. 61 Compliance with planning obligations](section/61.md)
     - [s. 62 Group relief and reconstruction or acquisition relief](section/62.md)
     - [s. 63 Demutualisation of insurance company](section/63.md)
     - [s. 64 Demutualisation of building society](section/64.md)
+    - [s. 64A Initial transfer of assets to trustees of unit trust scheme](section/64A.md)
     - [s. 65 Incorporation of limited liability partnership](section/65.md)
     - [s. 66 Transfers involving public bodies](section/66.md)
     - [s. 67 Transfer in consequence of reorganisation of parliamentary constituencies](section/67.md)
@@ -112,6 +115,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2003-11-27
     - [s. 79 Registration of land transactions etc](section/79.md)
     - [s. 80 Adjustment where contingency ceases or consideration is ascertained](section/80.md)
     - [s. 81 Further return where relief withdrawn](section/81.md)
+    - [s. 81A Return or further return in consequence of later linked transaction](section/81A.md)
+    - [s. 81B Declaration by person authorised to act on behalf of individual](section/81B.md)
     - [s. 82 Loss or destruction of, or damage to, return etc](section/82.md)
     - [s. 83 Formal requirements as to assessments, penalty determinations etc](section/83.md)
     - [s. 84 Delivery and service of documents](section/84.md)
@@ -155,7 +160,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2003-11-27
     - [s. 117 Meaning of “major interest” in land](section/117.md)
     - [s. 118 Meaning of “market value”](section/118.md)
     - [s. 119 Meaning of “effective date” of a transaction](section/119.md)
-    - [s. 120 Meaning of “lease” and other supplementary provisions](section/120.md)
+    - [s. 120 Further provisions relating to leases](section/120.md)
     - [s. 121 Minor definitions](section/121.md)
     - [s. 122 Index of defined expressions](section/122.md)
   - Final provisions
@@ -387,6 +392,29 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2003-11-27
       - [Sch. 6 para. 11](schedule/6/paragraph/11.md)
     - Rent and annual rent
       - [Sch. 6 para. 12](schedule/6/paragraph/12.md)
+- SCHEDULE 6A Relief for certain acquistions of residential property
+  - Acquisition by house-building company from individual acquiring new dwelling
+    - [Sch. 6A para. 1](schedule/6A/paragraph/1.md)
+  - Acquisition by property trader from individual acquiring new dwelling
+    - [Sch. 6A para. 2](schedule/6A/paragraph/2.md)
+  - Acquisition by property trader from personal representatives
+    - [Sch. 6A para. 3](schedule/6A/paragraph/3.md)
+  - Acquisition by property trader from individual where chain of transactions breaks down
+    - [Sch. 6A para. 4](schedule/6A/paragraph/4.md)
+  - Acquisition by employer in case of relocation of employment
+    - [Sch. 6A para. 5](schedule/6A/paragraph/5.md)
+  - Acquisition by property trader in case of relocation of employment
+    - [Sch. 6A para. 6](schedule/6A/paragraph/6.md)
+  - Meaning of “dwelling”, “new dwelling” and “the permitted area”
+    - [Sch. 6A para. 7](schedule/6A/paragraph/7.md)
+  - Meaning of “property trader” and “principal”
+    - [Sch. 6A para. 8](schedule/6A/paragraph/8.md)
+  - Meaning of “refurbishment” and “the permitted amount”
+    - [Sch. 6A para. 9](schedule/6A/paragraph/9.md)
+  - Connected companies etc.
+    - [Sch. 6A para. 10](schedule/6A/paragraph/10.md)
+  - Withdrawal of relief under this Schedule
+    - [Sch. 6A para. 11](schedule/6A/paragraph/11.md)
 - SCHEDULE 7 Stamp duty land tax: group relief and reconstruction and acquisition reliefs
   - Part 1 Group relief
     - Group relief
@@ -779,6 +807,45 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2003-11-27
     - [Sch. 17 para. 10](schedule/17/paragraph/10.md)
   - Supplementary provisions
     - [Sch. 17 para. 11](schedule/17/paragraph/11.md)
+- SCHEDULE 17A Further provisions relating to leases
+  - Meaning of “lease”
+    - [Sch. 17A para. 1](schedule/17A/paragraph/1.md)
+  - Leases for a fixed term
+    - [Sch. 17A para. 2](schedule/17A/paragraph/2.md)
+  - Leases that continue after a fixed term
+    - [Sch. 17A para. 3](schedule/17A/paragraph/3.md)
+  - Treatment of leases for indefinite term
+    - [Sch. 17A para. 4](schedule/17A/paragraph/4.md)
+  - Treatment of successive linked leases
+    - [Sch. 17A para. 5](schedule/17A/paragraph/5.md)
+  - Rent
+    - [Sch. 17A para. 6](schedule/17A/paragraph/6.md)
+  - Variable or uncertain rent
+    - [Sch. 17A para. 7](schedule/17A/paragraph/7.md)
+  - Adjustment where rent ceases to be uncertain
+    - [Sch. 17A para. 8](schedule/17A/paragraph/8.md)
+  - Rent for overlap period in case of grant of further lease
+    - [Sch. 17A para. 9](schedule/17A/paragraph/9.md)
+  - Tenants’ obligations etc. that do not count as chargeable consideration
+    - [Sch. 17A para. 10](schedule/17A/paragraph/10.md)
+  - Cases where assignment of lease treated as grant of lease
+    - [Sch. 17A para. 11](schedule/17A/paragraph/11.md)
+  - Assignment of lease: responsibility of assignee for returns etc.
+    - [Sch. 17A para. 12](schedule/17A/paragraph/12.md)
+  - Increase of rent treated as grant of new lease: variation of lease
+    - [Sch. 17A para. 13](schedule/17A/paragraph/13.md)
+  - Increase of rent treated as grant of new lease: abnormal increase after fifth year
+    - [Sch. 17A para. 14](schedule/17A/paragraph/14.md)
+  - Increase of rent after fifth year: whether regarded as abnormal
+    - [Sch. 17A para. 15](schedule/17A/paragraph/15.md)
+  - Surrender of existing lease in return for new lease
+    - [Sch. 17A para. 16](schedule/17A/paragraph/16.md)
+  - Assignment of lease: assumption of obligations by assignee
+    - [Sch. 17A para. 17](schedule/17A/paragraph/17.md)
+  - Reverse premium
+    - [Sch. 17A para. 18](schedule/17A/paragraph/18.md)
+  - Provisions relating to leases in Scotland
+    - [Sch. 17A para. 19](schedule/17A/paragraph/19.md)
 - SCHEDULE 18 Stamp duty land tax: consequential amendments
   - Provisional Collection of Taxes Act 1968
     - [Sch. 18 para. 1](schedule/18/paragraph/1.md)
@@ -801,13 +868,19 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2003-11-27
     - [Sch. 19 para. 3](schedule/19/paragraph/3.md)
   - Contract substantially performed before implementation date
     - [Sch. 19 para. 4](schedule/19/paragraph/4.md)
+  - Contracts substantially performed after implementation date
+    - [Sch. 19 para. 4A](schedule/19/paragraph/4A.md)
+  - Application of provisions in case of transfer of rights
+    - [Sch. 19 para. 4B](schedule/19/paragraph/4B.md)
   - Credit for ad valorem stamp duty paid
     - [Sch. 19 para. 5](schedule/19/paragraph/5.md)
   - Effect for stamp duty purposes of stamp duty land tax being paid or chargeable
     - [Sch. 19 para. 6](schedule/19/paragraph/6.md)
   - Earlier related transactions under stamp duty
     - [Sch. 19 para. 7](schedule/19/paragraph/7.md)
-  - Time for stamping agreement for lease: lease subject to stamp duty land tax
+  - Stamping of contract where transaction on completion subject to stamp duty land tax
+    - [Sch. 19 para. 7A](schedule/19/paragraph/7A.md)
+  - Stamping of agreement for lease where grant of lease subject to stamp duty land tax
     - [Sch. 19 para. 8](schedule/19/paragraph/8.md)
   - Exercise of option or right of pre-emption acquired before implementation date
     - [Sch. 19 para. 9](schedule/19/paragraph/9.md)
