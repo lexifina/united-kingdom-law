@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the instrument as made. This is the oldest version in this history; later versions follow it.
+The files here are the text legislation.gov.uk publishes as in force from 2001-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/made
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2001-04-06
 
 ## Contents
 
@@ -61,7 +61,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/made
 - [reg. 51 Disposal of contributions not properly paid](regulation/51.md)
 - [reg. 52 Return of contributions](regulation/52.md)
 - [reg. 53 Return of contributions: further provisions](regulation/53.md)
-- [reg. 54 Return of Class 1 contributions paid at the non-contracted-out rate instead of at the contracted-out rate](regulation/54.md)
+- [reg. 54 Return of Class 1 contributions paid at the non-contracted out rate instead of at the contracted-out rate](regulation/54.md)
 - [reg. 55 Repayment of Class 1A contributions](regulation/55.md)
 - [reg. 56 Return of precluded Class 3 contributions](regulation/56.md)
 - [reg. 57 Calculation of return of contributions](regulation/57.md)
@@ -80,7 +80,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/made
 - [reg. 70 Payment of Class 1A contributions](regulation/70.md)
 - [reg. 71 Due date for payment of a Class 1A contribution](regulation/71.md)
 - [reg. 72 Provisions relating to a Class 1A contribution due on succession to business](regulation/72.md)
-- [reg. 73 Provisions relating to a Class 1A contribution due on cessation of business](regulation/73.md)
+- [reg. 73 Provisions relating to Class 1A contribution due on cessation of business](regulation/73.md)
 - [reg. 74 Employer failing to pay a Class 1A contribution](regulation/74.md)
 - [reg. 75 Specified amount of a Class 1A contribution](regulation/75.md)
 - [reg. 76 Interest on an overdue Class 1A contribution](regulation/76.md)
@@ -159,9 +159,9 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/made
 - [reg. 149 Interpretation](regulation/149.md)
 - [reg. 150 Certain volunteer development workers to be self-employed earners](regulation/150.md)
 - [reg. 151 Option to pay Class 2 contributions](regulation/151.md)
-- [reg. 152 Special provisions as to residence, rate, annual maximum and method of payment](regulation/152.md)
+- [reg. 152 Special provision as to residence, rate, annual maximum and method of payment](regulation/152.md)
 - [reg. 153 Late paid contributions](regulation/153.md)
-- [reg. 154 Modifications of the Act and these Regulations](regulation/154.md)
+- [reg. 154 Modification of the Act and these Regulations](regulation/154.md)
 - [reg. 155 Treatment of contribution week falling in two years](regulation/155.md)
 - [reg. 156 Northern Ireland](regulation/156.md)
 - [reg. 157 Revocations](regulation/157.md)
@@ -180,9 +180,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/made
 - [Sch. 2, para. 13 Apportionment of a payment from a retirement benefits scheme for the benefit of two or more people](schedule/2/paragraph/13.md)
 - [Sch. 2, para. 14 Valuation of non-cash vouchers](schedule/2/paragraph/14.md)
 - [Sch. 2, para. 15 Apportionment of earnings comprised in a cash or non-cash voucher provided for benefit of two or more employed earners](schedule/2/paragraph/15.md)
-- [Sch. 3, para. 15 Assignment or release of option](schedule/3/paragraph/15.md)
-- [Sch. 3, para. 16 Exercise, assignment or release of options acquired before 6th April 1999](schedule/3/paragraph/16.md)
-- [Sch. 3, para. 1 Introduction](schedule/3/part/I/paragraph/1.md)
+- [Sch. 3, para. 1](schedule/3/part/I/paragraph/1.md)
 - [Sch. 3, para. 2 Interpretation](schedule/3/part/I/paragraph/2.md)
 - [Sch. 3, para. 1 Certain payments in kind to be disregarded](schedule/3/part/II/paragraph/1.md)
 - [Sch. 3, para. 2 Payments by way of assets not to be disregarded](schedule/3/part/II/paragraph/2.md)
@@ -215,6 +213,8 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/made
 - [Sch. 3, para. 12 Convertible shares: gains from the exercise etc. of share options](schedule/3/part/IX/paragraph/12.md)
 - [Sch. 3, para. 13 Share option gains by directors and employees](schedule/3/part/IX/paragraph/13.md)
 - [Sch. 3, para. 14 Shares acquired under options granted before 9th April 1998](schedule/3/part/IX/paragraph/14.md)
+- [Sch. 3, para. 15 Assignment or release of option](schedule/3/part/IX/paragraph/15.md)
+- [Sch. 3, para. 16 Exercise, assignment or release of options acquired before 6th April 1999](schedule/3/part/IX/paragraph/16.md)
 - [Sch. 3, para. 1](schedule/3/part/V/paragraph/1.md)
 - [Sch. 3, para. 2](schedule/3/part/V/paragraph/2.md)
 - [Sch. 3, para. 3](schedule/3/part/V/paragraph/3.md)
