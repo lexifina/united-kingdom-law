@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2004-09-01, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2004-10-04, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2004-09-01
+Source: https://www.legislation.gov.uk/uksi/1996/207/2004-10-04
 
 ## Contents
 
@@ -202,6 +202,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2004-09-01
 - [reg. 3F Transitional case couples: prescribed circumstances and period for the purposes of paragraph 8A(2) of Schedule 1](regulation/3F.md)
 - [reg. 3G Supply of information](regulation/3G.md)
 - [reg. 47A Jobseeking periods: periods of interruption of employment](regulation/47A.md)
+- [reg. 55A Periods of sickness and persons receiving treatment outside Great Britain](regulation/55A.md)
 - [reg. 65A Attendance, information and evidence](regulation/65A.md)
 - [reg. 74A Person in receipt of a training allowance](regulation/74A.md)
 - [reg. 74B Reduced allowance where one member of a joint-claim couple is subject to a sanction](regulation/74B.md)
@@ -416,6 +417,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2004-09-01
 - [Sch. 8, para. 60](schedule/8/paragraph/60.md)
 - [Sch. 8, para. 61](schedule/8/paragraph/61.md)
 - [Sch. 8, para. 52n1](schedule/8/paragraph/52n1.md)
+- [Sch. 8, para. 61A](schedule/8/paragraph/61A.md)
 - [Sch. 5A, para. 13 Rounding of Fractions](schedule/5A/paragraph/13.md)
 - [Sch. 6A, para. 1](schedule/6A/paragraph/1.md)
 - [Sch. 6A, para. 2](schedule/6A/paragraph/2.md)
