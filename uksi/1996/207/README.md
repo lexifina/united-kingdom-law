@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2000-07-31, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2000-08-01, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2000-07-31
+Source: https://www.legislation.gov.uk/uksi/1996/207/2000-08-01
 
 ## Contents
 
@@ -179,6 +179,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2000-07-31
 - [reg. 102B Treatment of gross receipts of participants in the self-employment route of the Employment Option of the New Deal](regulation/102B.md)
 - [reg. 102C Calculation of income of participants in the self-employment route of the Employment Option of the New Deal](regulation/102C.md)
 - [reg. 102D Deduction in respect of tax for participants in the self-employment route of the Employment Option of the New Deal](regulation/102D.md)
+- [reg. 136A Treatment of payments from access funds](regulation/136A.md)
 - [reg. 137a Further disregard of student’s income](regulation/137a.md)
 - [reg. 140A Period when a person is not a person in hardship](regulation/140A.md)
 - [reg. 17A Further circumstances in which a person is to be treated as available: full-time students participating in a qualifying course](regulation/17A.md)
