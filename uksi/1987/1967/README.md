@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 1988-12-12, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1989-04-10, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/1988-12-12
+Source: https://www.legislation.gov.uk/uksi/1987/1967/1989-04-10
 
 ## Contents
 
@@ -97,7 +97,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1988-12-12
 - [Sch. 1, para. 12 Open University students](schedule/1/paragraph/12.md)
 - [Sch. 1, para. 13 Persons within 10 years of pensionable age](schedule/1/paragraph/13.md)
 - [Sch. 1, para. 14 Persons aged 60](schedule/1/paragraph/14.md)
-- [Sch. 1, para. 15 Allowances under the Job Release Act 1977](schedule/1/paragraph/15.md)
 - [Sch. 1, para. 16 Refugees](schedule/1/paragraph/16.md)
 - [Sch. 1, para. 17 Persons required to attend court](schedule/1/paragraph/17.md)
 - [Sch. 1, para. 18 Discharged prisoners](schedule/1/paragraph/18.md)
@@ -161,11 +160,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1988-12-12
 - [Sch. 5, para. 11](schedule/5/paragraph/11.md)
 - [Sch. 5, para. 12](schedule/5/paragraph/12.md)
 - [Sch. 5, para. 13](schedule/5/paragraph/13.md)
-- [Sch. 5, para. 14](schedule/5/paragraph/14.md)
 - [Sch. 5, para. 15](schedule/5/paragraph/15.md)
-- [Sch. 5, para. 16](schedule/5/paragraph/16.md)
-- [Sch. 5, para. 17](schedule/5/paragraph/17.md)
-- [Sch. 5, para. 18](schedule/5/paragraph/18.md)
 - [Sch. 8, para. 1](schedule/8/paragraph/1.md)
 - [Sch. 8, para. 2](schedule/8/paragraph/2.md)
 - [Sch. 8, para. 3](schedule/8/paragraph/3.md)
@@ -272,3 +267,10 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1988-12-12
 - [Sch. 1A, para. 8](schedule/1A/paragraph/8.md)
 - [Sch. 1A, para. 9](schedule/1A/paragraph/9.md)
 - [Sch. 1A, para. 10](schedule/1A/paragraph/10.md)
+- [Sch. 3A, para. 1 Interpretation](schedule/3A/paragraph/1.md)
+- [Sch. 3A, para. 2 Protected sum](schedule/3A/paragraph/2.md)
+- [Sch. 3A, para. 3 Persons not entitled to a protected sum](schedule/3A/paragraph/3.md)
+- [Sch. 3A, para. 4 Period of application](schedule/3A/paragraph/4.md)
+- [Sch. 3A, para. 5 Reduction of protected sum](schedule/3A/paragraph/5.md)
+- [Sch. 3A, para. 6 Termination of protected sum](schedule/3A/paragraph/6.md)
+- [Sch. 3A, para. 7 Protected persons](schedule/3A/paragraph/7.md)
