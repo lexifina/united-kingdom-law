@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2000-02-07, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2000-04-03, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2000-02-07
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2000-04-03
 
 ## Contents
 
@@ -180,7 +180,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2000-02-07
 - [Sch. 9, para. 9](schedule/9/paragraph/9.md)
 - [Sch. 9, para. 10](schedule/9/paragraph/10.md)
 - [Sch. 9, para. 11](schedule/9/paragraph/11.md)
-- [Sch. 9, para. 12](schedule/9/paragraph/12.md)
 - [Sch. 9, para. 13](schedule/9/paragraph/13.md)
 - [Sch. 9, para. 15](schedule/9/paragraph/15.md)
 - [Sch. 9, para. 16](schedule/9/paragraph/16.md)
@@ -234,6 +233,8 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2000-02-07
 - [Sch. 9, para. 66](schedule/9/paragraph/66.md)
 - [Sch. 9, para. 69](schedule/9/paragraph/69.md)
 - [Sch. 9, para. 70](schedule/9/paragraph/70.md)
+- [Sch. 9, para. 71](schedule/9/paragraph/71.md)
+- [Sch. 9, para. 72](schedule/9/paragraph/72.md)
 - [Sch. 9, para. 15A](schedule/9/paragraph/15A.md)
 - [Sch. 9, para. 15B](schedule/9/paragraph/15B.md)
 - [Sch. 9, para. 30A](schedule/9/paragraph/30A.md)
@@ -294,8 +295,12 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2000-02-07
 - [Sch. 10, para. 53](schedule/10/paragraph/53.md)
 - [Sch. 10, para. 56](schedule/10/paragraph/56.md)
 - [Sch. 10, para. 57](schedule/10/paragraph/57.md)
+- [Sch. 10, para. 58](schedule/10/paragraph/58.md)
+- [Sch. 10, para. 59](schedule/10/paragraph/59.md)
+- [Sch. 10, para. 60](schedule/10/paragraph/60.md)
 - [Sch. 10, para. 23A](schedule/10/paragraph/23A.md)
 - [Sch. 10, para. 57n1](schedule/10/paragraph/57n1.md)
+- [Sch. 1B, para. Persons appealing against a decision which embodies a determination that they are not incapable of work](schedule/1B/paragraph.md)
 - [Sch. 1B, para. 1 Lone parents](schedule/1B/paragraph/1.md)
 - [Sch. 1B, para. 2 Single persons looking after foster children](schedule/1B/paragraph/2.md)
 - [Sch. 1B, para. 3 Persons temporarily looking after another person](schedule/1B/paragraph/3.md)
@@ -320,11 +325,12 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2000-02-07
 - [Sch. 1B, para. 22 Persons in custody](schedule/1B/paragraph/22.md)
 - [Sch. 1B, para. 23 Member of couple looking after children while other member temporarily abroad](schedule/1B/paragraph/23.md)
 - [Sch. 1B, para. 24 Persons appealing against a decision which embodies a determination that they are not incapable of work](schedule/1B/paragraph/24.md)
-- [Sch. 1B, para. 25 Persons appealing against a decision which embodies a determination that they are not incapable of work](schedule/1B/paragraph/25.md)
-- [Sch. 1B, para. 26 Persons appealing against a decision which embodies a determination that they are not incapable of work](schedule/1B/paragraph/26.md)
-- [Sch. 1B, para. 27 Persons appealing against a decision which embodies a determination that they are not incapable of work](schedule/1B/paragraph/27.md)
-- [Sch. 1B, para. 28 Persons appealing against a decision which embodies a determination that they are not incapable of work](schedule/1B/paragraph/28.md)
+- [Sch. 1B, para. 25](schedule/1B/paragraph/25.md)
+- [Sch. 1B, para. 28](schedule/1B/paragraph/28.md)
 - [Sch. 1B, para. 14A Parental leave](schedule/1B/paragraph/14A.md)
+- [Sch. 1B, para. 18A](schedule/1B/paragraph/18A.md)
+- [Sch. 1B, para. 26n1](schedule/1B/paragraph/26n1.md)
+- [Sch. 1B, para. 27n1](schedule/1B/paragraph/27n1.md)
 - [Sch. 3A, para. 1 Interpretation](schedule/3A/paragraph/1.md)
 - [Sch. 3A, para. 2 Protected sum](schedule/3A/paragraph/2.md)
 - [Sch. 3A, para. 3 Persons not entitled to a protected sum](schedule/3A/paragraph/3.md)
