@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 1988-05-28, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1988-05-30, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/1988-05-28
+Source: https://www.legislation.gov.uk/uksi/1987/1967/1988-05-30
 
 ## Contents
 
@@ -245,3 +245,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1988-05-28
 - [Sch. 10, para. 22](schedule/10/paragraph/22.md)
 - [Sch. 10, para. 23](schedule/10/paragraph/23.md)
 - [Sch. 10, para. 24](schedule/10/paragraph/24.md)
+- [Sch. 10, para. 25](schedule/10/paragraph/25.md)
+- [Sch. 10, para. 26](schedule/10/paragraph/26.md)
+- [Sch. 10, para. 27](schedule/10/paragraph/27.md)
+- [Sch. 10, para. 28](schedule/10/paragraph/28.md)
