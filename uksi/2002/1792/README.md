@@ -2,9 +2,9 @@
 
 S.I. 2002/1792. Made 2002-07-11.
 
-The files here are the instrument as made. This is the oldest version in this history; later versions follow it.
+The files here are the text legislation.gov.uk publishes as in force from 2003-05-21, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2002/1792/made
+Source: https://www.legislation.gov.uk/uksi/2002/1792/2003-05-21
 
 ## Contents
 
@@ -35,7 +35,7 @@ Source: https://www.legislation.gov.uk/uksi/2002/1792/made
 - [reg. 25 Loss of benefit](regulation/25.md)
 - [Sch. I, para. 1 Severe disablement](schedule/I/paragraph/1.md)
 - [Sch. I, para. 2 Persons residing with the claimant whose presence is ignored](schedule/I/paragraph/2.md)
-- [Sch. I, para. 3 Persons residing with the claimant whose presence is ignored](schedule/I/paragraph/3.md)
+- [Sch. I, para. 3](schedule/I/paragraph/3.md)
 - [Sch. I, para. 4](schedule/I/paragraph/4.md)
 - [Sch. I, para. 5](schedule/I/paragraph/5.md)
 - [Sch. I, para. 6](schedule/I/paragraph/6.md)
