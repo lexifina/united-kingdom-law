@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 1994-04-11, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1994-05-02, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/1994-04-11
+Source: https://www.legislation.gov.uk/uksi/1987/1967/1994-05-02
 
 ## Contents
 
@@ -149,6 +149,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1994-04-11
 - [Sch. 3, para. 10 Restriction on meeting housing costs under this Schedule](schedule/3/paragraph/10.md)
 - [Sch. 3, para. 11 Non-dependant deductions](schedule/3/paragraph/11.md)
 - [Sch. 3, para. 12 Rounding of fractions](schedule/3/paragraph/12.md)
+- [Sch. 3, para. 5A Other Housing Costs which are not met](schedule/3/paragraph/5A.md)
 - [Sch. 3, para. 7A Apportionment of qualifying loans](schedule/3/paragraph/7A.md)
 - [Sch. 3, para. 7B Disabled Persons](schedule/3/paragraph/7B.md)
 - [Sch. 4, para. 1](schedule/4/paragraph/1.md)
