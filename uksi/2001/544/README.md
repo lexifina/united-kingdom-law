@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2003-12-01, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2004-07-15, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2003-12-01
+Source: https://www.legislation.gov.uk/uksi/2001/544/2004-07-15
 
 ## Contents
 
@@ -99,6 +99,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2003-12-01
 - [art. 89 Rights to or interests in investments](article/89.md)
 - [art. 90 Consequential amendments of the Consumer Credit Act 1974](article/90.md)
 - [art. 91 Consequential amendments of subordinate legislation under the Consumer Credit Act 1974](article/91.md)
+- [art. 97 Disapplication of section 49(2) of the Act](article/97.md)
 - [art. 12A Information society services](article/12A.md)
 - [art. 18A Dealing by a company in its own shares](article/18A.md)
 - [art. 51A Information society services](article/51A.md)
