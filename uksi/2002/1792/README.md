@@ -2,9 +2,9 @@
 
 S.I. 2002/1792. Made 2002-07-11.
 
-The files here are the text legislation.gov.uk publishes as in force from 2003-05-21, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2003-10-06, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2002/1792/2003-05-21
+Source: https://www.legislation.gov.uk/uksi/2002/1792/2003-10-06
 
 ## Contents
 
@@ -33,6 +33,11 @@ Source: https://www.legislation.gov.uk/uksi/2002/1792/2003-05-21
 - [reg. 23 Capital jointly held](regulation/23.md)
 - [reg. 24 Income paid to third parties](regulation/24.md)
 - [reg. 25 Loss of benefit](regulation/25.md)
+- [reg. 13A Part-weeks](regulation/13A.md)
+- [reg. 13B Date on which benefits are treated as paid](regulation/13B.md)
+- [reg. 17A Earnings of an employed earner](regulation/17A.md)
+- [reg. 17B Earnings of self-employed earners](regulation/17B.md)
+- [reg. 24A Rounding of fractions](regulation/24A.md)
 - [Sch. I, para. 1 Severe disablement](schedule/I/paragraph/1.md)
 - [Sch. I, para. 2 Persons residing with the claimant whose presence is ignored](schedule/I/paragraph/2.md)
 - [Sch. I, para. 3](schedule/I/paragraph/3.md)
@@ -72,6 +77,9 @@ Source: https://www.legislation.gov.uk/uksi/2002/1792/2003-05-21
 - [Sch. IV, para. 14](schedule/IV/paragraph/14.md)
 - [Sch. IV, para. 15](schedule/IV/paragraph/15.md)
 - [Sch. IV, para. 16](schedule/IV/paragraph/16.md)
+- [Sch. IV, para. 17](schedule/IV/paragraph/17.md)
+- [Sch. IV, para. 18](schedule/IV/paragraph/18.md)
+- [Sch. IV, para. 7A](schedule/IV/paragraph/7A.md)
 - [Sch. V, para. 1](schedule/V/paragraph/1.md)
 - [Sch. V, para. 2](schedule/V/paragraph/2.md)
 - [Sch. V, para. 3](schedule/V/paragraph/3.md)
@@ -98,11 +106,17 @@ Source: https://www.legislation.gov.uk/uksi/2002/1792/2003-05-21
 - [Sch. V, para. 24](schedule/V/paragraph/24.md)
 - [Sch. V, para. 25](schedule/V/paragraph/25.md)
 - [Sch. V, para. 26](schedule/V/paragraph/26.md)
-- [Sch. V, para. 27](schedule/V/paragraph/27.md)
 - [Sch. V, para. 28](schedule/V/paragraph/28.md)
+- [Sch. V, para. 1A](schedule/V/paragraph/1A.md)
+- [Sch. V, para. 20A](schedule/V/paragraph/20A.md)
+- [Sch. V, para. 9A](schedule/V/paragraph/9A.md)
 - [Sch. VI, para. 1](schedule/VI/paragraph/1.md)
 - [Sch. VI, para. 2](schedule/VI/paragraph/2.md)
 - [Sch. VI, para. 3](schedule/VI/paragraph/3.md)
 - [Sch. VI, para. 4](schedule/VI/paragraph/4.md)
 - [Sch. VI, para. 5](schedule/VI/paragraph/5.md)
 - [Sch. VI, para. 6](schedule/VI/paragraph/6.md)
+- [Sch. VI, para. 7](schedule/VI/paragraph/7.md)
+- [Sch. VI, para. 2A](schedule/VI/paragraph/2A.md)
+- [Sch. VI, para. 2B](schedule/VI/paragraph/2B.md)
+- [Sch. VI, para. 4A](schedule/VI/paragraph/4A.md)
