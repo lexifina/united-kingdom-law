@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2000-02-07, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2000-03-06, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2000-02-07
+Source: https://www.legislation.gov.uk/uksi/1996/207/2000-03-06
 
 ## Contents
 
@@ -71,7 +71,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2000-02-07
 - [reg. 66 The jobseeker’s agreement](regulation/66.md)
 - [reg. 67 Sanctions](regulation/67.md)
 - [reg. 68 Reduced amount of allowance](regulation/68.md)
-- [reg. 69 Prescribed period for purposes of Section 19(2)](regulation/69.md)
+- [reg. 69 Prescribed period for purposes of section 19(2)](regulation/69.md)
 - [reg. 70 Sanctions of discretionary length](regulation/70.md)
 - [reg. 71 Voluntary Redundancy](regulation/71.md)
 - [reg. 72 Good Cause for the purposes of section 19(5)(a) and (6)(c) and (d)](regulation/72.md)
