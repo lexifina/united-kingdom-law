@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2003-09-01, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2003-10-01, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2003-09-01
+Source: https://www.legislation.gov.uk/uksi/1996/207/2003-10-01
 
 ## Contents
 
@@ -359,6 +359,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2003-09-01
 - [Sch. 7, para. 70](schedule/7/paragraph/70.md)
 - [Sch. 7, para. 71](schedule/7/paragraph/71.md)
 - [Sch. 7, para. 72](schedule/7/paragraph/72.md)
+- [Sch. 7, para. 73](schedule/7/paragraph/73.md)
 - [Sch. 7, para. 12A](schedule/7/paragraph/12A.md)
 - [Sch. 7, para. 31A](schedule/7/paragraph/31A.md)
 - [Sch. 7, para. 60A](schedule/7/paragraph/60A.md)
@@ -421,6 +422,9 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2003-09-01
 - [Sch. 8, para. 57](schedule/8/paragraph/57.md)
 - [Sch. 8, para. 58](schedule/8/paragraph/58.md)
 - [Sch. 8, para. 59](schedule/8/paragraph/59.md)
+- [Sch. 8, para. 60](schedule/8/paragraph/60.md)
+- [Sch. 8, para. 61](schedule/8/paragraph/61.md)
+- [Sch. 8, para. 62](schedule/8/paragraph/62.md)
 - [Sch. 8, para. 45A](schedule/8/paragraph/45A.md)
 - [Sch. 8, para. 52n1](schedule/8/paragraph/52n1.md)
 - [Sch. 5A, para. 13 Rounding of Fractions](schedule/5A/paragraph/13.md)
