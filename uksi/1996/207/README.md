@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2004-02-16, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2004-04-01, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2004-02-16
+Source: https://www.legislation.gov.uk/uksi/1996/207/2004-04-01
 
 ## Contents
 
@@ -342,13 +342,8 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2004-02-16
 - [Sch. 7, para. 54](schedule/7/paragraph/54.md)
 - [Sch. 7, para. 55](schedule/7/paragraph/55.md)
 - [Sch. 7, para. 56](schedule/7/paragraph/56.md)
-- [Sch. 7, para. 57](schedule/7/paragraph/57.md)
-- [Sch. 7, para. 58](schedule/7/paragraph/58.md)
 - [Sch. 7, para. 59](schedule/7/paragraph/59.md)
-- [Sch. 7, para. 60](schedule/7/paragraph/60.md)
-- [Sch. 7, para. 61](schedule/7/paragraph/61.md)
 - [Sch. 7, para. 62](schedule/7/paragraph/62.md)
-- [Sch. 7, para. 63](schedule/7/paragraph/63.md)
 - [Sch. 7, para. 64](schedule/7/paragraph/64.md)
 - [Sch. 7, para. 65](schedule/7/paragraph/65.md)
 - [Sch. 7, para. 66](schedule/7/paragraph/66.md)
@@ -358,11 +353,8 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2004-02-16
 - [Sch. 7, para. 70](schedule/7/paragraph/70.md)
 - [Sch. 7, para. 71](schedule/7/paragraph/71.md)
 - [Sch. 7, para. 72](schedule/7/paragraph/72.md)
-- [Sch. 7, para. 73](schedule/7/paragraph/73.md)
-- [Sch. 7, para. 74](schedule/7/paragraph/74.md)
 - [Sch. 7, para. 12A](schedule/7/paragraph/12A.md)
 - [Sch. 7, para. 31A](schedule/7/paragraph/31A.md)
-- [Sch. 7, para. 60A](schedule/7/paragraph/60A.md)
 - [Sch. 7, para. 6A](schedule/7/paragraph/6A.md)
 - [Sch. 8, para. 1](schedule/8/paragraph/1.md)
 - [Sch. 8, para. 2](schedule/8/paragraph/2.md)
@@ -408,10 +400,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2004-02-16
 - [Sch. 8, para. 42](schedule/8/paragraph/42.md)
 - [Sch. 8, para. 43](schedule/8/paragraph/43.md)
 - [Sch. 8, para. 44](schedule/8/paragraph/44.md)
-- [Sch. 8, para. 45](schedule/8/paragraph/45.md)
-- [Sch. 8, para. 46](schedule/8/paragraph/46.md)
 - [Sch. 8, para. 47](schedule/8/paragraph/47.md)
-- [Sch. 8, para. 48](schedule/8/paragraph/48.md)
 - [Sch. 8, para. 49](schedule/8/paragraph/49.md)
 - [Sch. 8, para. 50](schedule/8/paragraph/50.md)
 - [Sch. 8, para. 51](schedule/8/paragraph/51.md)
@@ -424,9 +413,6 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2004-02-16
 - [Sch. 8, para. 59](schedule/8/paragraph/59.md)
 - [Sch. 8, para. 60](schedule/8/paragraph/60.md)
 - [Sch. 8, para. 61](schedule/8/paragraph/61.md)
-- [Sch. 8, para. 62](schedule/8/paragraph/62.md)
-- [Sch. 8, para. 63](schedule/8/paragraph/63.md)
-- [Sch. 8, para. 45A](schedule/8/paragraph/45A.md)
 - [Sch. 8, para. 52n1](schedule/8/paragraph/52n1.md)
 - [Sch. 5A, para. 13 Rounding of Fractions](schedule/5A/paragraph/13.md)
 - [Sch. 6A, para. 1](schedule/6A/paragraph/1.md)
