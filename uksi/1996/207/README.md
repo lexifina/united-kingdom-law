@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2000-10-23, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2000-11-27, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2000-10-23
+Source: https://www.legislation.gov.uk/uksi/1996/207/2000-11-27
 
 ## Contents
 
@@ -176,9 +176,9 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2000-10-23
 - [reg. 171 Trade disputes: exemptions from section 15 of the Act](regulation/171.md)
 - [reg. 172 Trade disputes: prescribed sum](regulation/172.md)
 - [reg. 102A Interpretation](regulation/102A.md)
-- [reg. 102B Treatment of gross receipts of participants in the self-employment route of the Employment Option of the New Deal](regulation/102B.md)
-- [reg. 102C Calculation of income of participants in the self-employment route of the Employment Option of the New Deal](regulation/102C.md)
-- [reg. 102D Deduction in respect of tax for participants in the self-employment route of the Employment Option of the New Deal](regulation/102D.md)
+- [reg. 102B Treatment of gross receipts of participants in the self-employment route ...](regulation/102B.md)
+- [reg. 102C Calculation of income of participants in the self-employment route ...](regulation/102C.md)
+- [reg. 102D Deduction in respect of tax for participants in the self-employment route...](regulation/102D.md)
 - [reg. 136A Treatment of payments from access funds](regulation/136A.md)
 - [reg. 137a Further disregard of student’s income](regulation/137a.md)
 - [reg. 140A Period when a person is not a person in hardship](regulation/140A.md)
@@ -190,7 +190,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2000-10-23
 - [reg. 65A Attendance, information and evidence](regulation/65A.md)
 - [reg. 74A Person in receipt of a training allowance](regulation/74A.md)
 - [reg. 87A Transitional supplement to income-based jobseeker’s allowance](regulation/87A.md)
-- [reg. 88A Income of participants in the self-employment route of the Employment Option of the New Deal](regulation/88A.md)
+- [reg. 88A Income of participants in the self-employment route ...](regulation/88A.md)
 - [Sch. 1, para. 1](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2](schedule/1/paragraph/2.md)
 - [Sch. 1, para. 3](schedule/1/paragraph/3.md)
