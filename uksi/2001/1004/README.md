@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2003-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2003-04-10, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2003-04-06
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2003-04-10
 
 ## Contents
 
@@ -182,6 +182,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2003-04-06
 - [Sch. 2, para. 13 Apportionment of a payment from a retirement benefits scheme for the benefit of two or more people](schedule/2/paragraph/13.md)
 - [Sch. 2, para. 14 Valuation of non-cash vouchers](schedule/2/paragraph/14.md)
 - [Sch. 2, para. 15 Apportionment of earnings comprised in a cash or non-cash voucher provided for benefit of two or more employed earners](schedule/2/paragraph/15.md)
+- [Sch. 2, para. 11A Exercise, assignment or release of share option — market value of option or resulting shares increased by things done otherwise than for genuine commercial purposes](schedule/2/paragraph/11A.md)
 - [Sch. 3, para. 1](schedule/3/part/I/paragraph/1.md)
 - [Sch. 3, para. 2 Interpretation](schedule/3/part/I/paragraph/2.md)
 - [Sch. 3, para. 1 Certain payments in kind to be disregarded](schedule/3/part/II/paragraph/1.md)
@@ -217,6 +218,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2003-04-06
 - [Sch. 3, para. 14 Shares acquired under options granted before 9th April 1998](schedule/3/part/IX/paragraph/14.md)
 - [Sch. 3, para. 15 Assignment or release of option](schedule/3/part/IX/paragraph/15.md)
 - [Sch. 3, para. 16 Exercise, assignment or release of options acquired before 6th April 1999](schedule/3/part/IX/paragraph/16.md)
+- [Sch. 3, para. 17 Payments resulting from exercise, assignment or release of options which are not disregarded by virtue of paragraph 16](schedule/3/part/IX/paragraph/17.md)
 - [Sch. 3, para. 3A “Short” share options granted on or after 6th April 1999](schedule/3/part/IX/paragraph/3A.md)
 - [Sch. 3, para. 1](schedule/3/part/V/paragraph/1.md)
 - [Sch. 3, para. 2](schedule/3/part/V/paragraph/2.md)
