@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2002-11-28, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2002-12-17, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2002-11-28
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2002-12-17
 
 ## Contents
 
@@ -275,6 +275,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2002-11-28
 - [Sch. 3, para. 13 Payments to ministers of religion](schedule/3/part/X/paragraph/13.md)
 - [Sch. 3, para. 14 Payments in lieu of coal](schedule/3/part/X/paragraph/14.md)
 - [Sch. 3, para. 15 Rewards for assistance with lost or stolen cards](schedule/3/part/X/paragraph/15.md)
+- [Sch. 3, para. 16 Student loans](schedule/3/part/X/paragraph/16.md)
 - [Sch. 4, para. 1 Interpretation](schedule/4/paragraph/1.md)
 - [Sch. 4, para. 2 Multiple employers](schedule/4/paragraph/2.md)
 - [Sch. 4, para. 3 Intermediate employers](schedule/4/paragraph/3.md)
@@ -306,7 +307,6 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2002-11-28
 - [Sch. 4, para. 29 Payments by cheque](schedule/4/paragraph/29.md)
 - [Sch. 4, para. 30 Provisions for direct payment](schedule/4/paragraph/30.md)
 - [Sch. 4, para. 31 Direct collection involving deductions working sheets](schedule/4/paragraph/31.md)
-- [Sch. 4, para. 4A Intermediaries](schedule/4/paragraph/4A.md)
 - [Sch. 5, para. 1](schedule/5/paragraph/1.md)
 - [Sch. 5, para. 2](schedule/5/paragraph/2.md)
 - [Sch. 5, para. 3](schedule/5/paragraph/3.md)
