@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2001-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2001-07-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2001-04-06
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2001-07-06
 
 ## Contents
 
@@ -165,6 +165,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2001-04-06
 - [reg. 155 Treatment of contribution week falling in two years](regulation/155.md)
 - [reg. 156 Northern Ireland](regulation/156.md)
 - [reg. 157 Revocations](regulation/157.md)
+- [reg. 80A Returns rendered electronically on another’s behalf](regulation/80A.md)
 - [Sch. 2, para. 1 Calculation of earnings](schedule/2/paragraph/1.md)
 - [Sch. 2, para. 2 Calculation of earnings in respect of beneficial interest in assets within Part IV of Schedule 3](schedule/2/paragraph/2.md)
 - [Sch. 2, para. 3 Valuation of beneficial interest in units in a unit trust scheme](schedule/2/paragraph/3.md)
