@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 1996-12-15, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1997-04-07, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/1996-12-15
+Source: https://www.legislation.gov.uk/uksi/1987/1967/1997-04-07
 
 ## Contents
 
@@ -94,7 +94,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1996-12-15
 - [Sch. 2, para. 5](schedule/2/paragraph/5.md)
 - [Sch. 2, para. 6](schedule/2/paragraph/6.md)
 - [Sch. 2, para. 7](schedule/2/paragraph/7.md)
-- [Sch. 2, para. 8 Lone Parent Premium](schedule/2/paragraph/8.md)
 - [Sch. 2, para. 9 Pensioner premium for persons under 75](schedule/2/paragraph/9.md)
 - [Sch. 2, para. 10 Higher Pensioner Premium](schedule/2/paragraph/10.md)
 - [Sch. 2, para. 11 Disability Premium](schedule/2/paragraph/11.md)
@@ -218,6 +217,10 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1996-12-15
 - [Sch. 9, para. 55](schedule/9/paragraph/55.md)
 - [Sch. 9, para. 56](schedule/9/paragraph/56.md)
 - [Sch. 9, para. 57](schedule/9/paragraph/57.md)
+- [Sch. 9, para. 58](schedule/9/paragraph/58.md)
+- [Sch. 9, para. 59](schedule/9/paragraph/59.md)
+- [Sch. 9, para. 60](schedule/9/paragraph/60.md)
+- [Sch. 9, para. 61](schedule/9/paragraph/61.md)
 - [Sch. 9, para. 15A](schedule/9/paragraph/15A.md)
 - [Sch. 9, para. 15B](schedule/9/paragraph/15B.md)
 - [Sch. 9, para. 30A](schedule/9/paragraph/30A.md)
