@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 1998-01-05, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1998-04-06, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/1998-01-05
+Source: https://www.legislation.gov.uk/uksi/1987/1967/1998-04-06
 
 ## Contents
 
@@ -88,6 +88,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1998-01-05
 - [reg. 60D Date on which child support maintenance is to be treated as paid](regulation/60D.md)
 - [reg. 60E Disregard of payments treated as not relevant income](regulation/60E.md)
 - [reg. 66A Treatment of student loans](regulation/66A.md)
+- [reg. 67A Further disregard of student’s income](regulation/67A.md)
 - [Sch. 2, para. 1](schedule/2/paragraph/1.md)
 - [Sch. 2, para. 2](schedule/2/paragraph/2.md)
 - [Sch. 2, para. 3](schedule/2/paragraph/3.md)
@@ -223,6 +224,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1998-01-05
 - [Sch. 9, para. 61](schedule/9/paragraph/61.md)
 - [Sch. 9, para. 62](schedule/9/paragraph/62.md)
 - [Sch. 9, para. 63](schedule/9/paragraph/63.md)
+- [Sch. 9, para. 64](schedule/9/paragraph/64.md)
 - [Sch. 9, para. 15A](schedule/9/paragraph/15A.md)
 - [Sch. 9, para. 15B](schedule/9/paragraph/15B.md)
 - [Sch. 9, para. 30A](schedule/9/paragraph/30A.md)
