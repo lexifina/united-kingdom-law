@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2001-04-02, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2001-04-09, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2001-04-02
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2001-04-09
 
 ## Contents
 
@@ -109,11 +109,13 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2001-04-02
 - [Sch. 2, para. 13 Severe Disability Premium](schedule/2/paragraph/13.md)
 - [Sch. 2, para. 14 Disabled Child Premium](schedule/2/paragraph/14.md)
 - [Sch. 2, para. 16](schedule/2/paragraph/16.md)
+- [Sch. 2, para. 13A Enhanced disability premium](schedule/2/paragraph/13A.md)
 - [Sch. 2, para. 14A Persons in receipt of concessionary payments](schedule/2/paragraph/14A.md)
 - [Sch. 2, para. 14B Person in receipt of benefit](schedule/2/paragraph/14B.md)
 - [Sch. 2, para. 14ZA Carer premium](schedule/2/paragraph/14ZA.md)
 - [Sch. 2, para. 1A](schedule/2/paragraph/1A.md)
 - [Sch. 2, para. 2An2](schedule/2/paragraph/2An2.md)
+- [Sch. 2, para. 8A Bereavement Premium](schedule/2/paragraph/8A.md)
 - [Sch. 2, para. 9A Pensioner premium for persons 75 and over](schedule/2/paragraph/9A.md)
 - [Sch. 3, para. 1 Housing Costs](schedule/3/paragraph/1.md)
 - [Sch. 3, para. 2 Circumstances in which a person is liable to meet housing costs](schedule/3/paragraph/2.md)
@@ -168,6 +170,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2001-04-02
 - [Sch. 8, para. 16](schedule/8/paragraph/16.md)
 - [Sch. 8, para. 15A](schedule/8/paragraph/15A.md)
 - [Sch. 8, para. 15B](schedule/8/paragraph/15B.md)
+- [Sch. 8, para. 15C](schedule/8/paragraph/15C.md)
 - [Sch. 8, para. 6A](schedule/8/paragraph/6A.md)
 - [Sch. 8, para. 6B](schedule/8/paragraph/6B.md)
 - [Sch. 9, para. 1](schedule/9/paragraph/1.md)
@@ -236,6 +239,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2001-04-02
 - [Sch. 9, para. 70](schedule/9/paragraph/70.md)
 - [Sch. 9, para. 71](schedule/9/paragraph/71.md)
 - [Sch. 9, para. 72](schedule/9/paragraph/72.md)
+- [Sch. 9, para. 74](schedule/9/paragraph/74.md)
 - [Sch. 9, para. 15A](schedule/9/paragraph/15A.md)
 - [Sch. 9, para. 15B](schedule/9/paragraph/15B.md)
 - [Sch. 9, para. 30A](schedule/9/paragraph/30A.md)
@@ -300,8 +304,9 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2001-04-02
 - [Sch. 10, para. 59](schedule/10/paragraph/59.md)
 - [Sch. 10, para. 60](schedule/10/paragraph/60.md)
 - [Sch. 10, para. 61](schedule/10/paragraph/61.md)
+- [Sch. 10, para. 62](schedule/10/paragraph/62.md)
+- [Sch. 10, para. 63](schedule/10/paragraph/63.md)
 - [Sch. 10, para. 23A](schedule/10/paragraph/23A.md)
-- [Sch. 10, para. 57n1](schedule/10/paragraph/57n1.md)
 - [Sch. 1B, para. 1 Lone parents](schedule/1B/paragraph/1.md)
 - [Sch. 1B, para. 2 Single persons looking after foster children](schedule/1B/paragraph/2.md)
 - [Sch. 1B, para. 3 Persons temporarily looking after another person](schedule/1B/paragraph/3.md)
@@ -329,9 +334,11 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2001-04-02
 - [Sch. 1B, para. 25](schedule/1B/paragraph/25.md)
 - [Sch. 1B, para. 28](schedule/1B/paragraph/28.md)
 - [Sch. 1B, para. 14A Parental leave](schedule/1B/paragraph/14A.md)
+- [Sch. 1B, para. 16A Certain persons aged between 55 and 60 whose spouse has died](schedule/1B/paragraph/16A.md)
 - [Sch. 1B, para. 18A](schedule/1B/paragraph/18A.md)
 - [Sch. 1B, para. 26n1](schedule/1B/paragraph/26n1.md)
 - [Sch. 1B, para. 27n1](schedule/1B/paragraph/27n1.md)
+- [Sch. 1B, para. 9A Persons who have commenced remunerative work](schedule/1B/paragraph/9A.md)
 - [Sch. 3A, para. 1 Interpretation](schedule/3A/paragraph/1.md)
 - [Sch. 3A, para. 2 Protected sum](schedule/3A/paragraph/2.md)
 - [Sch. 3A, para. 3 Persons not entitled to a protected sum](schedule/3A/paragraph/3.md)
