@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2002-04-01, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2002-04-08, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2002-04-01
+Source: https://www.legislation.gov.uk/uksi/1996/207/2002-04-08
 
 ## Contents
 
@@ -88,7 +88,6 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2002-04-01
 - [reg. 83 Applicable amounts](regulation/83.md)
 - [reg. 84 Polygamous Marriages](regulation/84.md)
 - [reg. 85 Special cases](regulation/85.md)
-- [reg. 86 Applicable amounts for persons in residential care and nursing homes](regulation/86.md)
 - [reg. 87 Transitional supplement to income-based jobseeker’s allowance](regulation/87.md)
 - [reg. 88 Calculation of income and capital of members of claimant’s family and of a polygamous marriage](regulation/88.md)
 - [reg. 89 Liable relative payments](regulation/89.md)
@@ -153,7 +152,6 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2002-04-01
 - [reg. 148 Applicable amount in urgent cases](regulation/148.md)
 - [reg. 149 Assessment of income and capital in urgent cases](regulation/149.md)
 - [reg. 150 Amount of a jobseeker’s allowance payable](regulation/150.md)
-- [reg. 151 Amount of a jobseeker’s allowance payable where a person is in a residential care or nursing home](regulation/151.md)
 - [reg. 152 Relevant week](regulation/152.md)
 - [reg. 153 Modification in the Calculation of Income](regulation/153.md)
 - [reg. 154 Reduction in certain cases](regulation/154.md)
@@ -210,7 +208,6 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2002-04-01
 - [reg. 86A Applicable amounts for joint-claim couples](regulation/86A.md)
 - [reg. 86B Applicable amounts for joint-claim couples: polygamous marriages](regulation/86B.md)
 - [reg. 86C Joint-claim couples: special cases](regulation/86C.md)
-- [reg. 86D Applicable amount for a joint-claim couple where a number is in residential care or a nursing home](regulation/86D.md)
 - [reg. 87A Transitional supplement to income-based jobseeker’s allowance](regulation/87A.md)
 - [reg. 88A Income of participants in the self-employment route ...](regulation/88A.md)
 - [reg. 88ZA Calculation of income and capital of a joint-claim couple](regulation/88ZA.md)
@@ -268,17 +265,6 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2002-04-01
 - [Sch. 2, para. 17 Non-dependant deductions](schedule/2/paragraph/17.md)
 - [Sch. 2, para. 18 Continuity with Income Support](schedule/2/paragraph/18.md)
 - [Sch. 2, para. 19 Rounding of Fractions](schedule/2/paragraph/19.md)
-- [Sch. 4, para. 1](schedule/4/paragraph/1.md)
-- [Sch. 4, para. 2](schedule/4/paragraph/2.md)
-- [Sch. 4, para. 3](schedule/4/paragraph/3.md)
-- [Sch. 4, para. 4](schedule/4/paragraph/4.md)
-- [Sch. 4, para. 5 Residential care homes](schedule/4/paragraph/5.md)
-- [Sch. 4, para. 6 Nursing homes](schedule/4/paragraph/6.md)
-- [Sch. 4, para. 7](schedule/4/paragraph/7.md)
-- [Sch. 4, para. 8](schedule/4/paragraph/8.md)
-- [Sch. 4, para. 9](schedule/4/paragraph/9.md)
-- [Sch. 4, para. 10 Circumstances in which the maximum is not to apply](schedule/4/paragraph/10.md)
-- [Sch. 4, para. 11 Personal allowances](schedule/4/paragraph/11.md)
 - [Sch. 5, para. 18 Rounding of fractions](schedule/5/paragraph/18.md)
 - [Sch. 6, para. 1](schedule/6/paragraph/1.md)
 - [Sch. 6, para. 2](schedule/6/paragraph/2.md)
@@ -371,7 +357,6 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2002-04-01
 - [Sch. 7, para. 68](schedule/7/paragraph/68.md)
 - [Sch. 7, para. 69](schedule/7/paragraph/69.md)
 - [Sch. 7, para. 71](schedule/7/paragraph/71.md)
-- [Sch. 7, para. 16A](schedule/7/paragraph/16A.md)
 - [Sch. 7, para. 31A](schedule/7/paragraph/31A.md)
 - [Sch. 8, para. 1](schedule/8/paragraph/1.md)
 - [Sch. 8, para. 2](schedule/8/paragraph/2.md)
@@ -431,18 +416,6 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2002-04-01
 - [Sch. 8, para. 57](schedule/8/paragraph/57.md)
 - [Sch. 8, para. 58](schedule/8/paragraph/58.md)
 - [Sch. 8, para. 52n1](schedule/8/paragraph/52n1.md)
-- [Sch. 4A, para. 1](schedule/4A/paragraph/1.md)
-- [Sch. 4A, para. 2](schedule/4A/paragraph/2.md)
-- [Sch. 4A, para. 3](schedule/4A/paragraph/3.md)
-- [Sch. 4A, para. 4](schedule/4A/paragraph/4.md)
-- [Sch. 4A, para. 5](schedule/4A/paragraph/5.md)
-- [Sch. 4A, para. 6 Residential care homes](schedule/4A/paragraph/6.md)
-- [Sch. 4A, para. 7 Nursing homes](schedule/4A/paragraph/7.md)
-- [Sch. 4A, para. 8 Nursing homes](schedule/4A/paragraph/8.md)
-- [Sch. 4A, para. 9 Nursing homes](schedule/4A/paragraph/9.md)
-- [Sch. 4A, para. 10 Nursing homes](schedule/4A/paragraph/10.md)
-- [Sch. 4A, para. 11 Circumstances in which the maximum is not to apply](schedule/4A/paragraph/11.md)
-- [Sch. 4A, para. 12 Personal allowances](schedule/4A/paragraph/12.md)
 - [Sch. 5A, para. 13 Rounding of Fractions](schedule/5A/paragraph/13.md)
 - [Sch. 6A, para. 1](schedule/6A/paragraph/1.md)
 - [Sch. 6A, para. 2](schedule/6A/paragraph/2.md)
