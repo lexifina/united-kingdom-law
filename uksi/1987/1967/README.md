@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 1989-04-10, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1989-07-10, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/1989-04-10
+Source: https://www.legislation.gov.uk/uksi/1987/1967/1989-07-10
 
 ## Contents
 
@@ -267,6 +267,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1989-04-10
 - [Sch. 1A, para. 8](schedule/1A/paragraph/8.md)
 - [Sch. 1A, para. 9](schedule/1A/paragraph/9.md)
 - [Sch. 1A, para. 10](schedule/1A/paragraph/10.md)
+- [Sch. 1A, para. 9A](schedule/1A/paragraph/9A.md)
 - [Sch. 3A, para. 1 Interpretation](schedule/3A/paragraph/1.md)
 - [Sch. 3A, para. 2 Protected sum](schedule/3A/paragraph/2.md)
 - [Sch. 3A, para. 3 Persons not entitled to a protected sum](schedule/3A/paragraph/3.md)
