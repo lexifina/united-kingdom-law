@@ -2,9 +2,9 @@
 
 S.I. 2002/1792. Made 2002-07-11.
 
-The files here are the text legislation.gov.uk publishes as in force from 2003-10-06, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2004-04-05, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2002/1792/2003-10-06
+Source: https://www.legislation.gov.uk/uksi/2002/1792/2004-04-05
 
 ## Contents
 
@@ -37,6 +37,7 @@ Source: https://www.legislation.gov.uk/uksi/2002/1792/2003-10-06
 - [reg. 13B Date on which benefits are treated as paid](regulation/13B.md)
 - [reg. 17A Earnings of an employed earner](regulation/17A.md)
 - [reg. 17B Earnings of self-employed earners](regulation/17B.md)
+- [reg. 17ZA Treatment of final payments of income](regulation/17ZA.md)
 - [reg. 24A Rounding of fractions](regulation/24A.md)
 - [Sch. I, para. 1 Severe disablement](schedule/I/paragraph/1.md)
 - [Sch. I, para. 2 Persons residing with the claimant whose presence is ignored](schedule/I/paragraph/2.md)
@@ -106,6 +107,7 @@ Source: https://www.legislation.gov.uk/uksi/2002/1792/2003-10-06
 - [Sch. V, para. 24](schedule/V/paragraph/24.md)
 - [Sch. V, para. 25](schedule/V/paragraph/25.md)
 - [Sch. V, para. 26](schedule/V/paragraph/26.md)
+- [Sch. V, para. 27](schedule/V/paragraph/27.md)
 - [Sch. V, para. 28](schedule/V/paragraph/28.md)
 - [Sch. V, para. 1A](schedule/V/paragraph/1A.md)
 - [Sch. V, para. 20A](schedule/V/paragraph/20A.md)
