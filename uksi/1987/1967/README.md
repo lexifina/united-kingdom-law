@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 1998-05-24, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1998-06-01, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/1998-05-24
+Source: https://www.legislation.gov.uk/uksi/1987/1967/1998-06-01
 
 ## Contents
 
@@ -76,8 +76,13 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1998-05-24
 - [reg. 77 Modification of section 23(5) of the Act](regulation/77.md)
 - [reg. 21ZA Treatment of refugees](regulation/21ZA.md)
 - [reg. 22A Reduction in applicable amount where the claimant is appealing against a decision that he is not incapable of work](regulation/22A.md)
+- [reg. 23A Income of participants in the self-employment route of the Employment Option of the New Deal](regulation/23A.md)
 - [reg. 25A Child support](regulation/25A.md)
 - [reg. 2A Disapplication of section 1(1A) of the Administration Act](regulation/2A.md)
+- [reg. 39A Interpretation](regulation/39A.md)
+- [reg. 39B Treatment of gross receipts of participants in the self-employment route of the Employment Option of the New Deal](regulation/39B.md)
+- [reg. 39C Calculation of income of participants in the self-employment route of the Employment Option of the New Deal](regulation/39C.md)
+- [reg. 39D Deduction in respect of tax for participants in the self-employment route of the Employment Option of the New Deal](regulation/39D.md)
 - [reg. 3A Permitted period](regulation/3A.md)
 - [reg. 4ZA Prescribed categories of person](regulation/4ZA.md)
 - [reg. 51A Diminishing notional capital rule](regulation/51A.md)
@@ -228,7 +233,9 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1998-05-24
 - [Sch. 9, para. 15A](schedule/9/paragraph/15A.md)
 - [Sch. 9, para. 15B](schedule/9/paragraph/15B.md)
 - [Sch. 9, para. 30A](schedule/9/paragraph/30A.md)
+- [Sch. 9, para. 30ZA](schedule/9/paragraph/30ZA.md)
 - [Sch. 9, para. 4A](schedule/9/paragraph/4A.md)
+- [Sch. 9, para. 64n1](schedule/9/paragraph/64n1.md)
 - [Sch. 10, para. 1](schedule/10/paragraph/1.md)
 - [Sch. 10, para. 2](schedule/10/paragraph/2.md)
 - [Sch. 10, para. 3](schedule/10/paragraph/3.md)
@@ -279,6 +286,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1998-05-24
 - [Sch. 10, para. 49](schedule/10/paragraph/49.md)
 - [Sch. 10, para. 50](schedule/10/paragraph/50.md)
 - [Sch. 10, para. 51](schedule/10/paragraph/51.md)
+- [Sch. 10, para. 52](schedule/10/paragraph/52.md)
 - [Sch. 10, para. 23A](schedule/10/paragraph/23A.md)
 - [Sch. 1B, para. 1 Lone parents](schedule/1B/paragraph/1.md)
 - [Sch. 1B, para. 2 Single persons looking after foster children](schedule/1B/paragraph/2.md)
