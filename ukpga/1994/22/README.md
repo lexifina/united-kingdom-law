@@ -2,9 +2,9 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2001-07-01, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2002-07-24, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/1994/22/2001-07-01
+Source: https://www.legislation.gov.uk/ukpga/1994/22/2002-07-24
 
 ## Contents
 
@@ -63,12 +63,13 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2001-07-01
     - [s. 29 Penalty for using or keeping unlicensed vehicle.](section/29.md)
     - [s. 30 Additional liability for keeper of unlicensed vehicle.](section/30.md)
     - [s. 31 Relevant period for purposes of section 30.](section/31.md)
-    - [s. 32 Sections 29 to 31: supplementary.](section/32.md)
-    - [s. 32A Immobilisation, removal and disposal of vehicles.](section/32A.md)
   - Offence of being registered keeper of unlicensed vehicle
     - [s. 31A Offence by registered keeper where vehicle unlicensed](section/31A.md)
     - [s. 31B Exceptions to section 31A](section/31B.md)
     - [s. 31C Penalties for offences under section 31A](section/31C.md)
+  - Offences under sections 29 and 31A: supplementary
+    - [s. 32 Sections 29 to 31: supplementary.](section/32.md)
+    - [s. 32A Immobilisation, removal and disposal of vehicles.](section/32A.md)
   - Other offences relating to licences
     - [s. 33 Not exhibiting licence.](section/33.md)
     - [s. 34 Trade licences: penalties.](section/34.md)
@@ -149,9 +150,9 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2001-07-01
     - Vehicles to which this Part applies
       - [Sch. 1 para. 1H](schedule/1/paragraph/1H.md)
     - Annual rate of duty
+      - [Sch. 1 para. 1J](schedule/1/paragraph/1J.md)
       - [Sch. 1 para. 1K For the purposes of paragraph 1J, a vehicle to which this Part of this Schedule applies is a “lower-emission van” if—](schedule/1/paragraph/1K.md)
       - [Sch. 1 para. 1L](schedule/1/paragraph/1L.md)
-      - [Sch. 1 para. 1J](schedule/1/paragraph/1J.md)
   - Part II Motorcycles
     - [Sch. 1 para. 2](schedule/1/paragraph/2.md)
   - Part III Buses
