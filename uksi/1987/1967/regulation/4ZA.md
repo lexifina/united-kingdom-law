@@ -3,8 +3,8 @@ title: Income Support (General) Regulations 1987, reg. 4ZA
 heading: Prescribed categories of person
 status: In force
 extent: E+W+S
-version: 1997-10-06
-source: https://www.legislation.gov.uk/uksi/1987/1967/regulation/4ZA/1997-10-06
+version: 2000-04-03
+source: https://www.legislation.gov.uk/uksi/1987/1967/regulation/4ZA/2000-04-03
 ---
 
 # 4ZA Prescribed categories of person
@@ -15,7 +15,7 @@ source: https://www.legislation.gov.uk/uksi/1987/1967/regulation/4ZA/1997-10-06
 
 (3) A student during the period of study falls within a prescribed category of person for the purposes of section 124(1)(e) of the Contributions and Benefits Act only if—
 
-- (a) regulation 70(3)(a) applies to him; or
+- (a) paragraph 1 of Part I of the Schedule to the Social Security (Immigration and Asylum) Consequential Amendments Regulations 2000 applies to him; or
 - (b) paragraph 1, 2, 10, 11, 12, or 18 of Schedule 1B applies to him; or
 - (c) any other paragraph of Schedule 1B applies to him and he has a partner who is also a student, and either he or his partner is treated as responsible for a child or young person, but this provision shall apply only for the period of the summer vacation appropriate to his course.
 
