@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2003-07-10, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2003-09-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2003-07-10
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2003-09-01
 
 ## Contents
 
@@ -981,17 +981,17 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2003-07-10
       - [Sch. 23 para. 16](schedule/23/paragraph/16.md)
     - Timing of relief
       - [Sch. 23 para. 17](schedule/23/paragraph/17.md)
-  - Part 4 Provisions applying in case of shares subject to forfeiture
-    - Introduction
-      - [Sch. 23 para. 18](schedule/23/paragraph/18.md)
-    - Meaning of shares being “subject to forfeiture”
-      - [Sch. 23 para. 19](schedule/23/paragraph/19.md)
-    - Income tax position of the employee in case of shares subject to forfeiture
-      - [Sch. 23 para. 20](schedule/23/paragraph/20.md)
-    - Amount of relief in case of shares subject to forfeiture
-      - [Sch. 23 para. 21](schedule/23/paragraph/21.md)
-    - Timing of relief in case of shares subject to forfeiture
-      - [Sch. 23 para. 22](schedule/23/paragraph/22.md)
+  - Part 4 Provisions applying in case of restricted shares
+    - [Sch. 23 para. 18 Introduction](schedule/23/paragraph/18.md)
+    - [Sch. 23 para. 19 Meaning of “restricted shares”](schedule/23/paragraph/19.md)
+    - [Sch. 23 para. 20 Income tax position of employee in case of restricted shares](schedule/23/paragraph/20.md)
+    - [Sch. 23 para. 21 Amount of relief in case of restricted shares](schedule/23/paragraph/21.md)
+    - [Sch. 23 para. 22 Timing of relief in case of restricted shares](schedule/23/paragraph/22.md)
+  - Part 4A Provisions applying in case of convertible shares
+    - [Sch. 23 para. 22A Introduction](schedule/23/paragraph/22A.md)
+    - [Sch. 23 para. 22B Meaning of “convertible shares”](schedule/23/paragraph/22B.md)
+    - [Sch. 23 para. 22C Amount of relief in case of convertible shares](schedule/23/paragraph/22C.md)
+    - [Sch. 23 para. 22D Timing of relief in case of convertible shares](schedule/23/paragraph/22D.md)
   - Part 5 Supplementary provisions
     - Transfer of business within a group
       - [Sch. 23 para. 23](schedule/23/paragraph/23.md)
@@ -1001,7 +1001,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2003-07-10
       - [Sch. 23 para. 25](schedule/23/paragraph/25.md)
     - Meaning of “employment”
       - [Sch. 23 para. 26](schedule/23/paragraph/26.md)
-    - Exercise of option after death of employee or recipient
+    - Acquisition of shares pursuant to option after death of employee or recipient
       - [Sch. 23 para. 27](schedule/23/paragraph/27.md)
     - Meaning of “group company” and “parent company”
       - [Sch. 23 para. 28](schedule/23/paragraph/28.md)
