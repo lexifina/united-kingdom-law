@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 1988-09-12, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1988-12-12, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/1988-09-12
+Source: https://www.legislation.gov.uk/uksi/1987/1967/1988-12-12
 
 ## Contents
 
@@ -31,7 +31,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1988-09-12
 - [reg. 21 Special cases](regulation/21.md)
 - [reg. 22 Reductions in applicable amounts in certain cases of actual or notional unemployment benefit disqualification](regulation/22.md)
 - [reg. 23 Calculation of income and capital of members of claimant’s family and of a polygamous marriage](regulation/23.md)
-- [reg. 24 Treatment of charitable or voluntary payments](regulation/24.md)
 - [reg. 25 Liable relative payments](regulation/25.md)
 - [reg. 26 Calculation of income and capital of students](regulation/26.md)
 - [reg. 27 Rounding of fractions](regulation/27.md)
@@ -40,7 +39,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1988-09-12
 - [reg. 30 Calculation of earnings of self-employed earners](regulation/30.md)
 - [reg. 31 Date on which income is treated as paid](regulation/31.md)
 - [reg. 32 Calculation of weekly amount of income](regulation/32.md)
-- [reg. 33 Weekly amount of charitable or voluntary payment](regulation/33.md)
 - [reg. 35 Earnings of employed earners](regulation/35.md)
 - [reg. 36 Calculation of net earnings of employed earners](regulation/36.md)
 - [reg. 37 Earnings of self-employed earners](regulation/37.md)
@@ -224,6 +222,10 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1988-09-12
 - [Sch. 9, para. 38](schedule/9/paragraph/38.md)
 - [Sch. 9, para. 39](schedule/9/paragraph/39.md)
 - [Sch. 9, para. 40](schedule/9/paragraph/40.md)
+- [Sch. 9, para. 41](schedule/9/paragraph/41.md)
+- [Sch. 9, para. 42](schedule/9/paragraph/42.md)
+- [Sch. 9, para. 43](schedule/9/paragraph/43.md)
+- [Sch. 9, para. 44](schedule/9/paragraph/44.md)
 - [Sch. 9, para. 4A](schedule/9/paragraph/4A.md)
 - [Sch. 10, para. 1](schedule/10/paragraph/1.md)
 - [Sch. 10, para. 2](schedule/10/paragraph/2.md)
@@ -256,6 +258,10 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1988-09-12
 - [Sch. 10, para. 29](schedule/10/paragraph/29.md)
 - [Sch. 10, para. 30](schedule/10/paragraph/30.md)
 - [Sch. 10, para. 31](schedule/10/paragraph/31.md)
+- [Sch. 10, para. 32](schedule/10/paragraph/32.md)
+- [Sch. 10, para. 33](schedule/10/paragraph/33.md)
+- [Sch. 10, para. 34](schedule/10/paragraph/34.md)
+- [Sch. 10, para. 35](schedule/10/paragraph/35.md)
 - [Sch. 1A, para. 1](schedule/1A/paragraph/1.md)
 - [Sch. 1A, para. 2](schedule/1A/paragraph/2.md)
 - [Sch. 1A, para. 3](schedule/1A/paragraph/3.md)
