@@ -2,9 +2,9 @@
 
 S.I. 1998/1870. Made 1998-07-31.
 
-The files here are the text legislation.gov.uk publishes as in force from 1998-10-01, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1999-04-06, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1998/1870/1998-10-01
+Source: https://www.legislation.gov.uk/uksi/1998/1870/1999-04-06
 
 ## Contents
 
@@ -43,3 +43,4 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/1998-10-01
 - [reg. 33 Inspection of records by officer of the Board](regulation/33.md)
 - [reg. 34 Capital gains tax—adaptation of enactments](regulation/34.md)
 - [reg. 35 Administration of tax in relation to accounts—supplementary](regulation/35.md)
+- [reg. 36 Application of the provisions of Chapter II of Part XIII of the Taxes Act to policies where an investor ceases to be or was not entitled to relief from tax](regulation/36.md)
