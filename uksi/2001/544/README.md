@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2005-01-14, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2005-04-06, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2005-01-14
+Source: https://www.legislation.gov.uk/uksi/2001/544/2005-04-06
 
 ## Contents
 
@@ -116,6 +116,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2005-01-14
 - [art. 39C Other exclusions](article/39C.md)
 - [art. 51A Information society services](article/51A.md)
 - [art. 52A Information society services](article/52A.md)
+- [art. 52B Providing basic advice on stakeholder products](article/52B.md)
 - [art. 53A Advising on regulated mortgage contracts](article/53A.md)
 - [art. 54A Advice given in the course of administration by authorised person](article/54A.md)
 - [art. 58A Information society services](article/58A.md)
