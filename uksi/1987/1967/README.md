@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 1999-08-30, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1999-09-06, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/1999-08-30
+Source: https://www.legislation.gov.uk/uksi/1987/1967/1999-09-06
 
 ## Contents
 
@@ -75,7 +75,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1999-08-30
 - [reg. 76 Reduction in certain cases](regulation/76.md)
 - [reg. 77 Modification of section 23(5) of the Act](regulation/77.md)
 - [reg. 21ZA Treatment of refugees](regulation/21ZA.md)
-- [reg. 22A Reduction in applicable amount where the claimant is appealing against a decision that he is not incapable of work](regulation/22A.md)
+- [reg. 22A Reduction in applicable amount where the claimant is appealing against a decision which embodies a determination that he is not incapable of work](regulation/22A.md)
 - [reg. 23A Income of participants in the self-employment route of the Employment Option of the New Deal](regulation/23A.md)
 - [reg. 25A Child support](regulation/25A.md)
 - [reg. 2A Disapplication of section 1(1A) of the Administration Act](regulation/2A.md)
@@ -315,11 +315,11 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1999-08-30
 - [Sch. 1B, para. 21 Persons from abroad](schedule/1B/paragraph/21.md)
 - [Sch. 1B, para. 22 Persons in custody](schedule/1B/paragraph/22.md)
 - [Sch. 1B, para. 23 Member of couple looking after children while other member temporarily abroad](schedule/1B/paragraph/23.md)
-- [Sch. 1B, para. 24 Persons appealing against a decision that they are not incapable of work](schedule/1B/paragraph/24.md)
-- [Sch. 1B, para. 25 Persons appealing against a decision that they are not incapable of work](schedule/1B/paragraph/25.md)
-- [Sch. 1B, para. 26 Persons appealing against a decision that they are not incapable of work](schedule/1B/paragraph/26.md)
-- [Sch. 1B, para. 27 Persons appealing against a decision that they are not incapable of work](schedule/1B/paragraph/27.md)
-- [Sch. 1B, para. 28 Persons appealing against a decision that they are not incapable of work](schedule/1B/paragraph/28.md)
+- [Sch. 1B, para. 24 Persons appealing against a decision which embodies a determination that they are not incapable of work](schedule/1B/paragraph/24.md)
+- [Sch. 1B, para. 25 Persons appealing against a decision which embodies a determination that they are not incapable of work](schedule/1B/paragraph/25.md)
+- [Sch. 1B, para. 26 Persons appealing against a decision which embodies a determination that they are not incapable of work](schedule/1B/paragraph/26.md)
+- [Sch. 1B, para. 27 Persons appealing against a decision which embodies a determination that they are not incapable of work](schedule/1B/paragraph/27.md)
+- [Sch. 1B, para. 28 Persons appealing against a decision which embodies a determination that they are not incapable of work](schedule/1B/paragraph/28.md)
 - [Sch. 3A, para. 1 Interpretation](schedule/3A/paragraph/1.md)
 - [Sch. 3A, para. 2 Protected sum](schedule/3A/paragraph/2.md)
 - [Sch. 3A, para. 3 Persons not entitled to a protected sum](schedule/3A/paragraph/3.md)
