@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2000-06-26, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2000-07-31, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2000-06-26
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2000-07-31
 
 ## Contents
 
@@ -300,7 +300,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2000-06-26
 - [Sch. 10, para. 60](schedule/10/paragraph/60.md)
 - [Sch. 10, para. 23A](schedule/10/paragraph/23A.md)
 - [Sch. 10, para. 57n1](schedule/10/paragraph/57n1.md)
-- [Sch. 1B, para. Persons appealing against a decision which embodies a determination that they are not incapable of work](schedule/1B/paragraph.md)
 - [Sch. 1B, para. 1 Lone parents](schedule/1B/paragraph/1.md)
 - [Sch. 1B, para. 2 Single persons looking after foster children](schedule/1B/paragraph/2.md)
 - [Sch. 1B, para. 3 Persons temporarily looking after another person](schedule/1B/paragraph/3.md)
