@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 1997-03-13, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1997-04-07, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/1997-03-13
+Source: https://www.legislation.gov.uk/uksi/1996/207/1997-04-07
 
 ## Contents
 
@@ -193,7 +193,6 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/1997-03-13
 - [Sch. 1, para. 6](schedule/1/paragraph/6.md)
 - [Sch. 1, para. 7](schedule/1/paragraph/7.md)
 - [Sch. 1, para. 8](schedule/1/paragraph/8.md)
-- [Sch. 1, para. 9 Lone Parent Premium](schedule/1/paragraph/9.md)
 - [Sch. 1, para. 10 Pensioner premium for persons over 60](schedule/1/paragraph/10.md)
 - [Sch. 1, para. 11 Pensioner premium where claimant’s partner has attained the age of 75](schedule/1/paragraph/11.md)
 - [Sch. 1, para. 12 Higher Pensioner Premium](schedule/1/paragraph/12.md)
@@ -312,6 +311,10 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/1997-03-13
 - [Sch. 7, para. 53](schedule/7/paragraph/53.md)
 - [Sch. 7, para. 54](schedule/7/paragraph/54.md)
 - [Sch. 7, para. 55](schedule/7/paragraph/55.md)
+- [Sch. 7, para. 56](schedule/7/paragraph/56.md)
+- [Sch. 7, para. 57](schedule/7/paragraph/57.md)
+- [Sch. 7, para. 58](schedule/7/paragraph/58.md)
+- [Sch. 7, para. 59](schedule/7/paragraph/59.md)
 - [Sch. 7, para. 16A](schedule/7/paragraph/16A.md)
 - [Sch. 8, para. 1](schedule/8/paragraph/1.md)
 - [Sch. 8, para. 2](schedule/8/paragraph/2.md)
