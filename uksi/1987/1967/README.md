@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2003-10-01, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2003-10-06, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2003-10-01
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2003-10-06
 
 ## Contents
 
@@ -113,7 +113,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2003-10-01
 - [Sch. 2, para. 14B Person in receipt of benefit](schedule/2/paragraph/14B.md)
 - [Sch. 2, para. 14ZA Carer premium](schedule/2/paragraph/14ZA.md)
 - [Sch. 2, para. 1A](schedule/2/paragraph/1A.md)
-- [Sch. 2, para. 2An2](schedule/2/paragraph/2An2.md)
 - [Sch. 2, para. 8A Bereavement Premium](schedule/2/paragraph/8A.md)
 - [Sch. 2, para. 9A Pensioner premium for persons 75 and over](schedule/2/paragraph/9A.md)
 - [Sch. 3, para. 1 Housing Costs](schedule/3/paragraph/1.md)
@@ -155,6 +154,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2003-10-01
 - [Sch. 8, para. 15A](schedule/8/paragraph/15A.md)
 - [Sch. 8, para. 15B](schedule/8/paragraph/15B.md)
 - [Sch. 8, para. 15C](schedule/8/paragraph/15C.md)
+- [Sch. 8, para. 1A](schedule/8/paragraph/1A.md)
 - [Sch. 8, para. 6A](schedule/8/paragraph/6A.md)
 - [Sch. 8, para. 6B](schedule/8/paragraph/6B.md)
 - [Sch. 9, para. 1](schedule/9/paragraph/1.md)
@@ -230,7 +230,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2003-10-01
 - [Sch. 9, para. 77](schedule/9/paragraph/77.md)
 - [Sch. 9, para. 11A](schedule/9/paragraph/11A.md)
 - [Sch. 9, para. 15A](schedule/9/paragraph/15A.md)
-- [Sch. 9, para. 15B](schedule/9/paragraph/15B.md)
 - [Sch. 9, para. 30A](schedule/9/paragraph/30A.md)
 - [Sch. 9, para. 30ZA](schedule/9/paragraph/30ZA.md)
 - [Sch. 9, para. 4A](schedule/9/paragraph/4A.md)
@@ -321,7 +320,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2003-10-01
 - [Sch. 1B, para. 14 Pregnancy](schedule/1B/paragraph/14.md)
 - [Sch. 1B, para. 15 Persons in education](schedule/1B/paragraph/15.md)
 - [Sch. 1B, para. 16 Certain persons aged 50 who have not been in remunerative work for 10 years](schedule/1B/paragraph/16.md)
-- [Sch. 1B, para. 17 Persons aged 60 or over](schedule/1B/paragraph/17.md)
 - [Sch. 1B, para. 18 Refugees](schedule/1B/paragraph/18.md)
 - [Sch. 1B, para. 19 Persons required to attend court](schedule/1B/paragraph/19.md)
 - [Sch. 1B, para. 20 Persons affected by a trade dispute](schedule/1B/paragraph/20.md)
