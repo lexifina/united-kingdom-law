@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2003-10-01, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2003-12-10, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2003-10-01
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2003-12-10
 
 ## Contents
 
@@ -167,6 +167,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2003-10-01
 - [reg. 155A Decisions taken by officers of the Inland Revenue in respect of contributions which are prescribed for the purposes of section 8(1)(m) of the Transfer Act](regulation/155A.md)
 - [reg. 22A Amounts to be treated as earnings in connection with the use of qualifying vehicles other than cycles](regulation/22A.md)
 - [reg. 80A Returns rendered electronically on another’s behalf](regulation/80A.md)
+- [reg. 94A Exception from Class 4 liability in respect of certain amounts chargeable to income tax under Schedule D](regulation/94A.md)
 - [Sch. 2, para. 1 Calculation of earnings](schedule/2/paragraph/1.md)
 - [Sch. 2, para. 2 Calculation of earnings in respect of beneficial interest in assets within Part IV of Schedule 3](schedule/2/paragraph/2.md)
 - [Sch. 2, para. 3 Valuation of beneficial interest in units in a unit trust scheme](schedule/2/paragraph/3.md)
@@ -209,6 +210,8 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2003-10-01
 - [Sch. 3, para. 6](schedule/3/part/V/paragraph/6.md)
 - [Sch. 3, para. 7](schedule/3/part/V/paragraph/7.md)
 - [Sch. 3, para. 8](schedule/3/part/V/paragraph/8.md)
+- [Sch. 3, para. 5A](schedule/3/part/V/paragraph/5A.md)
+- [Sch. 3, para. 5B](schedule/3/part/V/paragraph/5B.md)
 - [Sch. 3, para. 6A Meal vouchers](schedule/3/part/V/paragraph/6A.md)
 - [Sch. 3, para. 1 Pension payments and pension contributions to be disregarded](schedule/3/part/VI/paragraph/1.md)
 - [Sch. 3, para. 2 Personal pension contributions by employers](schedule/3/part/VI/paragraph/2.md)
@@ -225,7 +228,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2003-10-01
 - [Sch. 3, para. 6 Payments to Jobmatch participants](schedule/3/part/VII/paragraph/6.md)
 - [Sch. 3, para. 7 Vouchers provided to Jobmatch participants](schedule/3/part/VII/paragraph/7.md)
 - [Sch. 3, para. 8 Employment Retention and Advancement payments](schedule/3/part/VII/paragraph/8.md)
-- [Sch. 3, para. 9 Incapacity Benefit Return to Work Credit payments](schedule/3/part/VII/paragraph/9.md)
+- [Sch. 3, para. 9 Return to Work Credit](schedule/3/part/VII/paragraph/9.md)
 - [Sch. 3, para. 1 Travelling, relocation and incidental expenses disregarded](schedule/3/part/VIII/paragraph/1.md)
 - [Sch. 3, para. 2 Relocation expenses](schedule/3/part/VIII/paragraph/2.md)
 - [Sch. 3, para. 3 Travelling expenses—general](schedule/3/part/VIII/paragraph/3.md)
