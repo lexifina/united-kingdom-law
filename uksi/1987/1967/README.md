@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 1990-09-01, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1990-10-01, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/1990-09-01
+Source: https://www.legislation.gov.uk/uksi/1987/1967/1990-10-01
 
 ## Contents
 
@@ -83,6 +83,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1990-09-01
 - [reg. 10A Actively seeking employment](regulation/10A.md)
 - [reg. 13A Persons under 18 years](regulation/13A.md)
 - [reg. 3A Permitted period](regulation/3A.md)
+- [reg. 51A Diminishing notional capital rule](regulation/51A.md)
 - [reg. 66A Treatment of student loans](regulation/66A.md)
 - [Sch. 1, para. 1 Lone parents](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2 Single persons looking after foster children](schedule/1/paragraph/2.md)
@@ -125,6 +126,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1990-09-01
 - [Sch. 2, para. 16](schedule/2/paragraph/16.md)
 - [Sch. 2, para. 14A Persons in receipt of concessionary payments](schedule/2/paragraph/14A.md)
 - [Sch. 2, para. 14B Person in receipt of benefit](schedule/2/paragraph/14B.md)
+- [Sch. 2, para. 14ZA Carer premium](schedule/2/paragraph/14ZA.md)
 - [Sch. 2, para. 9A Pensioner premium for persons 75 and over](schedule/2/paragraph/9A.md)
 - [Sch. 3, para. 1 Eligible Housing Costs](schedule/3/paragraph/1.md)
 - [Sch. 3, para. 2 Basic condition of entitlement to housing costs](schedule/3/paragraph/2.md)
@@ -217,6 +219,9 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1990-09-01
 - [Sch. 9, para. 45](schedule/9/paragraph/45.md)
 - [Sch. 9, para. 46](schedule/9/paragraph/46.md)
 - [Sch. 9, para. 47](schedule/9/paragraph/47.md)
+- [Sch. 9, para. 48](schedule/9/paragraph/48.md)
+- [Sch. 9, para. 49](schedule/9/paragraph/49.md)
+- [Sch. 9, para. 50](schedule/9/paragraph/50.md)
 - [Sch. 9, para. 4A](schedule/9/paragraph/4A.md)
 - [Sch. 10, para. 1](schedule/10/paragraph/1.md)
 - [Sch. 10, para. 2](schedule/10/paragraph/2.md)
@@ -255,6 +260,10 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1990-09-01
 - [Sch. 10, para. 35](schedule/10/paragraph/35.md)
 - [Sch. 10, para. 36](schedule/10/paragraph/36.md)
 - [Sch. 10, para. 37](schedule/10/paragraph/37.md)
+- [Sch. 10, para. 38](schedule/10/paragraph/38.md)
+- [Sch. 10, para. 39](schedule/10/paragraph/39.md)
+- [Sch. 10, para. 40](schedule/10/paragraph/40.md)
+- [Sch. 10, para. 41](schedule/10/paragraph/41.md)
 - [Sch. 1A, para. 1](schedule/1A/paragraph/1.md)
 - [Sch. 1A, para. 2](schedule/1A/paragraph/2.md)
 - [Sch. 1A, para. 3](schedule/1A/paragraph/3.md)
