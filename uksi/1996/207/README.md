@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the instrument as made. This is the oldest version in this history; later versions follow it.
+The files here are the text legislation.gov.uk publishes as in force from 1996-10-07, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/made
+Source: https://www.legislation.gov.uk/uksi/1996/207/1996-10-07
 
 ## Contents
 
@@ -147,7 +147,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/made
 - [reg. 137 Disregard of contribution](regulation/137.md)
 - [reg. 138 Income treated as capital](regulation/138.md)
 - [reg. 139 Disregard of changes occurring during summer vacation](regulation/139.md)
-- [reg. 140 Meaning of “person in hardship”](regulation/140.md)
+- [reg. 140 Meaning of “person in hardship"](regulation/140.md)
 - [reg. 141 Circumstances in which an income-based jobseeker’s allowance is payable to a person in hardship](regulation/141.md)
 - [reg. 142 Further circumstances in which an income-based jobseeker’s allowance is payable to a person in hardship](regulation/142.md)
 - [reg. 143 Conditions for hardship payments](regulation/143.md)
@@ -180,6 +180,17 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/made
 - [reg. 170 Persons in receipt of a training allowance](regulation/170.md)
 - [reg. 171 Trade disputes: exemptions from section 15 of the Act](regulation/171.md)
 - [reg. 172 Trade disputes: prescribed sum](regulation/172.md)
+- [reg. 65A Attendance, information and evidence](regulation/65A.md)
+- [reg. 74A Person in receipt of a training allowance](regulation/74A.md)
+- [reg. 87A Transitional supplement to income-based jobseeker’s allowance](regulation/87A.md)
+- [Sch. 1, para. 1](schedule/1/paragraph/1.md)
+- [Sch. 1, para. 2](schedule/1/paragraph/2.md)
+- [Sch. 1, para. 3](schedule/1/paragraph/3.md)
+- [Sch. 1, para. 4](schedule/1/paragraph/4.md)
+- [Sch. 1, para. 5](schedule/1/paragraph/5.md)
+- [Sch. 1, para. 6](schedule/1/paragraph/6.md)
+- [Sch. 1, para. 7](schedule/1/paragraph/7.md)
+- [Sch. 1, para. 8](schedule/1/paragraph/8.md)
 - [Sch. 1, para. 9 Lone Parent Premium](schedule/1/paragraph/9.md)
 - [Sch. 1, para. 10 Pensioner premium for persons over 60](schedule/1/paragraph/10.md)
 - [Sch. 1, para. 11 Pensioner premium where claimant’s partner has attained the age of 75](schedule/1/paragraph/11.md)
@@ -192,14 +203,6 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/made
 - [Sch. 1, para. 18 Persons in receipt of concessionary payments](schedule/1/paragraph/18.md)
 - [Sch. 1, para. 19 Person in receipt of benefit](schedule/1/paragraph/19.md)
 - [Sch. 1, para. 21](schedule/1/paragraph/21.md)
-- [Sch. 1, para. 1](schedule/1/part/1/paragraph/1.md)
-- [Sch. 1, para. 2](schedule/1/part/1/paragraph/2.md)
-- [Sch. 1, para. 3](schedule/1/part/1/paragraph/3.md)
-- [Sch. 1, para. 4](schedule/1/part/II/paragraph/4.md)
-- [Sch. 1, para. 5](schedule/1/part/III/paragraph/5.md)
-- [Sch. 1, para. 6](schedule/1/part/III/paragraph/6.md)
-- [Sch. 1, para. 7](schedule/1/part/III/paragraph/7.md)
-- [Sch. 1, para. 8](schedule/1/part/III/paragraph/8.md)
 - [Sch. 2, para. 1 Housing Costs](schedule/2/paragraph/1.md)
 - [Sch. 2, para. 2 Circumstances in which a person is liable to meet housing costs](schedule/2/paragraph/2.md)
 - [Sch. 2, para. 3 Circumstances in which a person is to be treated as occupying a dwelling as his home](schedule/2/paragraph/3.md)
@@ -225,9 +228,9 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/made
 - [Sch. 4, para. 4](schedule/4/paragraph/4.md)
 - [Sch. 4, para. 5 Residential care homes](schedule/4/paragraph/5.md)
 - [Sch. 4, para. 6 Nursing homes](schedule/4/paragraph/6.md)
-- [Sch. 4, para. 7 Nursing homes](schedule/4/paragraph/7.md)
-- [Sch. 4, para. 8 Nursing homes](schedule/4/paragraph/8.md)
-- [Sch. 4, para. 9 Nursing homes](schedule/4/paragraph/9.md)
+- [Sch. 4, para. 7](schedule/4/paragraph/7.md)
+- [Sch. 4, para. 8](schedule/4/paragraph/8.md)
+- [Sch. 4, para. 9](schedule/4/paragraph/9.md)
 - [Sch. 4, para. 10 Circumstances in which the maximum is not to apply](schedule/4/paragraph/10.md)
 - [Sch. 4, para. 11 Personal allowances](schedule/4/paragraph/11.md)
 - [Sch. 5, para. 18 Rounding of fractions](schedule/5/paragraph/18.md)
@@ -307,6 +310,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/made
 - [Sch. 7, para. 53](schedule/7/paragraph/53.md)
 - [Sch. 7, para. 54](schedule/7/paragraph/54.md)
 - [Sch. 7, para. 55](schedule/7/paragraph/55.md)
+- [Sch. 7, para. 16A](schedule/7/paragraph/16A.md)
 - [Sch. 8, para. 1](schedule/8/paragraph/1.md)
 - [Sch. 8, para. 2](schedule/8/paragraph/2.md)
 - [Sch. 8, para. 3](schedule/8/paragraph/3.md)
