@@ -2,9 +2,9 @@
 
 S.I. 1998/1870. Made 1998-07-31.
 
-The files here are the text legislation.gov.uk publishes as in force from 2004-07-22, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2004-12-07, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1998/1870/2004-07-22
+Source: https://www.legislation.gov.uk/uksi/1998/1870/2004-12-07
 
 ## Contents
 
@@ -16,7 +16,7 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2004-07-22
 - [reg. 6 General investment rules](regulation/6.md)
 - [reg. 7 Qualifying investments for a stocks and shares component](regulation/7.md)
 - [reg. 8 Qualifying investments for a cash component](regulation/8.md)
-- [reg. 9 Qualifying investments for an insurance component](regulation/9.md)
+- [reg. 9 Insurance policies](regulation/9.md)
 - [reg. 10 Qualifying individuals who may invest under an account](regulation/10.md)
 - [reg. 11 Account investor ceasing to qualify](regulation/11.md)
 - [reg. 12 Conditions for application to subscribe to an account](regulation/12.md)
@@ -29,7 +29,7 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2004-07-22
 - [reg. 20 Account manager ceasing to qualify](regulation/20.md)
 - [reg. 21 Transfer of accounts to other account managers](regulation/21.md)
 - [reg. 22 Exemption from tax of account income and gains](regulation/22.md)
-- [reg. 23 Interest on cash deposits held under a stocks and shares component or insurance component](regulation/23.md)
+- [reg. 23 Interest on cash deposits held under a stocks and shares component...](regulation/23.md)
 - [reg. 24 Tax liabilities and reliefs—account manager to act on behalf of account investor](regulation/24.md)
 - [reg. 25 Repayments in respect of tax to account manager—interim claims](regulation/25.md)
 - [reg. 26 Repayments in respect of tax to account manager—annual returns and annual claims](regulation/26.md)
@@ -45,3 +45,4 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2004-07-22
 - [reg. 36 Application of the provisions of Chapter II of Part XIII of the Taxes Act to policies where an investor ceases to be or was not entitled to relief from tax](regulation/36.md)
 - [reg. 4A Repair of certain incompatible accounts](regulation/4A.md)
 - [reg. 4B Closure of mini-account or TESSA only account prior to the opening of the same type of account to be disregarded once](regulation/4B.md)
+- [reg. 4C Removal of insurance components at 6th April 2005](regulation/4C.md)
