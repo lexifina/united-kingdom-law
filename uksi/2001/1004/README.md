@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2004-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2004-05-17, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2004-04-06
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2004-05-17
 
 ## Contents
 
@@ -161,7 +161,9 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2004-04-06
 - [reg. 157 Revocations](regulation/157.md)
 - [reg. 155A Decisions taken by officers of the Inland Revenue in respect of contributions which are prescribed for the purposes of section 8(1)(m) of the Transfer Act](regulation/155A.md)
 - [reg. 22A Amounts to be treated as earnings in connection with the use of qualifying vehicles other than cycles](regulation/22A.md)
+- [reg. 50A Class 3 contributions: tax years 1996-97 to 2001-02](regulation/50A.md)
 - [reg. 52A Return of contributions paid in excess of maxima prescribed in regulation 21](regulation/52A.md)
+- [reg. 65A Amount of Class 3 contributions payable by virtue of regulation 50A](regulation/65A.md)
 - [reg. 90A Whether information has been delivered electronically](regulation/90A.md)
 - [reg. 90B Proof of content of electronic delivery](regulation/90B.md)
 - [reg. 90C Proof of identity of person sending or receiving electronic delivery](regulation/90C.md)
