@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2002-06-05, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2002-08-21, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2002-06-05
+Source: https://www.legislation.gov.uk/uksi/2001/544/2002-08-21
 
 ## Contents
 
@@ -72,7 +72,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2002-06-05
 - [art. 62 Arranging administration by authorised person](article/62.md)
 - [art. 63 Administration pursuant to agreement with authorised person](article/63.md)
 - [art. 64 Agreeing to carry on specified kinds of activity](article/64.md)
-- [art. 65 Overseas persons](article/65.md)
+- [art. 65 Overseas persons etc](article/65.md)
 - [art. 66 Trustees, nominees and personal representatives](article/66.md)
 - [art. 67 Activities carried on in the course of a profession or non-investment business](article/67.md)
 - [art. 68 Activities carried on in connection with the sale of goods or supply of services](article/68.md)
@@ -99,8 +99,16 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2002-06-05
 - [art. 89 Rights to or interests in investments](article/89.md)
 - [art. 90 Consequential amendments of the Consumer Credit Act 1974](article/90.md)
 - [art. 91 Consequential amendments of subordinate legislation under the Consumer Credit Act 1974](article/91.md)
+- [art. 12A Information society services](article/12A.md)
+- [art. 51A Information society services](article/51A.md)
+- [art. 52A Information society services](article/52A.md)
+- [art. 58A Information society services](article/58A.md)
+- [art. 60A Information society services](article/60A.md)
+- [art. 63A Information society services](article/63A.md)
+- [art. 72A Information society services](article/72A.md)
 - [art. 74A Electronic money](article/74A.md)
 - [art. 9A Sums received in exchange for electronic money](article/9A.md)
+- [art. 9AA Information society services](article/9AA.md)
 - [art. 9B Issuing electronic money](article/9B.md)
 - [art. 9C Persons certified as small issuers etc.](article/9C.md)
 - [art. 9D Applications for certificates](article/9D.md)
