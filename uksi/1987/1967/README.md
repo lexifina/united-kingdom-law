@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2004-03-29, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2004-04-01, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2004-03-29
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2004-04-01
 
 ## Contents
 
@@ -212,12 +212,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2004-03-29
 - [Sch. 9, para. 56](schedule/9/paragraph/56.md)
 - [Sch. 9, para. 57](schedule/9/paragraph/57.md)
 - [Sch. 9, para. 58](schedule/9/paragraph/58.md)
-- [Sch. 9, para. 59](schedule/9/paragraph/59.md)
-- [Sch. 9, para. 60](schedule/9/paragraph/60.md)
 - [Sch. 9, para. 61](schedule/9/paragraph/61.md)
-- [Sch. 9, para. 62](schedule/9/paragraph/62.md)
-- [Sch. 9, para. 63](schedule/9/paragraph/63.md)
-- [Sch. 9, para. 65](schedule/9/paragraph/65.md)
 - [Sch. 9, para. 66](schedule/9/paragraph/66.md)
 - [Sch. 9, para. 69](schedule/9/paragraph/69.md)
 - [Sch. 9, para. 70](schedule/9/paragraph/70.md)
@@ -227,15 +222,12 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2004-03-29
 - [Sch. 9, para. 74](schedule/9/paragraph/74.md)
 - [Sch. 9, para. 75](schedule/9/paragraph/75.md)
 - [Sch. 9, para. 76](schedule/9/paragraph/76.md)
-- [Sch. 9, para. 77](schedule/9/paragraph/77.md)
-- [Sch. 9, para. 78](schedule/9/paragraph/78.md)
 - [Sch. 9, para. 11A](schedule/9/paragraph/11A.md)
 - [Sch. 9, para. 15A](schedule/9/paragraph/15A.md)
 - [Sch. 9, para. 30A](schedule/9/paragraph/30A.md)
 - [Sch. 9, para. 30ZA](schedule/9/paragraph/30ZA.md)
 - [Sch. 9, para. 4A](schedule/9/paragraph/4A.md)
 - [Sch. 9, para. 5A](schedule/9/paragraph/5A.md)
-- [Sch. 9, para. 62A](schedule/9/paragraph/62A.md)
 - [Sch. 9, para. 64n1](schedule/9/paragraph/64n1.md)
 - [Sch. 10, para. 1](schedule/10/paragraph/1.md)
 - [Sch. 10, para. 2](schedule/10/paragraph/2.md)
@@ -285,10 +277,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2004-03-29
 - [Sch. 10, para. 47](schedule/10/paragraph/47.md)
 - [Sch. 10, para. 48](schedule/10/paragraph/48.md)
 - [Sch. 10, para. 49](schedule/10/paragraph/49.md)
-- [Sch. 10, para. 50](schedule/10/paragraph/50.md)
-- [Sch. 10, para. 51](schedule/10/paragraph/51.md)
 - [Sch. 10, para. 52](schedule/10/paragraph/52.md)
-- [Sch. 10, para. 53](schedule/10/paragraph/53.md)
 - [Sch. 10, para. 56](schedule/10/paragraph/56.md)
 - [Sch. 10, para. 57](schedule/10/paragraph/57.md)
 - [Sch. 10, para. 58](schedule/10/paragraph/58.md)
@@ -302,10 +291,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2004-03-29
 - [Sch. 10, para. 66](schedule/10/paragraph/66.md)
 - [Sch. 10, para. 67](schedule/10/paragraph/67.md)
 - [Sch. 10, para. 68](schedule/10/paragraph/68.md)
-- [Sch. 10, para. 69](schedule/10/paragraph/69.md)
-- [Sch. 10, para. 70](schedule/10/paragraph/70.md)
 - [Sch. 10, para. 23A](schedule/10/paragraph/23A.md)
-- [Sch. 10, para. 50A](schedule/10/paragraph/50A.md)
 - [Sch. 1B, para. 1 Lone parents](schedule/1B/paragraph/1.md)
 - [Sch. 1B, para. 2 Single persons looking after foster children](schedule/1B/paragraph/2.md)
 - [Sch. 1B, para. 3 Persons temporarily looking after another person](schedule/1B/paragraph/3.md)
