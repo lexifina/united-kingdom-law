@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 1997-11-23, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1997-12-01, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/1997-11-23
+Source: https://www.legislation.gov.uk/uksi/1987/1967/1997-12-01
 
 ## Contents
 
@@ -77,6 +77,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1997-11-23
 - [reg. 21ZA Treatment of refugees](regulation/21ZA.md)
 - [reg. 22A Reduction in applicable amount where the claimant is appealing against a decision that he is not incapable of work](regulation/22A.md)
 - [reg. 25A Child support](regulation/25A.md)
+- [reg. 2A Disapplication of section 1(1A) of the Administration Act](regulation/2A.md)
 - [reg. 3A Permitted period](regulation/3A.md)
 - [reg. 4ZA Prescribed categories of person](regulation/4ZA.md)
 - [reg. 51A Diminishing notional capital rule](regulation/51A.md)
