@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2002-11-24, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2002-12-08, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2002-11-24
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2002-12-08
 
 ## Contents
 
@@ -324,6 +324,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2002-11-24
 - [Sch. 1B, para. 25](schedule/1B/paragraph/25.md)
 - [Sch. 1B, para. 28](schedule/1B/paragraph/28.md)
 - [Sch. 1B, para. 14A Parental leave](schedule/1B/paragraph/14A.md)
+- [Sch. 1B, para. 14B Paternity Leave](schedule/1B/paragraph/14B.md)
 - [Sch. 1B, para. 16A Certain persons aged between 55 and 60 whose spouse has died](schedule/1B/paragraph/16A.md)
 - [Sch. 1B, para. 18A](schedule/1B/paragraph/18A.md)
 - [Sch. 1B, para. 26n1](schedule/1B/paragraph/26n1.md)
