@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2004-07-15, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2004-10-31, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2004-07-15
+Source: https://www.legislation.gov.uk/uksi/2001/544/2004-10-31
 
 ## Contents
 
@@ -99,15 +99,32 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2004-07-15
 - [art. 89 Rights to or interests in investments](article/89.md)
 - [art. 90 Consequential amendments of the Consumer Credit Act 1974](article/90.md)
 - [art. 91 Consequential amendments of subordinate legislation under the Consumer Credit Act 1974](article/91.md)
+- [art. 92 Interpretation](article/92.md)
+- [art. 93 Duty to maintain a record of unauthorised persons carrying on insurance mediation activities](article/93.md)
+- [art. 94 Members of designated professional bodies](article/94.md)
+- [art. 95 Exclusion from record where not fit and proper to carry on insurance mediation activities](article/95.md)
+- [art. 96 Exclusion from the record where Authority has exercised its powers under Part XX of the Act](article/96.md)
 - [art. 97 Disapplication of section 49(2) of the Act](article/97.md)
 - [art. 12A Information society services](article/12A.md)
 - [art. 18A Dealing by a company in its own shares](article/18A.md)
+- [art. 25A Arranging regulated mortgage contracts](article/25A.md)
+- [art. 28A Arranging contracts to which the arranger is a party](article/28A.md)
+- [art. 29A Arrangements made in the course of administration by authorised person](article/29A.md)
+- [art. 33A Introducing to authorised persons etc.](article/33A.md)
+- [art. 39A Assisting in the administration and performance of a contract of insurance](article/39A.md)
+- [art. 39B Claims management on behalf of an insurer etc.](article/39B.md)
+- [art. 39C Other exclusions](article/39C.md)
 - [art. 51A Information society services](article/51A.md)
 - [art. 52A Information society services](article/52A.md)
+- [art. 53A Advising on regulated mortgage contracts](article/53A.md)
+- [art. 54A Advice given in the course of administration by authorised person](article/54A.md)
 - [art. 58A Information society services](article/58A.md)
 - [art. 60A Information society services](article/60A.md)
-- [art. 63A Information society services](article/63A.md)
+- [art. 63A Other exclusions](article/63A.md)
 - [art. 72A Information society services](article/72A.md)
+- [art. 72B Activities carried on by a provider of relevant goods or services](article/72B.md)
+- [art. 72C Provision of information on an incidental basis](article/72C.md)
+- [art. 72D Large risks contracts where risk situated outside the EEA](article/72D.md)
 - [art. 74A Electronic money](article/74A.md)
 - [art. 9A Sums received in exchange for electronic money](article/9A.md)
 - [art. 9AA Information society services](article/9AA.md)
