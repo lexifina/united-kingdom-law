@@ -2,9 +2,9 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2000-08-25, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2001-04-01, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/1994/22/2000-08-25
+Source: https://www.legislation.gov.uk/ukpga/1994/22/2001-04-01
 
 ## Contents
 
@@ -158,7 +158,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2000-08-25
     - [Sch. 1 para. 3](schedule/1/paragraph/3.md)
   - Part IV SPECIAL VEHICLES
     - [Sch. 1 para. 4](schedule/1/paragraph/4.md)
-  - Part IVA Special Concessionary Vehicles
+  - Part IVA
     - [Sch. 1 para. 4A](schedule/1/paragraph/4A.md)
     - [Sch. 1 para. 4B](schedule/1/paragraph/4B.md)
     - [Sch. 1 para. 4C](schedule/1/paragraph/4C.md)
@@ -372,12 +372,3 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2000-08-25
   - Part I Repeals
   - Part II Revocations
 - TABLE OF DERIVATIONS
-- Part IVA Special Concessionary Vehicles
-  - [Sch. 1 para. 4A](schedule/1/paragraph/4A.md)
-  - [Sch. 1 para. 4B](schedule/1/paragraph/4B.md)
-  - [Sch. 1 para. 4C](schedule/1/paragraph/4C.md)
-  - [Sch. 1 para. 4D](schedule/1/paragraph/4D.md)
-  - [Sch. 1 para. 4E](schedule/1/paragraph/4E.md)
-  - [Sch. 1 para. 4F](schedule/1/paragraph/4F.md)
-  - [Sch. 1 para. 4G](schedule/1/paragraph/4G.md)
-  - [Sch. 1 para. 4H](schedule/1/paragraph/4H.md)
