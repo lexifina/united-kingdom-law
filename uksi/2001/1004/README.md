@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2004-09-22, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2005-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2004-09-22
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2005-04-06
 
 ## Contents
 
@@ -164,6 +164,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2004-09-22
 - [reg. 50A Class 3 contributions: tax years 1996-97 to 2001-02](regulation/50A.md)
 - [reg. 52A Return of contributions paid in excess of maxima prescribed in regulation 21](regulation/52A.md)
 - [reg. 65A Amount of Class 3 contributions payable by virtue of regulation 50A](regulation/65A.md)
+- [reg. 65B Amount of Class 3 contributions payable after issue of a full gender recognition certificate](regulation/65B.md)
 - [reg. 90A Whether information has been delivered electronically](regulation/90A.md)
 - [reg. 90B Proof of content of electronic delivery](regulation/90B.md)
 - [reg. 90C Proof of identity of person sending or receiving electronic delivery](regulation/90C.md)
@@ -233,7 +234,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2004-09-22
 - [Sch. 3, para. 4 Funded unapproved retirement benefit schemes.](schedule/3/part/VI/paragraph/4.md)
 - [Sch. 3, para. 5 Payments to pension previously taken into account in calculating earnings](schedule/3/part/VI/paragraph/5.md)
 - [Sch. 3, para. 6 Payments in good faith to scheme solely for providing approved benefits.](schedule/3/part/VI/paragraph/6.md)
-- [Sch. 3, para. 7 Pensions exempt from UK taxation under double taxation agreements](schedule/3/part/VI/paragraph/7.md)
+- [Sch. 3, para. 7 Payments to pension schemes exempt from UK taxation under double taxation agreements](schedule/3/part/VI/paragraph/7.md)
 - [Sch. 3, para. 1 Payments in respect of training and similar payment disregarded](schedule/3/part/VII/paragraph/1.md)
 - [Sch. 3, para. 2 Work-related training](schedule/3/part/VII/paragraph/2.md)
 - [Sch. 3, para. 3 Education and training funded by employers](schedule/3/part/VII/paragraph/3.md)
@@ -245,6 +246,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2004-09-22
 - [Sch. 3, para. 9 Return to Work Credit](schedule/3/part/VII/paragraph/9.md)
 - [Sch. 3, para. 10 Working Neighbourhoods Pilot](schedule/3/part/VII/paragraph/10.md)
 - [Sch. 3, para. 11 In-Work Credit](schedule/3/part/VII/paragraph/11.md)
+- [Sch. 3, para. 12 Payments made by employers to earners in full-time attendance at universities &c.](schedule/3/part/VII/paragraph/12.md)
 - [Sch. 3, para. 1 Travelling, relocation and incidental expenses disregarded](schedule/3/part/VIII/paragraph/1.md)
 - [Sch. 3, para. 2 Relocation expenses](schedule/3/part/VIII/paragraph/2.md)
 - [Sch. 3, para. 3 Travelling expenses—general](schedule/3/part/VIII/paragraph/3.md)
