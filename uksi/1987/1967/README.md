@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 1991-10-01, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1991-10-07, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/1991-10-01
+Source: https://www.legislation.gov.uk/uksi/1987/1967/1991-10-07
 
 ## Contents
 
@@ -108,6 +108,8 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1991-10-01
 - [Sch. 1, para. 21 Persons in custody](schedule/1/paragraph/21.md)
 - [Sch. 1, para. 22 Member of couple looking after children while other member temporarily abroad](schedule/1/paragraph/22.md)
 - [Sch. 1, para. 23 Persons taking a child or young person abroad for treatment](schedule/1/paragraph/23.md)
+- [Sch. 1, para. 4A](schedule/1/paragraph/4A.md)
+- [Sch. 1, para. 6A Persons in employment living in residential care homes, nursing homes or residential accommodation](schedule/1/paragraph/6A.md)
 - [Sch. 1, para. 7A](schedule/1/paragraph/7A.md)
 - [Sch. 1, para. 7B](schedule/1/paragraph/7B.md)
 - [Sch. 2, para. 1](schedule/2/paragraph/1.md)
@@ -157,6 +159,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1991-10-01
 - [Sch. 4, para. 15](schedule/4/paragraph/15.md)
 - [Sch. 4, para. 16](schedule/4/paragraph/16.md)
 - [Sch. 4, para. 17](schedule/4/paragraph/17.md)
+- [Sch. 4, para. 18](schedule/4/paragraph/18.md)
 - [Sch. 8, para. 1](schedule/8/paragraph/1.md)
 - [Sch. 8, para. 2](schedule/8/paragraph/2.md)
 - [Sch. 8, para. 3](schedule/8/paragraph/3.md)
