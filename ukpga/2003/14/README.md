@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2004-05-07, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2004-07-22, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2004-05-07
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2004-07-22
 
 ## Contents
 
@@ -71,7 +71,9 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2004-05-07
   - Land transactions
     - [s. 43 Land transactions](section/43.md)
     - [s. 44 Contract and conveyance](section/44.md)
+    - [s. 44A Contract providing for conveyance to third party](section/44A.md)
     - [s. 45 Contract and conveyance: effect of transfer of rights](section/45.md)
+    - [s. 45A Contract providing for conveyance to third party: effect of transfer of rights](section/45A.md)
     - [s. 46 Options and rights of pre-emption](section/46.md)
     - [s. 47 Exchanges](section/47.md)
   - Chargeable interests, chargeable transactions and chargeable consideration
@@ -88,9 +90,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2004-05-07
   - Reliefs
     - [s. 57 Disadvantaged areas relief](section/57.md)
     - [s. 57A Sale and leaseback arrangements](section/57A.md)
-    - [s. 58 Relief for certain exchanges of residential property](section/58.md)
     - [s. 58A Relief for certain acquisitions of residential property](section/58A.md)
-    - [s. 59 Relocation relief](section/59.md)
     - [s. 60 Compulsory purchase facilitating development](section/60.md)
     - [s. 61 Compliance with planning obligations](section/61.md)
     - [s. 62 Group relief and reconstruction or acquisition relief](section/62.md)
@@ -118,6 +118,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2004-05-07
     - [s. 81A Return or further return in consequence of later linked transaction](section/81A.md)
     - [s. 81B Declaration by person authorised to act on behalf of individual](section/81B.md)
     - [s. 82 Loss or destruction of, or damage to, return etc](section/82.md)
+    - [s. 82A Claims not included in returns](section/82A.md)
     - [s. 83 Formal requirements as to assessments, penalty determinations etc](section/83.md)
     - [s. 84 Delivery and service of documents](section/84.md)
   - Liability for and payment of tax
@@ -303,6 +304,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2004-05-07
     - [Sch. 3 para. 2](schedule/3/paragraph/2.md)
   - Transactions in connection with divorce etc
     - [Sch. 3 para. 3](schedule/3/paragraph/3.md)
+  - Assents and appropriations by personal representatives
+    - [Sch. 3 para. 3A](schedule/3/paragraph/3A.md)
   - Variation of testamentary dispositions etc
     - [Sch. 3 para. 4](schedule/3/paragraph/4.md)
   - Power to add further exemptions
@@ -324,6 +327,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2004-05-07
     - [Sch. 4 para. 7](schedule/4/paragraph/7.md)
   - Debt as consideration
     - [Sch. 4 para. 8](schedule/4/paragraph/8.md)
+  - Cases where conditions for exemption not fully met
+    - [Sch. 4 para. 8A](schedule/4/paragraph/8A.md)
   - Conversion of amounts in foreign currency
     - [Sch. 4 para. 9](schedule/4/paragraph/9.md)
   - Carrying out of works
@@ -345,6 +350,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2004-05-07
 - SCHEDULE 5 Stamp duty land tax: amount of tax chargeable: rent
   - Introduction
     - [Sch. 5 para. 1](schedule/5/paragraph/1.md)
+  - Amounts payable in respect of periods before grant of lease
+    - [Sch. 5 para. 1A](schedule/5/paragraph/1A.md)
   - Calculation of tax chargeable in respect of rent
     - [Sch. 5 para. 2](schedule/5/paragraph/2.md)
   - Net present value of rent payable over term of lease
@@ -389,34 +396,25 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2004-05-07
       - [Sch. 6 para. 9](schedule/6/paragraph/9.md)
     - Land partly non-residential and partly residential
       - [Sch. 6 para. 10](schedule/6/paragraph/10.md)
-  - Part 4 Interpretation
+  - Part 4 Supplementary
     - Relevant consideration and relevant rental value
       - [Sch. 6 para. 11](schedule/6/paragraph/11.md)
     - Rent and annual rent
       - [Sch. 6 para. 12](schedule/6/paragraph/12.md)
-- SCHEDULE 6A Relief for certain acquistions of residential property
-  - Acquisition by house-building company from individual acquiring new dwelling
-    - [Sch. 6A para. 1](schedule/6A/paragraph/1.md)
-  - Acquisition by property trader from individual acquiring new dwelling
-    - [Sch. 6A para. 2](schedule/6A/paragraph/2.md)
-  - Acquisition by property trader from personal representatives
-    - [Sch. 6A para. 3](schedule/6A/paragraph/3.md)
-  - Acquisition by property trader from individual where chain of transactions breaks down
-    - [Sch. 6A para. 4](schedule/6A/paragraph/4.md)
-  - Acquisition by employer in case of relocation of employment
-    - [Sch. 6A para. 5](schedule/6A/paragraph/5.md)
-  - Acquisition by property trader in case of relocation of employment
-    - [Sch. 6A para. 6](schedule/6A/paragraph/6.md)
-  - Meaning of “dwelling”, “new dwelling” and “the permitted area”
-    - [Sch. 6A para. 7](schedule/6A/paragraph/7.md)
-  - Meaning of “property trader” and “principal”
-    - [Sch. 6A para. 8](schedule/6A/paragraph/8.md)
-  - Meaning of “refurbishment” and “the permitted amount”
-    - [Sch. 6A para. 9](schedule/6A/paragraph/9.md)
-  - Connected companies etc.
-    - [Sch. 6A para. 10](schedule/6A/paragraph/10.md)
-  - Withdrawal of relief under this Schedule
-    - [Sch. 6A para. 11](schedule/6A/paragraph/11.md)
+    - Notification of transactions
+      - [Sch. 6 para. 13](schedule/6/paragraph/13.md)
+- SCHEDULE 6A Relief for certain acquisitions of residential property
+  - [Sch. 6a para. 1 Acquisition by house-building company from individual acquiring new dwelling](schedule/6a/paragraph/1.md)
+  - [Sch. 6a para. 2 Acquisition by property trader from individual acquiring new dwelling](schedule/6a/paragraph/2.md)
+  - [Sch. 6a para. 3 Acquisition by property trader from personal representatives](schedule/6a/paragraph/3.md)
+  - [Sch. 6a para. 4 Acquisition by property trader from individual where chain of transactions breaks down](schedule/6a/paragraph/4.md)
+  - [Sch. 6a para. 5 Acquisition by employer in case of relocation of employment](schedule/6a/paragraph/5.md)
+  - [Sch. 6a para. 6 Acquisition by property trader in case of relocation of employment](schedule/6a/paragraph/6.md)
+  - [Sch. 6a para. 7 Meaning of “dwelling”, “new dwelling” and “the permitted area”](schedule/6a/paragraph/7.md)
+  - [Sch. 6a para. 8 Meaning of “property trader” and “principal”](schedule/6a/paragraph/8.md)
+  - [Sch. 6a para. 9 Meaning of “refurbishment” and “the permitted amount”](schedule/6a/paragraph/9.md)
+  - [Sch. 6a para. 10 Connected companies etc](schedule/6a/paragraph/10.md)
+  - [Sch. 6a para. 11 Withdrawal of relief under this Schedule](schedule/6a/paragraph/11.md)
 - SCHEDULE 7 Stamp duty land tax: group relief and reconstruction and acquisition reliefs
   - Part 1 Group relief
     - Group relief
@@ -451,6 +449,10 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2004-05-07
     - [Sch. 8 para. 1](schedule/8/paragraph/1.md)
   - Withdrawal of charities relief
     - [Sch. 8 para. 2](schedule/8/paragraph/2.md)
+  - Cases where first condition not fully met
+    - [Sch. 8 para. 3](schedule/8/paragraph/3.md)
+  - Charitable trusts
+    - [Sch. 8 para. 4](schedule/8/paragraph/4.md)
 - SCHEDULE 9 Stamp duty land tax: right to buy, shared ownership leases etc
   - Right to buy transactions
     - [Sch. 9 para. 1](schedule/9/paragraph/1.md)
@@ -460,6 +462,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2004-05-07
     - [Sch. 9 para. 3](schedule/9/paragraph/3.md)
   - Shared ownership lease: election where staircasing allowed
     - [Sch. 9 para. 4](schedule/9/paragraph/4.md)
+  - Shared ownership lease: treatment of staircasing transaction
+    - [Sch. 9 para. 4A](schedule/9/paragraph/4A.md)
   - Shared ownership leases: meaning of “qualifying body” and “preserved right to buy”
     - [Sch. 9 para. 5](schedule/9/paragraph/5.md)
   - Rent to mortgage or rent to loan: chargeable consideration
@@ -590,6 +594,37 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2004-05-07
       - [Sch. 11 para. 16](schedule/11/paragraph/16.md)
     - Direction to complete enquiry
       - [Sch. 11 para. 17](schedule/11/paragraph/17.md)
+- SCHEDULE 11A Stamp duty land tax: claims not included in returns
+  - Introductory
+    - [Sch. 11A para. 1](schedule/11A/paragraph/1.md)
+  - Making of claims
+    - [Sch. 11A para. 2](schedule/11A/paragraph/2.md)
+  - Duty to keep and preserve records
+    - [Sch. 11A para. 3](schedule/11A/paragraph/3.md)
+  - Amendment of claim by claimant
+    - [Sch. 11A para. 4](schedule/11A/paragraph/4.md)
+  - Correction of claim by Revenue
+    - [Sch. 11A para. 5](schedule/11A/paragraph/5.md)
+  - Giving effect to claims and amendments
+    - [Sch. 11A para. 6](schedule/11A/paragraph/6.md)
+  - Notice of enquiry
+    - [Sch. 11A para. 7](schedule/11A/paragraph/7.md)
+  - Notice to produce documents etc for purposes of enquiry
+    - [Sch. 11A para. 8](schedule/11A/paragraph/8.md)
+  - Appeal against notice to produce documents etc
+    - [Sch. 11A para. 9](schedule/11A/paragraph/9.md)
+  - Penalty for failure to produce documents etc
+    - [Sch. 11A para. 10](schedule/11A/paragraph/10.md)
+  - Completion of enquiry
+    - [Sch. 11A para. 11](schedule/11A/paragraph/11.md)
+  - Direction to complete enquiry
+    - [Sch. 11A para. 12](schedule/11A/paragraph/12.md)
+  - Giving effect to amendments under paragraph 11
+    - [Sch. 11A para. 13](schedule/11A/paragraph/13.md)
+  - Appeals against amendments under paragraph 11
+    - [Sch. 11A para. 14](schedule/11A/paragraph/14.md)
+  - Jurisdiction of Commissioners
+    - [Sch. 11A para. 15](schedule/11A/paragraph/15.md)
 - SCHEDULE 12 Stamp duty land tax: collection and recovery of tax
   - Part 1 General
     - Issue of tax demands and receipts
@@ -758,19 +793,39 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2004-05-07
       - [Sch. 15 para. 7](schedule/15/paragraph/7.md)
     - Representative partners
       - [Sch. 15 para. 8](schedule/15/paragraph/8.md)
-  - Part 3 Transactions excluded from stamp duty land tax
-    - Introduction
-      - [Sch. 15 para. 9](schedule/15/paragraph/9.md)
-    - Transfer of interest in land into a partnership
-      - [Sch. 15 para. 10](schedule/15/paragraph/10.md)
-    - Acquisition of partnership interest
-      - [Sch. 15 para. 11](schedule/15/paragraph/11.md)
-    - Transfer of interest in land out of a partnership
-      - [Sch. 15 para. 12](schedule/15/paragraph/12.md)
-    - Effect of exclusion of transaction from stamp duty land tax
-      - [Sch. 15 para. 13](schedule/15/paragraph/13.md)
-    - Construction of references to partnership property
-      - [Sch. 15 para. 14](schedule/15/paragraph/14.md)
+  - Part 3 Transactions to which special provisions apply
+    - [Sch. 15 para. 9 Introduction](schedule/15/paragraph/9.md)
+    - [Sch. 15 para. 10 Transfer of chargeable interest to a partnership: general](schedule/15/paragraph/10.md)
+    - [Sch. 15 para. 11 Transfer of chargeable interest to a partnership: chargeable consideration including rent](schedule/15/paragraph/11.md)
+    - [Sch. 15 para. 12 Transfer of chargeable interest to a partnership: sum of the lower proportions](schedule/15/paragraph/12.md)
+    - [Sch. 15 para. 13 Transfer of chargeable interest to a partnership consisting wholly of bodies corporate](schedule/15/paragraph/13.md)
+    - [Sch. 15 para. 14 Transfer of partnership interest: consideration given and chargeable interest held](schedule/15/paragraph/14.md)
+    - [Sch. 15 para. 15 Exclusion of market rent leases](schedule/15/paragraph/15.md)
+    - [Sch. 15 para. 16 Partnership interests: application of provisions about exchanges etc.](schedule/15/paragraph/16.md)
+    - [Sch. 15 para. 17 Transfer of partnership interest pursuant to earlier arrangements](schedule/15/paragraph/17.md)
+    - [Sch. 15 para. 18 Transfer of chargeable interest from a partnership: general](schedule/15/paragraph/18.md)
+    - [Sch. 15 para. 19 Transfer of chargeable interest from a partnership: chargeable consideration including rent](schedule/15/paragraph/19.md)
+    - [Sch. 15 para. 20 Transfer of chargeable interest from a partnership: sum of the lower proportions](schedule/15/paragraph/20.md)
+    - [Sch. 15 para. 21 Transfer of chargeable interest from a partnership: partnership share attributable to partner](schedule/15/paragraph/21.md)
+    - [Sch. 15 para. 22](schedule/15/paragraph/22.md)
+    - [Sch. 15 para. 23 Transfer of chargeable interest from a partnership to a partnership](schedule/15/paragraph/23.md)
+    - [Sch. 15 para. 24 Transfer of chargeable interest from a partnership consisting wholly of bodies corporate](schedule/15/paragraph/24.md)
+    - [Sch. 15 para. 25 Application of exemptions and reliefs](schedule/15/paragraph/25.md)
+    - [Sch. 15 para. 26 Application of disadvantaged areas relief](schedule/15/paragraph/26.md)
+    - [Sch. 15 para. 27 Application of group relief](schedule/15/paragraph/27.md)
+    - [Sch. 15 para. 28 Application of charities relief](schedule/15/paragraph/28.md)
+    - [Sch. 15 para. 29 Acquisition of interest in partnership not chargeable except as specially provided](schedule/15/paragraph/29.md)
+    - [Sch. 15 para. 30 Transactions that are not notifiable](schedule/15/paragraph/30.md)
+    - [Sch. 15 para. 31 Stamp duty on transfers of partnership interests: continued application](schedule/15/paragraph/31.md)
+    - [Sch. 15 para. 32 Stamp duty on transfers of partnership interests: modification](schedule/15/paragraph/32.md)
+    - [Sch. 15 para. 33](schedule/15/paragraph/33.md)
+    - [Sch. 15 para. 34 Interpretation: partnership property and partnership share](schedule/15/paragraph/34.md)
+    - [Sch. 15 para. 35 Interpretation: transfer of chargeable interest to a partnership](schedule/15/paragraph/35.md)
+    - [Sch. 15 para. 36 Interpretation: transfer of interest in a partnership](schedule/15/paragraph/36.md)
+    - [Sch. 15 para. 37 Interpretation: transfer of chargeable interest from a partnership](schedule/15/paragraph/37.md)
+    - [Sch. 15 para. 38 Interpretation: market value of leases](schedule/15/paragraph/38.md)
+    - [Sch. 15 para. 39 Interpretation: connected persons](schedule/15/paragraph/39.md)
+    - [Sch. 15 para. 40 Interpretation: arrangements](schedule/15/paragraph/40.md)
 - SCHEDULE 16 Stamp duty land tax: trusts and powers
   - Meaning of “settlement” and “bare trust”
     - [Sch. 16 para. 1](schedule/16/paragraph/1.md)
@@ -810,36 +865,37 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2004-05-07
   - Supplementary provisions
     - [Sch. 17 para. 11](schedule/17/paragraph/11.md)
 - SCHEDULE 17A Further provisions relating to leases
-  - Meaning of “lease”
-    - [Sch. 17A para. 1](schedule/17A/paragraph/1.md)
-  - Leases for a fixed term
-    - [Sch. 17A para. 2](schedule/17A/paragraph/2.md)
-  - Leases that continue after a fixed term
-    - [Sch. 17A para. 3](schedule/17A/paragraph/3.md)
-  - Treatment of leases for indefinite term
-    - [Sch. 17A para. 4](schedule/17A/paragraph/4.md)
-  - Treatment of successive linked leases
-    - [Sch. 17A para. 5](schedule/17A/paragraph/5.md)
-  - Rent
-    - [Sch. 17A para. 6](schedule/17A/paragraph/6.md)
-  - Variable or uncertain rent
-    - [Sch. 17A para. 7](schedule/17A/paragraph/7.md)
+  - [Sch. 17A para. 1 Meaning of “lease”](schedule/17A/paragraph/1.md)
+  - [Sch. 17A para. 2 Leases for a fixed term](schedule/17A/paragraph/2.md)
+  - [Sch. 17A para. 3 Leases that continue after a fixed term](schedule/17A/paragraph/3.md)
+  - [Sch. 17A para. 4 Treatment of leases for indefinite term](schedule/17A/paragraph/4.md)
+  - [Sch. 17A para. 5 Treatment of successive linked leases](schedule/17A/paragraph/5.md)
+  - [Sch. 17A para. 6 Rent](schedule/17A/paragraph/6.md)
+  - [Sch. 17A para. 7 Variable or uncertain rent](schedule/17A/paragraph/7.md)
+  - First rent review in final quarter of fifth year
+    - [Sch. 17A para. 7A](schedule/17A/paragraph/7A.md)
   - Adjustment where rent ceases to be uncertain
     - [Sch. 17A para. 8](schedule/17A/paragraph/8.md)
   - Rent for overlap period in case of grant of further lease
     - [Sch. 17A para. 9](schedule/17A/paragraph/9.md)
-  - Tenants’ obligations etc. that do not count as chargeable consideration
+  - Tenants’ obligations etc that do not count as chargeable consideration
     - [Sch. 17A para. 10](schedule/17A/paragraph/10.md)
   - Cases where assignment of lease treated as grant of lease
     - [Sch. 17A para. 11](schedule/17A/paragraph/11.md)
-  - Assignment of lease: responsibility of assignee for returns etc.
+  - Assignment of lease: responsibility of assignee for returns etc
     - [Sch. 17A para. 12](schedule/17A/paragraph/12.md)
+  - Agreement for lease
+    - [Sch. 17A para. 12A](schedule/17A/paragraph/12A.md)
+  - Assignment of agreement for lease
+    - [Sch. 17A para. 12B](schedule/17A/paragraph/12B.md)
   - Increase of rent treated as grant of new lease: variation of lease
     - [Sch. 17A para. 13](schedule/17A/paragraph/13.md)
   - Increase of rent treated as grant of new lease: abnormal increase after fifth year
     - [Sch. 17A para. 14](schedule/17A/paragraph/14.md)
   - Increase of rent after fifth year: whether regarded as abnormal
     - [Sch. 17A para. 15](schedule/17A/paragraph/15.md)
+  - Reduction of rent or term
+    - [Sch. 17A para. 15A](schedule/17A/paragraph/15A.md)
   - Surrender of existing lease in return for new lease
     - [Sch. 17A para. 16](schedule/17A/paragraph/16.md)
   - Assignment of lease: assumption of obligations by assignee
