@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2000-11-28, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2001-02-01, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2000-11-28
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2001-02-01
 
 ## Contents
 
@@ -299,6 +299,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2000-11-28
 - [Sch. 10, para. 58](schedule/10/paragraph/58.md)
 - [Sch. 10, para. 59](schedule/10/paragraph/59.md)
 - [Sch. 10, para. 60](schedule/10/paragraph/60.md)
+- [Sch. 10, para. 61](schedule/10/paragraph/61.md)
 - [Sch. 10, para. 23A](schedule/10/paragraph/23A.md)
 - [Sch. 10, para. 57n1](schedule/10/paragraph/57n1.md)
 - [Sch. 1B, para. 1 Lone parents](schedule/1B/paragraph/1.md)
