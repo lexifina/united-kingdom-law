@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 1989-09-04, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1989-10-09, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/1989-09-04
+Source: https://www.legislation.gov.uk/uksi/1987/1967/1989-10-09
 
 ## Contents
 
@@ -27,7 +27,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1989-09-04
 - [reg. 17 Applicable amounts](regulation/17.md)
 - [reg. 18 Polygamous marriages](regulation/18.md)
 - [reg. 19 Applicable amounts for persons in residential care and nursing homes](regulation/19.md)
-- [reg. 20 Applicable amounts for persons in board and lodging accommodation and hostels](regulation/20.md)
 - [reg. 21 Special cases](regulation/21.md)
 - [reg. 22 Reductions in applicable amounts in certain cases of actual or notional unemployment benefit disqualification](regulation/22.md)
 - [reg. 23 Calculation of income and capital of members of claimant’s family and of a polygamous marriage](regulation/23.md)
@@ -47,7 +46,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1989-09-04
 - [reg. 40 Calculation of income other than earnings](regulation/40.md)
 - [reg. 41 Capital treated as income](regulation/41.md)
 - [reg. 42 Notional income](regulation/42.md)
-- [reg. 43 Notional earnings of seasonal workers](regulation/43.md)
 - [reg. 44 Modifications in respect of children and young persons](regulation/44.md)
 - [reg. 45 Capital limit](regulation/45.md)
 - [reg. 46 Calculation of capital](regulation/46.md)
@@ -82,7 +80,9 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1989-09-04
 - [reg. 75 Modifications in the calculation of income](regulation/75.md)
 - [reg. 76 Reduction in certain cases](regulation/76.md)
 - [reg. 77 Modification of section 23(5) of the Act](regulation/77.md)
+- [reg. 10A Actively seeking employment](regulation/10A.md)
 - [reg. 13A Persons under 18 years](regulation/13A.md)
+- [reg. 3A Permitted period](regulation/3A.md)
 - [Sch. 1, para. 1 Lone parents](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2 Single persons looking after foster children](schedule/1/paragraph/2.md)
 - [Sch. 1, para. 3 Persons temporarily looking after another person](schedule/1/paragraph/3.md)
@@ -112,7 +112,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1989-09-04
 - [Sch. 2, para. 6](schedule/2/paragraph/6.md)
 - [Sch. 2, para. 7](schedule/2/paragraph/7.md)
 - [Sch. 2, para. 8 Lone Parent Premium](schedule/2/paragraph/8.md)
-- [Sch. 2, para. 9 Pensioner Premium](schedule/2/paragraph/9.md)
+- [Sch. 2, para. 9 Pensioner premium for persons under 75](schedule/2/paragraph/9.md)
 - [Sch. 2, para. 10 Higher Pensioner Premium](schedule/2/paragraph/10.md)
 - [Sch. 2, para. 11 Disability Premium](schedule/2/paragraph/11.md)
 - [Sch. 2, para. 12 Additional condition for the Higher Pensioner and Disability Premiums](schedule/2/paragraph/12.md)
@@ -120,6 +120,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1989-09-04
 - [Sch. 2, para. 14 Disabled Child Premium](schedule/2/paragraph/14.md)
 - [Sch. 2, para. 16](schedule/2/paragraph/16.md)
 - [Sch. 2, para. 14A Persons in receipt of concessionary payments](schedule/2/paragraph/14A.md)
+- [Sch. 2, para. 9A Pensioner premium for persons 75 and over](schedule/2/paragraph/9A.md)
 - [Sch. 3, para. 1 Eligible Housing Costs](schedule/3/paragraph/1.md)
 - [Sch. 3, para. 2 Basic condition of entitlement to housing costs](schedule/3/paragraph/2.md)
 - [Sch. 3, para. 3 Circumstances in which a person is treated as responsible for housing costs](schedule/3/paragraph/3.md)
@@ -148,19 +149,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1989-09-04
 - [Sch. 4, para. 15](schedule/4/paragraph/15.md)
 - [Sch. 4, para. 16](schedule/4/paragraph/16.md)
 - [Sch. 4, para. 17](schedule/4/paragraph/17.md)
-- [Sch. 5, para. 1](schedule/5/paragraph/1.md)
-- [Sch. 5, para. 2](schedule/5/paragraph/2.md)
-- [Sch. 5, para. 3](schedule/5/paragraph/3.md)
-- [Sch. 5, para. 5](schedule/5/paragraph/5.md)
-- [Sch. 5, para. 6](schedule/5/paragraph/6.md)
-- [Sch. 5, para. 7](schedule/5/paragraph/7.md)
-- [Sch. 5, para. 8](schedule/5/paragraph/8.md)
-- [Sch. 5, para. 9](schedule/5/paragraph/9.md)
-- [Sch. 5, para. 10](schedule/5/paragraph/10.md)
-- [Sch. 5, para. 11](schedule/5/paragraph/11.md)
-- [Sch. 5, para. 12](schedule/5/paragraph/12.md)
-- [Sch. 5, para. 13](schedule/5/paragraph/13.md)
-- [Sch. 5, para. 15](schedule/5/paragraph/15.md)
 - [Sch. 8, para. 1](schedule/8/paragraph/1.md)
 - [Sch. 8, para. 2](schedule/8/paragraph/2.md)
 - [Sch. 8, para. 3](schedule/8/paragraph/3.md)
@@ -275,3 +263,9 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1989-09-04
 - [Sch. 3A, para. 5 Reduction of protected sum](schedule/3A/paragraph/5.md)
 - [Sch. 3A, para. 6 Termination of protected sum](schedule/3A/paragraph/6.md)
 - [Sch. 3A, para. 7 Protected persons](schedule/3A/paragraph/7.md)
+- [Sch. 3B, para. 1 Interpretation](schedule/3B/paragraph/1.md)
+- [Sch. 3B, para. 2 Protected sum](schedule/3B/paragraph/2.md)
+- [Sch. 3B, para. 3 Persons not entitled to a protected sum](schedule/3B/paragraph/3.md)
+- [Sch. 3B, para. 4 Reduction of protected sum](schedule/3B/paragraph/4.md)
+- [Sch. 3B, para. 5 Termination of protected sum](schedule/3B/paragraph/5.md)
+- [Sch. 3B, para. 6 Modifications in cases of temporary absence and loss of entitlement to income support](schedule/3B/paragraph/6.md)
