@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2002-04-11, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2002-04-27, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2002-04-11
+Source: https://www.legislation.gov.uk/uksi/2001/544/2002-04-27
 
 ## Contents
 
@@ -99,6 +99,8 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2002-04-11
 - [art. 89 Rights to or interests in investments](article/89.md)
 - [art. 90 Consequential amendments of the Consumer Credit Act 1974](article/90.md)
 - [art. 91 Consequential amendments of subordinate legislation under the Consumer Credit Act 1974](article/91.md)
+- [art. 74A Electronic money](article/74A.md)
+- [art. 9A Sums received in exchange for electronic money](article/9A.md)
 - [art. 9B Issuing electronic money](article/9B.md)
 - [art. 9C Persons certified as small issuers etc.](article/9C.md)
 - [art. 9D Applications for certificates](article/9D.md)
