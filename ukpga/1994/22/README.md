@@ -2,9 +2,9 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 1994-11-30, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1995-05-01, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/1994/22/1994-11-30
+Source: https://www.legislation.gov.uk/ukpga/1994/22/1995-05-01
 
 ## Contents
 
@@ -156,7 +156,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/1994-11-30
     - [Sch. 1 para. 2](schedule/1/paragraph/2.md)
   - Part III Hackney carriages
     - [Sch. 1 para. 3](schedule/1/paragraph/3.md)
-  - Part IV Special machines
+  - Part IV SPECIAL VEHICLES
     - [Sch. 1 para. 4](schedule/1/paragraph/4.md)
   - Part IVA Special Concessionary Vehicles
     - [Sch. 1 para. 4A](schedule/1/paragraph/4A.md)
