@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2002-01-01, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2002-04-11, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2002-01-01
+Source: https://www.legislation.gov.uk/uksi/2001/544/2002-04-11
 
 ## Contents
 
@@ -99,6 +99,16 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2002-01-01
 - [art. 89 Rights to or interests in investments](article/89.md)
 - [art. 90 Consequential amendments of the Consumer Credit Act 1974](article/90.md)
 - [art. 91 Consequential amendments of subordinate legislation under the Consumer Credit Act 1974](article/91.md)
+- [art. 9B Issuing electronic money](article/9B.md)
+- [art. 9C Persons certified as small issuers etc.](article/9C.md)
+- [art. 9D Applications for certificates](article/9D.md)
+- [art. 9E Revocation of certificate on Authority’s own initiative](article/9E.md)
+- [art. 9F Revocation of certificate on request](article/9F.md)
+- [art. 9G Obtaining information from certified persons etc.](article/9G.md)
+- [art. 9H Rules prohibiting the issue of electronic money at a discount](article/9H.md)
+- [art. 9I False claims to be a certified person](article/9I.md)
+- [art. 9J Exclusion of electronic money from the compensation scheme](article/9J.md)
+- [art. 9K Record of certified persons](article/9K.md)
 - [Sch. 1, para. 1 Accident](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2 Sickness](schedule/1/paragraph/2.md)
 - [Sch. 1, para. 3 Land vehicles](schedule/1/paragraph/3.md)
