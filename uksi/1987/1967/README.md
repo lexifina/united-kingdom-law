@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 1990-04-01, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1990-04-09, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/1990-04-01
+Source: https://www.legislation.gov.uk/uksi/1987/1967/1990-04-09
 
 ## Contents
 
@@ -104,6 +104,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1990-04-01
 - [Sch. 1, para. 20 Persons from abroad](schedule/1/paragraph/20.md)
 - [Sch. 1, para. 21 Persons in custody](schedule/1/paragraph/21.md)
 - [Sch. 1, para. 22 Member of couple looking after children while other member temporarily abroad](schedule/1/paragraph/22.md)
+- [Sch. 1, para. 23 Persons taking a child or young person abroad for treatment](schedule/1/paragraph/23.md)
 - [Sch. 2, para. 1](schedule/2/paragraph/1.md)
 - [Sch. 2, para. 2](schedule/2/paragraph/2.md)
 - [Sch. 2, para. 3](schedule/2/paragraph/3.md)
@@ -120,6 +121,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1990-04-01
 - [Sch. 2, para. 14 Disabled Child Premium](schedule/2/paragraph/14.md)
 - [Sch. 2, para. 16](schedule/2/paragraph/16.md)
 - [Sch. 2, para. 14A Persons in receipt of concessionary payments](schedule/2/paragraph/14A.md)
+- [Sch. 2, para. 14B Person in receipt of benefit](schedule/2/paragraph/14B.md)
 - [Sch. 2, para. 9A Pensioner premium for persons 75 and over](schedule/2/paragraph/9A.md)
 - [Sch. 3, para. 1 Eligible Housing Costs](schedule/3/paragraph/1.md)
 - [Sch. 3, para. 2 Basic condition of entitlement to housing costs](schedule/3/paragraph/2.md)
@@ -249,6 +251,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1990-04-01
 - [Sch. 10, para. 34](schedule/10/paragraph/34.md)
 - [Sch. 10, para. 35](schedule/10/paragraph/35.md)
 - [Sch. 10, para. 36](schedule/10/paragraph/36.md)
+- [Sch. 10, para. 37](schedule/10/paragraph/37.md)
 - [Sch. 1A, para. 1](schedule/1A/paragraph/1.md)
 - [Sch. 1A, para. 2](schedule/1A/paragraph/2.md)
 - [Sch. 1A, para. 3](schedule/1A/paragraph/3.md)
