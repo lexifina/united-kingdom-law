@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2001-07-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2001-07-26, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2001-07-06
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2001-07-26
 
 ## Contents
 
@@ -216,6 +216,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2001-07-06
 - [Sch. 3, para. 14 Shares acquired under options granted before 9th April 1998](schedule/3/part/IX/paragraph/14.md)
 - [Sch. 3, para. 15 Assignment or release of option](schedule/3/part/IX/paragraph/15.md)
 - [Sch. 3, para. 16 Exercise, assignment or release of options acquired before 6th April 1999](schedule/3/part/IX/paragraph/16.md)
+- [Sch. 3, para. 3A “Short” share options granted on or after 6th April 1999](schedule/3/part/IX/paragraph/3A.md)
 - [Sch. 3, para. 1](schedule/3/part/V/paragraph/1.md)
 - [Sch. 3, para. 2](schedule/3/part/V/paragraph/2.md)
 - [Sch. 3, para. 3](schedule/3/part/V/paragraph/3.md)
@@ -224,6 +225,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2001-07-06
 - [Sch. 3, para. 6](schedule/3/part/V/paragraph/6.md)
 - [Sch. 3, para. 7](schedule/3/part/V/paragraph/7.md)
 - [Sch. 3, para. 8](schedule/3/part/V/paragraph/8.md)
+- [Sch. 3, para. 6A Meal vouchers](schedule/3/part/V/paragraph/6A.md)
 - [Sch. 3, para. 1 Pension payments and pension contributions to be disregarded](schedule/3/part/VI/paragraph/1.md)
 - [Sch. 3, para. 2 Personal pension contributions by employers](schedule/3/part/VI/paragraph/2.md)
 - [Sch. 3, para. 3 Approved schemes, relevant statutory schemes, pilots’ benefit funds and schemes established by overseas governments](schedule/3/part/VI/paragraph/3.md)
@@ -266,6 +268,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2001-07-06
 - [Sch. 3, para. 12 Holiday pay](schedule/3/part/X/paragraph/12.md)
 - [Sch. 3, para. 13 Payments to ministers of religion](schedule/3/part/X/paragraph/13.md)
 - [Sch. 3, para. 14 Payments in lieu of coal](schedule/3/part/X/paragraph/14.md)
+- [Sch. 3, para. 15 Rewards for assistance with lost or stolen cards](schedule/3/part/X/paragraph/15.md)
 - [Sch. 4, para. 1 Interpretation](schedule/4/paragraph/1.md)
 - [Sch. 4, para. 2 Multiple employers](schedule/4/paragraph/2.md)
 - [Sch. 4, para. 3 Intermediate employers](schedule/4/paragraph/3.md)
