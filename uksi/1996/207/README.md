@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2003-10-01, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2003-10-06, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2003-10-01
+Source: https://www.legislation.gov.uk/uksi/1996/207/2003-10-06
 
 ## Contents
 
@@ -213,7 +213,6 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2003-10-01
 - [reg. 88ZA Calculation of income and capital of a joint-claim couple](regulation/88ZA.md)
 - [Sch. 1, para. 1](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2](schedule/1/paragraph/2.md)
-- [Sch. 1, para. 3](schedule/1/paragraph/3.md)
 - [Sch. 1, para. 4](schedule/1/paragraph/4.md)
 - [Sch. 1, para. 5](schedule/1/paragraph/5.md)
 - [Sch. 1, para. 6](schedule/1/paragraph/6.md)
