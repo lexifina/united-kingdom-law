@@ -2,11 +2,9 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2026-07-15, one file per provision. This is the oldest version in this history; earlier versions are not here yet.
+The files here are the text legislation.gov.uk publishes as in force from 1994-09-01, one file per provision. This is the oldest version in this history; later versions follow it.
 
-legislation.gov.uk lists 16 changes to this Act that it had not yet applied to the text: https://www.legislation.gov.uk/changes/affected/ukpga/1994/22
-
-Source: https://www.legislation.gov.uk/ukpga/1994/22/2026-07-15
+Source: https://www.legislation.gov.uk/ukpga/1994/22/1994-09-01
 
 ## Contents
 
@@ -17,16 +15,15 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2026-07-15
     - [s. 3 Duration of licences.](section/3.md)
     - [s. 4 Amount of duty.](section/4.md)
     - [s. 5 Exempt vehicles.](section/5.md)
-    - [s. 5A Additional power to exempt foreign vehicles](section/5A.md)
     - [s. 6 Collection etc. of duty.](section/6.md)
   - Vehicle licences
     - [s. 7 Issue of vehicle licences.](section/7.md)
-    - [s. 7A Supplement payable on vehicle ceasing to be appropriately covered](section/7A.md)
-    - [s. 7B Section 7A supplements: further provisions](section/7B.md)
+    - [s. 7A Supplement payable on late renewal of vehicle licence](section/7A.md)
+    - [s. 7B Late-renewal supplements: further provisions](section/7B.md)
     - [s. 7C Recovery of section 7A supplements: Scotland](section/7C.md)
     - [s. 8 Vehicles removed into UK.](section/8.md)
     - [s. 9 Temporary vehicle licences.](section/9.md)
-    - [s. 10 Transfer ... of vehicle licences.](section/10.md)
+    - [s. 10 Transfer and surrender of vehicle licences.](section/10.md)
   - Trade licences
     - [s. 11 Issue of trade licences.](section/11.md)
     - [s. 12 Use of vehicles by holders of trade licences.](section/12.md)
@@ -38,7 +35,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2026-07-15
     - [s. 16 Exceptions from charge at higher rate in case of tractive units.](section/16.md)
     - [s. 17 Other exceptions from charge at higher rate.](section/17.md)
     - [s. 18 Vehicles for export becoming liable to VAT.](section/18.md)
-    - [s. 19 Rebates](section/19.md)
+    - [s. 19 Surrender of licences.](section/19.md)
     - [s. 19A Payment for licences by cheque.](section/19A.md)
     - [s. 19B Issue of licences before payment of duty.](section/19B.md)
     - [s. 19C Fee for payment of duty by credit card](section/19C.md)
@@ -47,9 +44,8 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2026-07-15
   - Registration
     - [s. 21 Registration of vehicles.](section/21.md)
     - [s. 22 Registration regulations.](section/22.md)
-    - [s. 22ZA ... Licences for vehicles for disabled persons: information](section/22ZA.md)
+    - [s. 22ZA Nil licences for vehicles for disabled persons: information](section/22ZA.md)
     - [s. 22A Vehicle identity checks](section/22A.md)
-    - [s. 22B Registration of vehicles: certificates of conformity etc.](section/22B.md)
   - Registration marks
     - [s. 23 Registration marks.](section/23.md)
     - [s. 24 Assignment of registration marks by motor dealers.](section/24.md)
@@ -67,20 +63,18 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2026-07-15
     - [s. 29 Penalty for using or keeping unlicensed vehicle.](section/29.md)
     - [s. 30 Additional liability for keeper of unlicensed vehicle.](section/30.md)
     - [s. 31 Relevant period for purposes of section 30.](section/31.md)
+    - [s. 32 Sections 29 to 31: supplementary.](section/32.md)
+    - [s. 32A Immobilisation, removal and disposal of vehicles.](section/32A.md)
   - Offence of being registered keeper of unlicensed vehicle
     - [s. 31A Offence by registered keeper where vehicle unlicensed](section/31A.md)
     - [s. 31B Exceptions to section 31A](section/31B.md)
     - [s. 31C Penalties for offences under section 31A](section/31C.md)
-  - Offences under sections 29 and 31A: supplementary
-    - [s. 32 Sections 29 to 31C: supplementary.](section/32.md)
-    - [s. 32A Immobilisation, removal and disposal of vehicles.](section/32A.md)
   - Other offences relating to licences
     - [s. 33 Not exhibiting licence.](section/33.md)
-    - [s. 33A Not exhibiting licence: period of grace](section/33A.md)
     - [s. 34 Trade licences: penalties.](section/34.md)
     - [s. 35 Failure to return licence.](section/35.md)
-    - [s. 35A Failed payments.](section/35A.md)
-    - [s. 36 Failed payments: additional liability.](section/36.md)
+    - [s. 35A Dishonoured cheques.](section/35A.md)
+    - [s. 36 Dishonoured cheques: additional liability.](section/36.md)
   - Offence of not paying duty chargeable at higher rate
     - [s. 37 Penalty for not paying duty chargeable at higher rate.](section/37.md)
     - [s. 38 Additional liability for keeper of vehicle chargeable at higher rate.](section/38.md)
@@ -93,12 +87,12 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2026-07-15
   - Other offences
     - [s. 43A Failure to have nil licence for exempt vehicle.](section/43A.md)
     - [s. 43B Vehicle identity checks: impersonation of authorised examiners](section/43B.md)
-  - Offence in respect of incorrectly registered vehicles
-    - [s. 43C Offence of using an incorrectly registered vehicle](section/43C.md)
     - [s. 44 Forgery and fraud.](section/44.md)
     - [s. 45 False or misleading declarations and information.](section/45.md)
     - [s. 46 Duty to give information.](section/46.md)
     - [s. 46A Duty to give information: offences under regulations.](section/46A.md)
+  - Offence in respect of incorrectly registered vehicles
+    - [s. 43C Offence of using an incorrectly registered vehicle](section/43C.md)
 - Part IV Legal proceedings
   - Institution and conduct of proceedings
     - [s. 47 Proceedings in England and Wales or Northern Ireland.](section/47.md)
@@ -136,13 +130,12 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2026-07-15
 - SCHEDULE 1 Annual rates of duty
   - Part I General
     - [Sch. 1 para. 1](schedule/1/paragraph/1.md)
-    - [Sch. 1 para. 1ZA](schedule/1/paragraph/1ZA.md)
-  - Part IA Light passenger vehicles registered before 1 April 2017: graduated rates of duty
+  - Part IA Light passenger vehicles: graduated rates of duty
     - Vehicles to which this Part applies
       - [Sch. 1 para. 1A](schedule/1/paragraph/1A.md)
     - Graduated rates of duty
       - [Sch. 1 para. 1B](schedule/1/paragraph/1B.md)
-    - ...
+    - The reduced rate
       - [Sch. 1 para. 1C](schedule/1/paragraph/1C.md)
     - The standard rate
       - [Sch. 1 para. 1D](schedule/1/paragraph/1D.md)
@@ -152,37 +145,20 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2026-07-15
       - [Sch. 1 para. 1F](schedule/1/paragraph/1F.md)
     - Meaning of “EC certificate of conformity” and “UK approval certificate”
       - [Sch. 1 para. 1G](schedule/1/paragraph/1G.md)
-  - PART 1AA Light Passenger Vehicles Registered On or After 1 April 2017
-    - Vehicles to which this Part applies etc
-      - [Sch. 1 para. 1GA](schedule/1/paragraph/1GA.md)
-    - ...
-      - [Sch. 1 para. 1GB](schedule/1/paragraph/1GB.md)
-    - Graduated rates of duty payable on first vehicle licence
-      - [Sch. 1 para. 1GC](schedule/1/paragraph/1GC.md)
-    - Rates of duty payable on any other vehicle licence for vehicle
-      - [Sch. 1 para. 1GD](schedule/1/paragraph/1GD.md)
-    - Higher rates of duty: vehicles with a price exceeding £40,000
-      - [Sch. 1 para. 1GE](schedule/1/paragraph/1GE.md)
-    - Calculating the price of a vehicle
-      - [Sch. 1 para. 1GF](schedule/1/paragraph/1GF.md)
-    - Meaning of “taxi capable of zero emissions”
-      - [Sch. 1 para. 1GG](schedule/1/paragraph/1GG.md)
   - Part IB Light goods vehicles
     - Vehicles to which this Part applies
       - [Sch. 1 para. 1H](schedule/1/paragraph/1H.md)
     - Annual rate of duty
-      - [Sch. 1 para. 1J](schedule/1/paragraph/1J.md)
-      - [Sch. 1 para. 1K](schedule/1/paragraph/1K.md)
+      - [Sch. 1 para. 1K For the purposes of paragraph 1J, a vehicle to which this Part of this Schedule applies is a “lower-emission van” if—](schedule/1/paragraph/1K.md)
       - [Sch. 1 para. 1L](schedule/1/paragraph/1L.md)
-      - [Sch. 1 para. 1M](schedule/1/paragraph/1M.md)
-      - [Sch. 1 para. 1N](schedule/1/paragraph/1N.md)
+      - [Sch. 1 para. 1J](schedule/1/paragraph/1J.md)
   - Part II Motorcycles
     - [Sch. 1 para. 2](schedule/1/paragraph/2.md)
-  - Part III Buses
+  - Part III Hackney carriages
     - [Sch. 1 para. 3](schedule/1/paragraph/3.md)
-  - Part IV SPECIAL VEHICLES
+  - Part IV Special machines
     - [Sch. 1 para. 4](schedule/1/paragraph/4.md)
-  - Part IVA
+  - Part IVA Special Concessionary Vehicles
     - [Sch. 1 para. 4A](schedule/1/paragraph/4A.md)
     - [Sch. 1 para. 4B](schedule/1/paragraph/4B.md)
     - [Sch. 1 para. 4C](schedule/1/paragraph/4C.md)
@@ -201,7 +177,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2026-07-15
   - Part VIII Goods vehicles
     - Basic rate
       - [Sch. 1 para. 8](schedule/1/paragraph/8.md)
-    - Rigid goods vehicles exceeding 3,500 kgs revenue weight
+    - Rigid goods vehicles exceeding 7,500 kilograms plated gross weight or relevant maximum weight
       - [Sch. 1 para. 9](schedule/1/paragraph/9.md)
       - [Sch. 1 para. 9A](schedule/1/paragraph/9A.md)
       - [Sch. 1 para. 9B](schedule/1/paragraph/9B.md)
@@ -211,8 +187,6 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2026-07-15
       - [Sch. 1 para. 11A](schedule/1/paragraph/11A.md)
       - [Sch. 1 para. 11B](schedule/1/paragraph/11B.md)
       - [Sch. 1 para. 11C](schedule/1/paragraph/11C.md)
-    - ................................
-      - [Sch. 1 para. 11D](schedule/1/paragraph/11D.md)
     - Farmers’ goods vehicles and showmen’s goods vehicles
       - [Sch. 1 para. 12](schedule/1/paragraph/12.md)
     - Vehicles with reduced plated weights
@@ -245,9 +219,8 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2026-07-15
   - Fire engines etc.
     - [Sch. 2 para. 4](schedule/2/paragraph/4.md)
     - [Sch. 2 para. 5](schedule/2/paragraph/5.md)
-  - Ambulances, medical courier vehicles and health service vehicles
+  - Ambulances and health service vehicles
     - [Sch. 2 para. 6](schedule/2/paragraph/6.md)
-    - [Sch. 2 para. 6A](schedule/2/paragraph/6A.md)
     - [Sch. 2 para. 7](schedule/2/paragraph/7.md)
     - [Sch. 2 para. 8](schedule/2/paragraph/8.md)
     - [Sch. 2 para. 9](schedule/2/paragraph/9.md)
@@ -268,22 +241,14 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2026-07-15
     - [Sch. 2 para. 20](schedule/2/paragraph/20.md)
   - Vehicles used between different parts of land
     - [Sch. 2 para. 20A](schedule/2/paragraph/20A.md)
-  - Tractors
-    - [Sch. 2 para. 20B](schedule/2/paragraph/20B.md)
-  - Light agricultural vehicles
-    - [Sch. 2 para. 20C](schedule/2/paragraph/20C.md)
-  - Agricultural engines
-    - [Sch. 2 para. 20D](schedule/2/paragraph/20D.md)
-  - Mowing machines
-    - [Sch. 2 para. 20E](schedule/2/paragraph/20E.md)
-  - Steam powered vehicles
-    - [Sch. 2 para. 20F](schedule/2/paragraph/20F.md)
-  - Electrically propelled vehicles etc
-    - [Sch. 2 para. 20G](schedule/2/paragraph/20G.md)
-  - Snow ploughs
-    - [Sch. 2 para. 20H](schedule/2/paragraph/20H.md)
-  - Gritters
-    - [Sch. 2 para. 20J](schedule/2/paragraph/20J.md)
+    - [Sch. 2 para. 20B Tractors](schedule/2/paragraph/20B.md)
+    - [Sch. 2 para. 20C Light agricultural vehicles](schedule/2/paragraph/20C.md)
+    - [Sch. 2 para. 20D Agricultural engines](schedule/2/paragraph/20D.md)
+    - [Sch. 2 para. 20E Mowing machines](schedule/2/paragraph/20E.md)
+    - [Sch. 2 para. 20F Steam powered vehicles](schedule/2/paragraph/20F.md)
+    - [Sch. 2 para. 20G Electrically propelled vehicles](schedule/2/paragraph/20G.md)
+    - [Sch. 2 para. 20H Snow ploughs](schedule/2/paragraph/20H.md)
+    - [Sch. 2 para. 20J Gritters](schedule/2/paragraph/20J.md)
   - Vehicles used for short journeys between different parts of person’s land
     - [Sch. 2 para. 21](schedule/2/paragraph/21.md)
   - Vehicle testing etc.
@@ -292,9 +257,9 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2026-07-15
     - [Sch. 2 para. 23](schedule/2/paragraph/23.md)
   - Vehicles imported by members of foreign armed forces etc.
     - [Sch. 2 para. 24](schedule/2/paragraph/24.md)
-  - ...
+  - Light passenger vehicles with low CO2 emissions
     - [Sch. 2 para. 25](schedule/2/paragraph/25.md)
-- SCHEDULE 2A Immobilisation, removal and disposal of vehicles
+- SCHEDULE 2A
   - Immobilisation
     - [Sch. 2A para. 1](schedule/2A/paragraph/1.md)
   - Offences connected with immobilisation
@@ -407,3 +372,5 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2026-07-15
   - Part I Repeals
   - Part II Revocations
 - TABLE OF DERIVATIONS
+  - [Sch. 2 para. 23](schedule/2/paragraph/23.md)
+  - [Sch. 3 para. 21](schedule/3/paragraph/21.md)
