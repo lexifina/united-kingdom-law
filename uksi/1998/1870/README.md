@@ -2,9 +2,9 @@
 
 S.I. 1998/1870. Made 1998-07-31.
 
-The files here are the text legislation.gov.uk publishes as in force from 2002-10-01, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2003-01-08, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1998/1870/2002-10-01
+Source: https://www.legislation.gov.uk/uksi/1998/1870/2003-01-08
 
 ## Contents
 
@@ -20,7 +20,6 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2002-10-01
 - [reg. 10 Qualifying individuals who may invest under an account](regulation/10.md)
 - [reg. 11 Account investor ceasing to qualify](regulation/11.md)
 - [reg. 12 Conditions for application to subscribe to an account](regulation/12.md)
-- [reg. 13 Application by curator bonis](regulation/13.md)
 - [reg. 14 Account manager—qualifications and Board’s approval](regulation/14.md)
 - [reg. 15 Special requirements relating to insurer-managers](regulation/15.md)
 - [reg. 16 Account manager—appointment of tax representative](regulation/16.md)
@@ -44,3 +43,5 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2002-10-01
 - [reg. 34 Capital gains tax—adaptation of enactments](regulation/34.md)
 - [reg. 35 Administration of tax in relation to accounts—supplementary](regulation/35.md)
 - [reg. 36 Application of the provisions of Chapter II of Part XIII of the Taxes Act to policies where an investor ceases to be or was not entitled to relief from tax](regulation/36.md)
+- [reg. 4A Repair of certain incompatible accounts](regulation/4A.md)
+- [reg. 4B Closure of mini-account or TESSA only account prior to the opening of the same type of account to be disregarded once](regulation/4B.md)
