@@ -1,10 +1,10 @@
 ---
 title: Financial Services and Markets Act 2000 (Regulated Activities) Order 2001, Sch. 1, para. III
 heading: Linked long term
-status: As made
+status: In force
 extent:
-version: made
-source: https://www.legislation.gov.uk/uksi/2001/544/schedule/1/paragraph/III/made
+version: 2001-12-01
+source: https://www.legislation.gov.uk/uksi/2001/544/schedule/1/paragraph/III/2001-12-01
 ---
 
 # Sch. 1 para. III Linked long term
