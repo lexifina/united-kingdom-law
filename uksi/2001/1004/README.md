@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2001-12-12, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2002-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2001-12-12
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2002-04-06
 
 ## Contents
 
@@ -165,6 +165,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2001-12-12
 - [reg. 155 Treatment of contribution week falling in two years](regulation/155.md)
 - [reg. 156 Northern Ireland](regulation/156.md)
 - [reg. 157 Revocations](regulation/157.md)
+- [reg. 22A Amounts to be treated as earnings in connection with the use of qualifying vehicles other than cycles](regulation/22A.md)
 - [reg. 80A Returns rendered electronically on another’s behalf](regulation/80A.md)
 - [Sch. 2, para. 1 Calculation of earnings](schedule/2/paragraph/1.md)
 - [Sch. 2, para. 2 Calculation of earnings in respect of beneficial interest in assets within Part IV of Schedule 3](schedule/2/paragraph/2.md)
@@ -254,6 +255,10 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2001-12-12
 - [Sch. 3, para. 12 Foreign service allowance](schedule/3/part/VIII/paragraph/12.md)
 - [Sch. 3, para. 13 Commonwealth War Graves Commission and British Council: extra cost of living allowance](schedule/3/part/VIII/paragraph/13.md)
 - [Sch. 3, para. 14 Overseas medical treatment](schedule/3/part/VIII/paragraph/14.md)
+- [Sch. 3, para. 7A Qualifying amounts of relevant motoring expenditure](schedule/3/part/VIII/paragraph/7A.md)
+- [Sch. 3, para. 7B Qualifying amounts of mileage allowance payment in respect of cycles](schedule/3/part/VIII/paragraph/7B.md)
+- [Sch. 3, para. 7C Qualifying amounts of passenger payment](schedule/3/part/VIII/paragraph/7C.md)
+- [Sch. 3, para. 7D Car fuel](schedule/3/part/VIII/paragraph/7D.md)
 - [Sch. 3, para. 1 Other miscellaneous payments to be disregarded](schedule/3/part/X/paragraph/1.md)
 - [Sch. 3, para. 2 Payments on account of sums already included in the computation of earnings](schedule/3/part/X/paragraph/2.md)
 - [Sch. 3, para. 3 Payments discharging liability for secondary Class 1 contributions following election under paragraph 3B of Schedule 1 to the Contributions and Benefits Act](schedule/3/part/X/paragraph/3.md)
