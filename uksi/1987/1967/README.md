@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 1996-10-07, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1996-10-15, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/1996-10-07
+Source: https://www.legislation.gov.uk/uksi/1987/1967/1996-10-15
 
 ## Contents
 
@@ -74,6 +74,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1996-10-07
 - [reg. 75 Modifications in the calculation of income](regulation/75.md)
 - [reg. 76 Reduction in certain cases](regulation/76.md)
 - [reg. 77 Modification of section 23(5) of the Act](regulation/77.md)
+- [reg. 21ZA Treatment of refugees](regulation/21ZA.md)
 - [reg. 22A Reduction in applicable amount where the claimant is appealing against a decision that he is not incapable of work](regulation/22A.md)
 - [reg. 25A Child support](regulation/25A.md)
 - [reg. 3A Permitted period](regulation/3A.md)
@@ -216,6 +217,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1996-10-07
 - [Sch. 9, para. 54](schedule/9/paragraph/54.md)
 - [Sch. 9, para. 55](schedule/9/paragraph/55.md)
 - [Sch. 9, para. 56](schedule/9/paragraph/56.md)
+- [Sch. 9, para. 57](schedule/9/paragraph/57.md)
 - [Sch. 9, para. 15A](schedule/9/paragraph/15A.md)
 - [Sch. 9, para. 15B](schedule/9/paragraph/15B.md)
 - [Sch. 9, para. 30A](schedule/9/paragraph/30A.md)
@@ -265,6 +267,9 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1996-10-07
 - [Sch. 10, para. 44](schedule/10/paragraph/44.md)
 - [Sch. 10, para. 45](schedule/10/paragraph/45.md)
 - [Sch. 10, para. 46](schedule/10/paragraph/46.md)
+- [Sch. 10, para. 47](schedule/10/paragraph/47.md)
+- [Sch. 10, para. 48](schedule/10/paragraph/48.md)
+- [Sch. 10, para. 49](schedule/10/paragraph/49.md)
 - [Sch. 10, para. 23A](schedule/10/paragraph/23A.md)
 - [Sch. 1B, para. 1 Lone parents](schedule/1B/paragraph/1.md)
 - [Sch. 1B, para. 2 Single persons looking after foster children](schedule/1B/paragraph/2.md)
