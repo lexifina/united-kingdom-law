@@ -2,9 +2,9 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2003-11-30, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2003-12-19, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/1994/22/2003-11-30
+Source: https://www.legislation.gov.uk/ukpga/1994/22/2003-12-19
 
 ## Contents
 
@@ -68,7 +68,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2003-11-30
     - [s. 31B Exceptions to section 31A](section/31B.md)
     - [s. 31C Penalties for offences under section 31A](section/31C.md)
   - Offences under sections 29 and 31A: supplementary
-    - [s. 32 Sections 29 to 31: supplementary.](section/32.md)
+    - [s. 32 Sections 29 to 31C: supplementary.](section/32.md)
     - [s. 32A Immobilisation, removal and disposal of vehicles.](section/32A.md)
   - Other offences relating to licences
     - [s. 33 Not exhibiting licence.](section/33.md)
