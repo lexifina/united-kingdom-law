@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2002-04-01, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2002-04-08, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2002-04-01
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2002-04-08
 
 ## Contents
 
@@ -21,7 +21,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2002-04-01
 - [reg. 16 Circumstances in which a person is to be treated as being or not being a member of the household](regulation/16.md)
 - [reg. 17 Applicable amounts](regulation/17.md)
 - [reg. 18 Polygamous marriages](regulation/18.md)
-- [reg. 19 Applicable amounts for persons in residential care and nursing homes](regulation/19.md)
 - [reg. 21 Special cases](regulation/21.md)
 - [reg. 23 Calculation of income and capital of members of claimant’s family and of a polygamous marriage](regulation/23.md)
 - [reg. 25 Liable relative payments](regulation/25.md)
@@ -137,21 +136,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2002-04-01
 - [Sch. 3, para. 18 Non-dependant deductions](schedule/3/paragraph/18.md)
 - [Sch. 3, para. 19 Rounding of fractions](schedule/3/paragraph/19.md)
 - [Sch. 3, para. 1A Previous entitlement to income-based jobseeker’s allowance](schedule/3/paragraph/1A.md)
-- [Sch. 4, para. 1](schedule/4/paragraph/1.md)
-- [Sch. 4, para. 2](schedule/4/paragraph/2.md)
-- [Sch. 4, para. 3](schedule/4/paragraph/3.md)
-- [Sch. 4, para. 5](schedule/4/paragraph/5.md)
-- [Sch. 4, para. 6 Residential care homes](schedule/4/paragraph/6.md)
-- [Sch. 4, para. 7 Nursing homes](schedule/4/paragraph/7.md)
-- [Sch. 4, para. 8](schedule/4/paragraph/8.md)
-- [Sch. 4, para. 9](schedule/4/paragraph/9.md)
-- [Sch. 4, para. 10](schedule/4/paragraph/10.md)
-- [Sch. 4, para. 11](schedule/4/paragraph/11.md)
-- [Sch. 4, para. 12 Circumstances in which the maximum is not to apply](schedule/4/paragraph/12.md)
-- [Sch. 4, para. 13 Personal allowances](schedule/4/paragraph/13.md)
-- [Sch. 4, para. 14](schedule/4/paragraph/14.md)
-- [Sch. 4, para. 15](schedule/4/paragraph/15.md)
-- [Sch. 4, para. 18](schedule/4/paragraph/18.md)
 - [Sch. 8, para. 1](schedule/8/paragraph/1.md)
 - [Sch. 8, para. 2](schedule/8/paragraph/2.md)
 - [Sch. 8, para. 3](schedule/8/paragraph/3.md)
