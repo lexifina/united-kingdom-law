@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2000-10-23, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2000-11-27, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2000-10-23
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2000-11-27
 
 ## Contents
 
@@ -76,13 +76,13 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2000-10-23
 - [reg. 77 Modification of section 23(5) of the Act](regulation/77.md)
 - [reg. 21ZA Treatment of refugees](regulation/21ZA.md)
 - [reg. 22A Reduction in applicable amount where the claimant is appealing against a decision which embodies a determination that he is not incapable of work](regulation/22A.md)
-- [reg. 23A Income of participants in the self-employment route of the Employment Option of the New Deal](regulation/23A.md)
+- [reg. 23A Income of participants in the self-employment route...](regulation/23A.md)
 - [reg. 25A Child support](regulation/25A.md)
 - [reg. 2A Disapplication of section 1(1A) of the Administration Act](regulation/2A.md)
 - [reg. 39A Interpretation](regulation/39A.md)
-- [reg. 39B Treatment of gross receipts of participants in the self-employment route of the Employment Option of the New Deal](regulation/39B.md)
-- [reg. 39C Calculation of income of participants in the self-employment route of the Employment Option of the New Deal](regulation/39C.md)
-- [reg. 39D Deduction in respect of tax for participants in the self-employment route of the Employment Option of the New Deal](regulation/39D.md)
+- [reg. 39B Treatment of gross receipts of participants in the self-employment route...](regulation/39B.md)
+- [reg. 39C Calculation of income of participants in the self-employment route...](regulation/39C.md)
+- [reg. 39D Deduction in respect of tax for participants in the self-employment route...](regulation/39D.md)
 - [reg. 3A Permitted period](regulation/3A.md)
 - [reg. 4ZA Prescribed categories of person](regulation/4ZA.md)
 - [reg. 51A Diminishing notional capital rule](regulation/51A.md)
