@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 1997-10-06, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1997-10-22, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/1997-10-06
+Source: https://www.legislation.gov.uk/uksi/1996/207/1997-10-22
 
 ## Contents
 
@@ -204,6 +204,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/1997-10-06
 - [Sch. 1, para. 18 Persons in receipt of concessionary payments](schedule/1/paragraph/18.md)
 - [Sch. 1, para. 19 Person in receipt of benefit](schedule/1/paragraph/19.md)
 - [Sch. 1, para. 21](schedule/1/paragraph/21.md)
+- [Sch. 1, para. 1A Previous entitlement to income support](schedule/1/paragraph/1A.md)
 - [Sch. 2, para. 1 Housing Costs](schedule/2/paragraph/1.md)
 - [Sch. 2, para. 2 Circumstances in which a person is liable to meet housing costs](schedule/2/paragraph/2.md)
 - [Sch. 2, para. 3 Circumstances in which a person is to be treated as occupying a dwelling as his home](schedule/2/paragraph/3.md)
