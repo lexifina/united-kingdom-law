@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2004-05-17, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2004-09-01, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2004-05-17
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2004-09-01
 
 ## Contents
 
@@ -71,7 +71,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2004-05-17
 - [reg. 66 Notification of national insurance numbers to secondary contributors](regulation/66.md)
 - [reg. 67 Collection and recovery of earnings-related contributions, and Class 1B contributions](regulation/67.md)
 - [reg. 68 Other methods of collection and recovery of earnings-related contributions](regulation/68.md)
-- [reg. 69 Transfer of liability from secondary contributor to employed earner: share option gains](regulation/69.md)
+- [reg. 69 Transfer of liability from secondary contributor to employed earner: relevant employment income](regulation/69.md)
 - [reg. 70 Payment of Class 1A contributions](regulation/70.md)
 - [reg. 71 Due date for payment of a Class 1A contribution](regulation/71.md)
 - [reg. 72 Provisions relating to a Class 1A contribution due on succession to business](regulation/72.md)
@@ -275,7 +275,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2004-05-17
 - [Sch. 3, para. 5 Gratuities and offerings](schedule/3/part/X/paragraph/5.md)
 - [Sch. 3, para. 6 Redundancy payments](schedule/3/part/X/paragraph/6.md)
 - [Sch. 3, para. 7 Sickness payments attributable to contributions made by employed earner](schedule/3/part/X/paragraph/7.md)
-- [Sch. 3, para. 8 Expenses and other payments not charged to income tax under miscellaneous exemptions](schedule/3/part/X/paragraph/8.md)
+- [Sch. 3, para. 8 Expenses and other payments not charged to tax under Extra-Statutory Concessions](schedule/3/part/X/paragraph/8.md)
 - [Sch. 3, para. 9 VAT on the supply of goods and services by employed earner](schedule/3/part/X/paragraph/9.md)
 - [Sch. 3, para. 10 Employee’s indemnity insurance](schedule/3/part/X/paragraph/10.md)
 - [Sch. 3, para. 11 Fees and subscriptions to professional bodies, learned societies etc](schedule/3/part/X/paragraph/11.md)
@@ -292,7 +292,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2004-05-17
 - [Sch. 4, para. 5 Continuation of proceedings etc.](schedule/4/paragraph/5.md)
 - [Sch. 4, para. 6 Deduction of earnings-related contributions](schedule/4/paragraph/6.md)
 - [Sch. 4, para. 7 Calculation of deduction](schedule/4/paragraph/7.md)
-- [Sch. 4, para. 8 Records where liability transferred from secondary contributor to employed earner: share option gains](schedule/4/paragraph/8.md)
+- [Sch. 4, para. 8 Records where liability transferred from secondary contributor to employed earner: relevant employment income](schedule/4/paragraph/8.md)
 - [Sch. 4, para. 9 Certificate of contributions paid](schedule/4/paragraph/9.md)
 - [Sch. 4, para. 10 Payment of earnings-related contributions monthly by employer](schedule/4/paragraph/10.md)
 - [Sch. 4, para. 11 Payments of earnings-related contributions quarterly by employer](schedule/4/paragraph/11.md)
@@ -307,7 +307,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2004-05-17
 - [Sch. 4, para. 20 Remission of interest for official error](schedule/4/paragraph/20.md)
 - [Sch. 4, para. 21 Application of paragraphs 10, 12, 16, 17, 18, 19 and 20](schedule/4/paragraph/21.md)
 - [Sch. 4, para. 22 Return by employer at end of year](schedule/4/paragraph/22.md)
-- [Sch. 4, para. 23 Additional return by employer at end of year where liability transferred to employed earner: gains from securities options](schedule/4/paragraph/23.md)
+- [Sch. 4, para. 23 Additional return by employer at end of year where liability transferred to employed earner: elections under paragraph 3B(1) of Schedule 1 to the Act.](schedule/4/paragraph/23.md)
 - [Sch. 4, para. 24 Special return by employer at end of voyage period](schedule/4/paragraph/24.md)
 - [Sch. 4, para. 25 Return by employer of recovery under the Statutory Sick Pay Percentage Threshold Order](schedule/4/paragraph/25.md)
 - [Sch. 4, para. 26 Inspection of employer’s records](schedule/4/paragraph/26.md)
