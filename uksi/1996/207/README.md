@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 1996-10-07, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1996-10-28, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/1996-10-07
+Source: https://www.legislation.gov.uk/uksi/1996/207/1996-10-28
 
 ## Contents
 
@@ -180,6 +180,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/1996-10-07
 - [reg. 170 Persons in receipt of a training allowance](regulation/170.md)
 - [reg. 171 Trade disputes: exemptions from section 15 of the Act](regulation/171.md)
 - [reg. 172 Trade disputes: prescribed sum](regulation/172.md)
+- [reg. 47A Jobseeking periods: periods of interruption of employment](regulation/47A.md)
 - [reg. 65A Attendance, information and evidence](regulation/65A.md)
 - [reg. 74A Person in receipt of a training allowance](regulation/74A.md)
 - [reg. 87A Transitional supplement to income-based jobseeker’s allowance](regulation/87A.md)
