@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 1998-01-05, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1998-04-06, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/1998-01-05
+Source: https://www.legislation.gov.uk/uksi/1996/207/1998-04-06
 
 ## Contents
 
@@ -180,6 +180,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/1998-01-05
 - [reg. 170 Persons in receipt of a training allowance](regulation/170.md)
 - [reg. 171 Trade disputes: exemptions from section 15 of the Act](regulation/171.md)
 - [reg. 172 Trade disputes: prescribed sum](regulation/172.md)
+- [reg. 137a Further disregard of student’s income](regulation/137a.md)
 - [reg. 140A Period when a person is not a person in hardship](regulation/140A.md)
 - [reg. 18A Actively seeking employment in the period at the beginning of a claim](regulation/18A.md)
 - [reg. 2A Disapplication of section 1(1A) of the Administration Act](regulation/2A.md)
@@ -320,6 +321,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/1998-01-05
 - [Sch. 7, para. 59](schedule/7/paragraph/59.md)
 - [Sch. 7, para. 60](schedule/7/paragraph/60.md)
 - [Sch. 7, para. 61](schedule/7/paragraph/61.md)
+- [Sch. 7, para. 63](schedule/7/paragraph/63.md)
 - [Sch. 7, para. 16A](schedule/7/paragraph/16A.md)
 - [Sch. 8, para. 1](schedule/8/paragraph/1.md)
 - [Sch. 8, para. 2](schedule/8/paragraph/2.md)
