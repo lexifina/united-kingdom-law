@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2000-07-31, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2000-08-01, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2000-07-31
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2000-08-01
 
 ## Contents
 
@@ -93,6 +93,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2000-07-31
 - [reg. 60D Date on which child support maintenance is to be treated as paid](regulation/60D.md)
 - [reg. 60E Disregard of payments treated as not relevant income](regulation/60E.md)
 - [reg. 66A Treatment of student loans](regulation/66A.md)
+- [reg. 66B Treatment of payments from access funds](regulation/66B.md)
 - [reg. 67A Further disregard of student’s income](regulation/67A.md)
 - [Sch. 2, para. 1](schedule/2/paragraph/1.md)
 - [Sch. 2, para. 2](schedule/2/paragraph/2.md)
