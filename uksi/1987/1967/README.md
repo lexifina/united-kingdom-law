@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 1993-04-12, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 1993-04-19, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/1993-04-12
+Source: https://www.legislation.gov.uk/uksi/1987/1967/1993-04-19
 
 ## Contents
 
@@ -83,8 +83,13 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/1993-04-12
 - [reg. 10A Actively seeking employment](regulation/10A.md)
 - [reg. 13A Persons under 18 years](regulation/13A.md)
 - [reg. 21A Reductions in applicable amounts in certain cases of failure to attend courses](regulation/21A.md)
+- [reg. 25A Child support](regulation/25A.md)
 - [reg. 3A Permitted period](regulation/3A.md)
 - [reg. 51A Diminishing notional capital rule](regulation/51A.md)
+- [reg. 60A Interpretation](regulation/60A.md)
+- [reg. 60B Treatment of child support maintenance](regulation/60B.md)
+- [reg. 60C Calculation of the weekly amount of payments of child support maintenance](regulation/60C.md)
+- [reg. 60D Date on which child support maintenance is to be treated as paid](regulation/60D.md)
 - [reg. 66A Treatment of student loans](regulation/66A.md)
 - [Sch. 1, para. 1 Lone parents](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2 Single persons looking after foster children](schedule/1/paragraph/2.md)
