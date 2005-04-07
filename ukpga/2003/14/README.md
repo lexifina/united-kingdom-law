@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2005-04-06, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2005-04-07, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2005-04-06
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2005-04-07
 
 ## Contents
 
@@ -104,7 +104,9 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2005-04-06
     - [s. 69 Acquisition by bodies established for national purposes](section/69.md)
     - [s. 70 Right to buy transactions, shared ownership leases etc](section/70.md)
     - [s. 71 Certain acquisitions by registered social landlord](section/71.md)
-    - [s. 72 Alternative property finance: land sold to financial institution and leased to individual](section/72.md)
+    - [s. 71A Alternative property finance: land sold to financial institution and leased to individual](section/71A.md)
+    - [s. 72 Alternative property finance in Scotland: land sold to financial institution and leased to individual](section/72.md)
+    - [s. 72A Alternative property finance in Scotland: land sold to financial institution and individual in common](section/72A.md)
     - [s. 73 Alternative property finance: land sold to financial institution and re-sold to individual](section/73.md)
     - [s. 74 Collective enfranchisement by leaseholders](section/74.md)
     - [s. 75 Crofting community right to buy](section/75.md)
