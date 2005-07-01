@@ -2,9 +2,9 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2005-04-07, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2005-07-01, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/1994/22/2005-04-07
+Source: https://www.legislation.gov.uk/ukpga/1994/22/2005-07-01
 
 ## Contents
 
@@ -88,12 +88,12 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2005-04-07
   - Other offences
     - [s. 43A Failure to have nil licence for exempt vehicle.](section/43A.md)
     - [s. 43B Vehicle identity checks: impersonation of authorised examiners](section/43B.md)
+  - Offence in respect of incorrectly registered vehicles
+    - [s. 43C Offence of using an incorrectly registered vehicle](section/43C.md)
     - [s. 44 Forgery and fraud.](section/44.md)
     - [s. 45 False or misleading declarations and information.](section/45.md)
     - [s. 46 Duty to give information.](section/46.md)
     - [s. 46A Duty to give information: offences under regulations.](section/46A.md)
-  - Offence in respect of incorrectly registered vehicles
-    - [s. 43C Offence of using an incorrectly registered vehicle](section/43C.md)
 - Part IV Legal proceedings
   - Institution and conduct of proceedings
     - [s. 47 Proceedings in England and Wales or Northern Ireland.](section/47.md)
