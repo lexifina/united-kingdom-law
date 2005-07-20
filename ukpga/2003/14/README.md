@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2005-04-18, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2005-07-20, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2005-04-18
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2005-07-20
 
 ## Contents
 
@@ -427,6 +427,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2005-04-18
       - [Sch. 7 para. 3](schedule/7/paragraph/3.md)
     - Cases in which group relief not withdrawn
       - [Sch. 7 para. 4](schedule/7/paragraph/4.md)
+    - Withdrawal of group relief in certain cases involving successive transactions
+      - [Sch. 7 para. 4A](schedule/7/paragraph/4A.md)
     - Recovery of group relief from another group company or controlling director
       - [Sch. 7 para. 5](schedule/7/paragraph/5.md)
     - Recovery of group relief: supplementary
@@ -809,35 +811,37 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2005-04-18
     - [Sch. 15 para. 15 Exclusion of market rent leases](schedule/15/paragraph/15.md)
     - [Sch. 15 para. 16 Partnership interests: application of provisions about exchanges etc.](schedule/15/paragraph/16.md)
     - [Sch. 15 para. 17 Transfer of partnership interest pursuant to earlier arrangements](schedule/15/paragraph/17.md)
-    - [Sch. 15 para. 18 Transfer of chargeable interest from a partnership: general](schedule/15/paragraph/18.md)
-    - [Sch. 15 para. 19 Transfer of chargeable interest from a partnership: chargeable consideration including rent](schedule/15/paragraph/19.md)
-    - [Sch. 15 para. 20 Transfer of chargeable interest from a partnership: sum of the lower proportions](schedule/15/paragraph/20.md)
-    - [Sch. 15 para. 21 Transfer of chargeable interest from a partnership: partnership share attributable to partner](schedule/15/paragraph/21.md)
-    - [Sch. 15 para. 22](schedule/15/paragraph/22.md)
-    - [Sch. 15 para. 23 Transfer of chargeable interest from a partnership to a partnership](schedule/15/paragraph/23.md)
-    - [Sch. 15 para. 24 Transfer of chargeable interest from a partnership consisting wholly of bodies corporate](schedule/15/paragraph/24.md)
-    - [Sch. 15 para. 25 Application of exemptions and reliefs](schedule/15/paragraph/25.md)
-    - [Sch. 15 para. 26 Application of disadvantaged areas relief](schedule/15/paragraph/26.md)
-    - [Sch. 15 para. 27 Application of group relief](schedule/15/paragraph/27.md)
-    - [Sch. 15 para. 28 Application of charities relief](schedule/15/paragraph/28.md)
-    - [Sch. 15 para. 29 Acquisition of interest in partnership not chargeable except as specially provided](schedule/15/paragraph/29.md)
-    - [Sch. 15 para. 30 Transactions that are not notifiable](schedule/15/paragraph/30.md)
-    - [Sch. 15 para. 31 Stamp duty on transfers of partnership interests: continued application](schedule/15/paragraph/31.md)
-    - [Sch. 15 para. 32 Stamp duty on transfers of partnership interests: modification](schedule/15/paragraph/32.md)
-    - [Sch. 15 para. 33](schedule/15/paragraph/33.md)
-    - [Sch. 15 para. 34 Interpretation: partnership property and partnership share](schedule/15/paragraph/34.md)
-    - [Sch. 15 para. 35 Interpretation: transfer of chargeable interest to a partnership](schedule/15/paragraph/35.md)
-    - [Sch. 15 para. 36 Interpretation: transfer of interest in a partnership](schedule/15/paragraph/36.md)
-    - [Sch. 15 para. 37 Interpretation: transfer of chargeable interest from a partnership](schedule/15/paragraph/37.md)
-    - [Sch. 15 para. 38 Interpretation: market value of leases](schedule/15/paragraph/38.md)
-    - [Sch. 15 para. 39 Interpretation: connected persons](schedule/15/paragraph/39.md)
-    - [Sch. 15 para. 40 Interpretation: arrangements](schedule/15/paragraph/40.md)
+    - Withdrawal of money etc from partnership after transfer of chargeable interest
+      - [Sch. 15 para. 17A](schedule/15/paragraph/17A.md)
+      - [Sch. 15 para. 18 Transfer of chargeable interest from a partnership: general](schedule/15/paragraph/18.md)
+      - [Sch. 15 para. 19 Transfer of chargeable interest from a partnership: chargeable consideration including rent](schedule/15/paragraph/19.md)
+      - [Sch. 15 para. 20 Transfer of chargeable interest from a partnership: sum of the lower proportions](schedule/15/paragraph/20.md)
+      - [Sch. 15 para. 21 Transfer of chargeable interest from a partnership: partnership share attributable to partner](schedule/15/paragraph/21.md)
+      - [Sch. 15 para. 22](schedule/15/paragraph/22.md)
+      - [Sch. 15 para. 23 Transfer of chargeable interest from a partnership to a partnership](schedule/15/paragraph/23.md)
+      - [Sch. 15 para. 24 Transfer of chargeable interest from a partnership consisting wholly of bodies corporate](schedule/15/paragraph/24.md)
+      - [Sch. 15 para. 25 Application of exemptions and reliefs](schedule/15/paragraph/25.md)
+      - [Sch. 15 para. 26 Application of disadvantaged areas relief](schedule/15/paragraph/26.md)
+      - [Sch. 15 para. 27 Application of group relief](schedule/15/paragraph/27.md)
+      - [Sch. 15 para. 28 Application of charities relief](schedule/15/paragraph/28.md)
+      - [Sch. 15 para. 29 Acquisition of interest in partnership not chargeable except as specially provided](schedule/15/paragraph/29.md)
+      - [Sch. 15 para. 30 Transactions that are not notifiable](schedule/15/paragraph/30.md)
+      - [Sch. 15 para. 31 Stamp duty on transfers of partnership interests: continued application](schedule/15/paragraph/31.md)
+      - [Sch. 15 para. 32 Stamp duty on transfers of partnership interests: modification](schedule/15/paragraph/32.md)
+      - [Sch. 15 para. 33](schedule/15/paragraph/33.md)
+      - [Sch. 15 para. 34 Interpretation: partnership property and partnership share](schedule/15/paragraph/34.md)
+      - [Sch. 15 para. 35 Interpretation: transfer of chargeable interest to a partnership](schedule/15/paragraph/35.md)
+      - [Sch. 15 para. 36 Interpretation: transfer of interest in a partnership](schedule/15/paragraph/36.md)
+      - [Sch. 15 para. 37 Interpretation: transfer of chargeable interest from a partnership](schedule/15/paragraph/37.md)
+      - [Sch. 15 para. 38 Interpretation: market value of leases](schedule/15/paragraph/38.md)
+      - [Sch. 15 para. 39 Interpretation: connected persons](schedule/15/paragraph/39.md)
+      - [Sch. 15 para. 40 Interpretation: arrangements](schedule/15/paragraph/40.md)
 - SCHEDULE 16 Stamp duty land tax: trusts and powers
   - Meaning of “settlement” and “bare trust”
     - [Sch. 16 para. 1](schedule/16/paragraph/1.md)
   - Interests of beneficiaries under certain trusts
     - [Sch. 16 para. 2](schedule/16/paragraph/2.md)
-  - Acquisition etc by bare trustee attributed to beneficial owner
+  - Bare trustee
     - [Sch. 16 para. 3](schedule/16/paragraph/3.md)
   - Acquisition by trustees of settlement
     - [Sch. 16 para. 4](schedule/16/paragraph/4.md)
@@ -900,7 +904,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2005-04-18
     - [Sch. 17A para. 14](schedule/17A/paragraph/14.md)
   - Increase of rent after fifth year: whether regarded as abnormal
     - [Sch. 17A para. 15](schedule/17A/paragraph/15.md)
-  - Reduction of rent or term
+  - Reduction of rent or term or other variation of lease
     - [Sch. 17A para. 15A](schedule/17A/paragraph/15A.md)
   - Surrender of existing lease in return for new lease
     - [Sch. 17A para. 16](schedule/17A/paragraph/16.md)
@@ -908,6 +912,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2005-04-18
     - [Sch. 17A para. 17](schedule/17A/paragraph/17.md)
   - Reverse premium
     - [Sch. 17A para. 18](schedule/17A/paragraph/18.md)
+  - Loan or deposit in connection with grant or assignment of lease
+    - [Sch. 17A para. 18A](schedule/17A/paragraph/18A.md)
   - Provisions relating to leases in Scotland
     - [Sch. 17A para. 19](schedule/17A/paragraph/19.md)
 - SCHEDULE 18 Stamp duty land tax: consequential amendments
