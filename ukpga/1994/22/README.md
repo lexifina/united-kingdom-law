@@ -2,9 +2,9 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2005-07-01, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2005-07-20, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/1994/22/2005-07-01
+Source: https://www.legislation.gov.uk/ukpga/1994/22/2005-07-20
 
 ## Contents
 
@@ -18,8 +18,8 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2005-07-01
     - [s. 6 Collection etc. of duty.](section/6.md)
   - Vehicle licences
     - [s. 7 Issue of vehicle licences.](section/7.md)
-    - [s. 7A Supplement payable on late renewal of vehicle licence](section/7A.md)
-    - [s. 7B Late-renewal supplements: further provisions](section/7B.md)
+    - [s. 7A Supplement payable on vehicle ceasing to be appropriately covered](section/7A.md)
+    - [s. 7B Section 7A supplements: further provisions](section/7B.md)
     - [s. 7C Recovery of section 7A supplements: Scotland](section/7C.md)
     - [s. 8 Vehicles removed into UK.](section/8.md)
     - [s. 9 Temporary vehicle licences.](section/9.md)
