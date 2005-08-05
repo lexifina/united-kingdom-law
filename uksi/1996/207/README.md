@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2005-08-02, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2005-08-05, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2005-08-02
+Source: https://www.legislation.gov.uk/uksi/1996/207/2005-08-05
 
 ## Contents
 
@@ -416,6 +416,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2005-08-02
 - [Sch. 8, para. 59](schedule/8/paragraph/59.md)
 - [Sch. 8, para. 60](schedule/8/paragraph/60.md)
 - [Sch. 8, para. 61](schedule/8/paragraph/61.md)
+- [Sch. 8, para. 27A](schedule/8/paragraph/27A.md)
 - [Sch. 8, para. 52n1](schedule/8/paragraph/52n1.md)
 - [Sch. 8, para. 61A](schedule/8/paragraph/61A.md)
 - [Sch. 5A, para. 13 Rounding of Fractions](schedule/5A/paragraph/13.md)
