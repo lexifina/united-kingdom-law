@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2005-04-06, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2005-10-01, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2005-04-06
+Source: https://www.legislation.gov.uk/uksi/2001/544/2005-10-01
 
 ## Contents
 
@@ -126,6 +126,8 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2005-04-06
 - [art. 72B Activities carried on by a provider of relevant goods or services](article/72B.md)
 - [art. 72C Provision of information on an incidental basis](article/72C.md)
 - [art. 72D Large risks contracts where risk situated outside the EEA](article/72D.md)
+- [art. 72E Business Angel-led Enterprise Capital Funds](article/72E.md)
+- [art. 72F Interpretation](article/72F.md)
 - [art. 74A Electronic money](article/74A.md)
 - [art. 9A Sums received in exchange for electronic money](article/9A.md)
 - [art. 9AA Information society services](article/9AA.md)
