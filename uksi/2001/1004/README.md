@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2005-10-03, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2005-12-05, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2005-10-03
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2005-12-05
 
 ## Contents
 
@@ -27,7 +27,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2005-10-03
 - [reg. 17 Apportionment of single payment of earnings in respect of different employed earner’s employments by different secondary contributors](regulation/17.md)
 - [reg. 18 Change of earnings period](regulation/18.md)
 - [reg. 19 Holiday payments](regulation/19.md)
-- [reg. 20 Joint employment of husband and wife](regulation/20.md)
+- [reg. 20 Joint employment of spouses or civil partners](regulation/20.md)
 - [reg. 21 Annual maxima for those with more than one employment](regulation/21.md)
 - [reg. 22 Amounts to be treated as earnings](regulation/22.md)
 - [reg. 23 Manner of making sickness payments treated as remuneration](regulation/23.md)
@@ -251,7 +251,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2005-10-03
 - [Sch. 3, para. 2 Relocation expenses](schedule/3/part/VIII/paragraph/2.md)
 - [Sch. 3, para. 3 Travelling expenses—general](schedule/3/part/VIII/paragraph/3.md)
 - [Sch. 3, para. 4 Travel at start or finish of overseas employment](schedule/3/part/VIII/paragraph/4.md)
-- [Sch. 3, para. 5 Travel costs and expenses of non-domiciled employee performing duties in the UK](schedule/3/part/VIII/paragraph/5.md)
+- [Sch. 3, para. 5 Travel costs and expenses of non-domiciled employee or the employee’s spouse, civil partner or child where duties performed in the United Kingdom](schedule/3/part/VIII/paragraph/5.md)
 - [Sch. 3, para. 6 Travelling expenses of workers on offshore gas and oil rigs](schedule/3/part/VIII/paragraph/6.md)
 - [Sch. 3, para. 7 Payments connected with cars and vans and exempt heavy goods vehicles provided for private use](schedule/3/part/VIII/paragraph/7.md)
 - [Sch. 3, para. 8 Car parking facilities](schedule/3/part/VIII/paragraph/8.md)
@@ -264,7 +264,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2005-10-03
 - [Sch. 3, para. 15 Experts Seconded to European Commission](schedule/3/part/VIII/paragraph/15.md)
 - [Sch. 3, para. 4A Travel between employments where duties performed abroad](schedule/3/part/VIII/paragraph/4A.md)
 - [Sch. 3, para. 4B Travel costs and expenses where duties performed abroad: earner’s travel](schedule/3/part/VIII/paragraph/4B.md)
-- [Sch. 3, para. 4C Travel costs and expenses where duties performed abroad: visiting spouse’s or child’s travel](schedule/3/part/VIII/paragraph/4C.md)
+- [Sch. 3, para. 4C Travel costs and expenses where duties performed abroad: visiting spouse’s, civil partner’s or child’s travel](schedule/3/part/VIII/paragraph/4C.md)
 - [Sch. 3, para. 4D Foreign accommodation and subsistence costs and expenses (overseas employments)](schedule/3/part/VIII/paragraph/4D.md)
 - [Sch. 3, para. 7A Qualifying amounts of relevant motoring expenditure](schedule/3/part/VIII/paragraph/7A.md)
 - [Sch. 3, para. 7B Qualifying amounts of mileage allowance payment in respect of cycles](schedule/3/part/VIII/paragraph/7B.md)
