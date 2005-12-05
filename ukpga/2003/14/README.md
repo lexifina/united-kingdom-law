@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2005-07-22, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2005-12-05, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2005-07-22
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2005-12-05
 
 ## Contents
 
@@ -308,6 +308,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2005-07-22
     - [Sch. 3 para. 3](schedule/3/paragraph/3.md)
   - Assents and appropriations by personal representatives
     - [Sch. 3 para. 3A](schedule/3/paragraph/3A.md)
+  - Transactions in connection with dissolution of civil partnership etc
+    - [Sch. 3 para. 3An1](schedule/3/paragraph/3An1.md)
   - Variation of testamentary dispositions etc
     - [Sch. 3 para. 4](schedule/3/paragraph/4.md)
   - Power to add further exemptions
