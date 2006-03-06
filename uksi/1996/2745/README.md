@@ -2,9 +2,9 @@
 
 S.I. 1996/2745. Made 1996-10-28.
 
-The files here are the text legislation.gov.uk publishes as in force from 2005-12-05, one file per provision. Earlier versions, from 1996-10-28, are in the history before it: `git log -- uksi/1996/2745` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2006-03-06, one file per provision. Earlier versions, from 1996-10-28, are in the history before it: `git log -- uksi/1996/2745` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/2745/2005-12-05
+Source: https://www.legislation.gov.uk/uksi/1996/2745/2006-03-06
 
 ## Contents
 
