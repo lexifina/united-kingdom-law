@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2006-04-01, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2006-04-03, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2006-04-01
+Source: https://www.legislation.gov.uk/uksi/2006/213/2006-04-03
 
 ## Contents
 
@@ -31,7 +31,6 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2006-04-01
 - [reg. 21 Circumstances in which a person is to be treated as being or not being a member of the household](regulation/21.md)
 - [reg. 22 Applicable amounts](regulation/22.md)
 - [reg. 23 Polygamous marriages](regulation/23.md)
-- [reg. 24 Patients](regulation/24.md)
 - [reg. 25 Calculation of income and capital of members of claimant’s family and of a polygamous marriage](regulation/25.md)
 - [reg. 26 Circumstances in which income of non-dependant is to be treated as claimant’s](regulation/26.md)
 - [reg. 27 Calculation of income on a weekly basis](regulation/27.md)
@@ -130,6 +129,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2006-04-01
 - [reg. 120 Manner of supply of information](regulation/120.md)
 - [reg. 121 Criminal offence](regulation/121.md)
 - [reg. 122 Modifications in respect of pathfinder authorities](regulation/122.md)
+- [reg. 91A Cases in which payments to a housing authority are to take the form of a rent allowance](regulation/91A.md)
 - [Sch. 1, para. 1 Ineligible service charges](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2 Amount ineligible for meals](schedule/1/paragraph/2.md)
 - [Sch. 1, para. 3 Amount of ineligible charges](schedule/1/paragraph/3.md)
