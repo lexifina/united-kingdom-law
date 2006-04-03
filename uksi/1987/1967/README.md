@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2006-04-01, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2006-04-03, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2006-04-01
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2006-04-03
 
 ## Contents
 
@@ -324,16 +324,3 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2006-04-01
 - [Sch. 1B, para. 26n1](schedule/1B/paragraph/26n1.md)
 - [Sch. 1B, para. 27n1](schedule/1B/paragraph/27n1.md)
 - [Sch. 1B, para. 9A Persons who have commenced remunerative work](schedule/1B/paragraph/9A.md)
-- [Sch. 3A, para. 1 Interpretation](schedule/3A/paragraph/1.md)
-- [Sch. 3A, para. 2 Protected sum](schedule/3A/paragraph/2.md)
-- [Sch. 3A, para. 3 Persons not entitled to a protected sum](schedule/3A/paragraph/3.md)
-- [Sch. 3A, para. 4 Period of application](schedule/3A/paragraph/4.md)
-- [Sch. 3A, para. 5 Reduction of protected sum](schedule/3A/paragraph/5.md)
-- [Sch. 3A, para. 6 Termination of protected sum](schedule/3A/paragraph/6.md)
-- [Sch. 3A, para. 7 Protected persons](schedule/3A/paragraph/7.md)
-- [Sch. 3B, para. 1 Interpretation](schedule/3B/paragraph/1.md)
-- [Sch. 3B, para. 2 Protected sum](schedule/3B/paragraph/2.md)
-- [Sch. 3B, para. 3 Persons not entitled to a protected sum](schedule/3B/paragraph/3.md)
-- [Sch. 3B, para. 4 Reduction of protected sum](schedule/3B/paragraph/4.md)
-- [Sch. 3B, para. 5 Termination of protected sum](schedule/3B/paragraph/5.md)
-- [Sch. 3B, para. 6 Modifications in cases of temporary absence and loss of entitlement to income support](schedule/3B/paragraph/6.md)
