@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2005-12-05, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2006-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2005-12-05
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2006-04-06
 
 ## Contents
 
@@ -55,7 +55,6 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2005-12-05
 - [reg. 50 Class 3 contributions not paid within prescribed periods](regulation/50.md)
 - [reg. 51 Disposal of contributions not properly paid](regulation/51.md)
 - [reg. 52 Return of contributions paid in error](regulation/52.md)
-- [reg. 53 Return of contributions: further provisions](regulation/53.md)
 - [reg. 54 Return of Class 1 contributions paid at the non-contracted out rate instead of at the contracted-out rate](regulation/54.md)
 - [reg. 55 Repayment of Class 1A contributions](regulation/55.md)
 - [reg. 56 Return of precluded Class 3 contributions](regulation/56.md)
@@ -192,7 +191,6 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2005-12-05
 - [Sch. 2, para. 6 Assets not readily convertible: beneficial interests in alcoholic liquor on which duty has not been paid, gemstones and certain vouchers and non-cash vouchers](schedule/2/paragraph/6.md)
 - [Sch. 2, para. 7 Convertible and restricted interests in securities and convertible and restricted securities](schedule/2/paragraph/7.md)
 - [Sch. 2, para. 11 Exercise of a replacement right to acquire shares, obtained as an earner before 6th April 1999](schedule/2/paragraph/11.md)
-- [Sch. 2, para. 13 Apportionment of a payment to a retirement benefits scheme for the benefit of two or more people](schedule/2/paragraph/13.md)
 - [Sch. 2, para. 14 Valuation of non-cash vouchers](schedule/2/paragraph/14.md)
 - [Sch. 2, para. 15 Apportionment of earnings comprised in a cash or non-cash voucher provided for benefit of two or more employed earners](schedule/2/paragraph/15.md)
 - [Sch. 2, para. 11A Exercise, assignment or release of share option — market value of option or resulting shares increased by things done otherwise than for genuine commercial purposes](schedule/2/paragraph/11A.md)
@@ -223,18 +221,21 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2005-12-05
 - [Sch. 3, para. 3](schedule/3/part/V/paragraph/3.md)
 - [Sch. 3, para. 5](schedule/3/part/V/paragraph/5.md)
 - [Sch. 3, para. 6](schedule/3/part/V/paragraph/6.md)
-- [Sch. 3, para. 7](schedule/3/part/V/paragraph/7.md)
+- [Sch. 3, para. 7 Qualifying childcare vouchers](schedule/3/part/V/paragraph/7.md)
 - [Sch. 3, para. 8](schedule/3/part/V/paragraph/8.md)
 - [Sch. 3, para. 5A](schedule/3/part/V/paragraph/5A.md)
 - [Sch. 3, para. 5B](schedule/3/part/V/paragraph/5B.md)
 - [Sch. 3, para. 6A Meal vouchers](schedule/3/part/V/paragraph/6A.md)
-- [Sch. 3, para. 1 Pension payments and pension contributions to be disregarded](schedule/3/part/VI/paragraph/1.md)
-- [Sch. 3, para. 2 Personal pension contributions by employers](schedule/3/part/VI/paragraph/2.md)
-- [Sch. 3, para. 3 Approved schemes, relevant statutory schemes, pilots’ benefit funds and schemes established by overseas governments](schedule/3/part/VI/paragraph/3.md)
+- [Sch. 3, para. 1 Pension payments and pension contributions disregarded](schedule/3/part/VI/paragraph/1.md)
+- [Sch. 3, para. 2 Contributions to, and benefits from, registered pension schemes](schedule/3/part/VI/paragraph/2.md)
+- [Sch. 3, para. 3 Migrant member relief and corresponding relief](schedule/3/part/VI/paragraph/3.md)
 - [Sch. 3, para. 4 Funded unapproved retirement benefit schemes.](schedule/3/part/VI/paragraph/4.md)
 - [Sch. 3, para. 5 Payments to pension previously taken into account in calculating earnings](schedule/3/part/VI/paragraph/5.md)
-- [Sch. 3, para. 6 Payments in good faith to scheme solely for providing approved benefits.](schedule/3/part/VI/paragraph/6.md)
 - [Sch. 3, para. 7 Payments to pension schemes exempt from UK taxation under double taxation agreements](schedule/3/part/VI/paragraph/7.md)
+- [Sch. 3, para. 8 Contributions to, and benefits from, employer-financed retirement benefits schemes](schedule/3/part/VI/paragraph/8.md)
+- [Sch. 3, para. 9 Contributions to, and pension payments from, employer-financed pension only schemes](schedule/3/part/VI/paragraph/9.md)
+- [Sch. 3, para. 10 Payments from employer-financed retirement benefits schemes and employer-financed pension only schemes](schedule/3/part/VI/paragraph/10.md)
+- [Sch. 3, para. 11 Superannuation funds to which section 615(3) of the Taxes Act applies](schedule/3/part/VI/paragraph/11.md)
 - [Sch. 3, para. 1 Payments in respect of training and similar payment disregarded](schedule/3/part/VII/paragraph/1.md)
 - [Sch. 3, para. 2 Work-related training](schedule/3/part/VII/paragraph/2.md)
 - [Sch. 3, para. 3 Education and training funded by employers](schedule/3/part/VII/paragraph/3.md)
