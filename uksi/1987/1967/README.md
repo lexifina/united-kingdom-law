@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2006-04-06, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2006-04-10, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2006-04-06
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2006-04-10
 
 ## Contents
 
@@ -191,7 +191,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2006-04-06
 - [Sch. 9, para. 35](schedule/9/paragraph/35.md)
 - [Sch. 9, para. 36](schedule/9/paragraph/36.md)
 - [Sch. 9, para. 37](schedule/9/paragraph/37.md)
-- [Sch. 9, para. 38](schedule/9/paragraph/38.md)
 - [Sch. 9, para. 39](schedule/9/paragraph/39.md)
 - [Sch. 9, para. 40](schedule/9/paragraph/40.md)
 - [Sch. 9, para. 41](schedule/9/paragraph/41.md)
@@ -316,10 +315,9 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2006-04-06
 - [Sch. 1B, para. 23 Member of couple looking after children while other member temporarily abroad](schedule/1B/paragraph/23.md)
 - [Sch. 1B, para. 24 Persons appealing against a decision which embodies a determination that they are not incapable of work](schedule/1B/paragraph/24.md)
 - [Sch. 1B, para. 25](schedule/1B/paragraph/25.md)
-- [Sch. 1B, para. 28](schedule/1B/paragraph/28.md)
+- [Sch. 1B, para. 28 Persons engaged in training](schedule/1B/paragraph/28.md)
 - [Sch. 1B, para. 14A Parental leave](schedule/1B/paragraph/14A.md)
 - [Sch. 1B, para. 14B Paternity Leave](schedule/1B/paragraph/14B.md)
-- [Sch. 1B, para. 16A Certain persons aged between 55 and 60 whose spouse or civil partner has died](schedule/1B/paragraph/16A.md)
 - [Sch. 1B, para. 18A](schedule/1B/paragraph/18A.md)
 - [Sch. 1B, para. 26n1](schedule/1B/paragraph/26n1.md)
 - [Sch. 1B, para. 27n1](schedule/1B/paragraph/27n1.md)
