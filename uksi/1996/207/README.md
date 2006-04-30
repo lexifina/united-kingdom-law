@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2006-04-24, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2006-04-30, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2006-04-24
+Source: https://www.legislation.gov.uk/uksi/1996/207/2006-04-30
 
 ## Contents
 
@@ -206,6 +206,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2006-04-24
 - [reg. 65A Attendance, information and evidence](regulation/65A.md)
 - [reg. 74A Person in receipt of a training allowance](regulation/74A.md)
 - [reg. 74B Reduced allowance where one member of a joint-claim couple is subject to a sanction](regulation/74B.md)
+- [reg. 85A Special cases: supplemental – persons from abroad](regulation/85A.md)
 - [reg. 86A Applicable amounts for joint-claim couples](regulation/86A.md)
 - [reg. 86B Applicable amounts for joint-claim couples: polygamous marriages](regulation/86B.md)
 - [reg. 86C Joint-claim couples: special cases](regulation/86C.md)
