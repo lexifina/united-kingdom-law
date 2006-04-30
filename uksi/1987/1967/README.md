@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2006-04-10, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2006-04-30, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2006-04-10
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2006-04-30
 
 ## Contents
 
@@ -73,6 +73,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2006-04-10
 - [reg. 75 Modifications in the calculation of income](regulation/75.md)
 - [reg. 76 Reduction in certain cases](regulation/76.md)
 - [reg. 77 Modification of section 23(5) of the Act](regulation/77.md)
+- [reg. 21AA Special cases: supplemental – persons from abroad](regulation/21AA.md)
 - [reg. 21ZA Treatment of refugees](regulation/21ZA.md)
 - [reg. 22A Reduction in applicable amount where the claimant is appealing against a decision which embodies a determination that he is not incapable of work](regulation/22A.md)
 - [reg. 23A Income of participants in the self-employment route...](regulation/23A.md)
