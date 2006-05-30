@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2006-05-05, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2006-05-30, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2006-05-05
+Source: https://www.legislation.gov.uk/uksi/1996/207/2006-05-30
 
 ## Contents
 
@@ -441,6 +441,6 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2006-05-05
 - [Sch. A1, para. 12 Pregnancy](schedule/A1/paragraph/12.md)
 - [Sch. A1, para. 13 Members aged 60 or over](schedule/A1/paragraph/13.md)
 - [Sch. A1, para. 14 Refugees](schedule/A1/paragraph/14.md)
-- [Sch. A1, para. 15 Members required to attend court](schedule/A1/paragraph/15.md)
+- [Sch. A1, para. 15 Members required to attend a court or tribunal](schedule/A1/paragraph/15.md)
 - [Sch. A1, para. 16 Young persons in training](schedule/A1/paragraph/16.md)
 - [Sch. A1, para. 17 Trade disputes](schedule/A1/paragraph/17.md)
