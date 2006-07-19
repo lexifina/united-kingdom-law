@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2006-04-12, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2006-07-19, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2006-04-12
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2006-07-19
 
 ## Contents
 
@@ -104,10 +104,11 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2006-04-12
     - [s. 69 Acquisition by bodies established for national purposes](section/69.md)
     - [s. 70 Right to buy transactions, shared ownership leases etc](section/70.md)
     - [s. 71 Certain acquisitions by registered social landlord](section/71.md)
-    - [s. 71A Alternative property finance: land sold to financial institution and leased to individual](section/71A.md)
-    - [s. 72 Alternative property finance in Scotland: land sold to financial institution and leased to individual](section/72.md)
-    - [s. 72A Alternative property finance in Scotland: land sold to financial institution and individual in common](section/72A.md)
-    - [s. 73 Alternative property finance: land sold to financial institution and re-sold to individual](section/73.md)
+    - [s. 71A Alternative property finance: land sold to financial institution and leased to person](section/71A.md)
+    - [s. 72 Alternative property finance in Scotland: land sold to financial institution and leased to person](section/72.md)
+    - [s. 72A Alternative property finance in Scotland: land sold to financial institution and person in common](section/72A.md)
+    - [s. 73 Alternative property finance: land sold to financial institution and re-sold to person](section/73.md)
+    - [s. 73A Sections 71A to 73: supplemental](section/73A.md)
     - [s. 74 Collective enfranchisement by leaseholders](section/74.md)
     - [s. 75 Crofting community right to buy](section/75.md)
   - Returns and other administrative matters
@@ -815,7 +816,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2006-04-12
     - [Sch. 15 para. 11 Transfer of chargeable interest to a partnership: chargeable consideration including rent](schedule/15/paragraph/11.md)
     - [Sch. 15 para. 12 Transfer of chargeable interest to a partnership: sum of the lower proportions](schedule/15/paragraph/12.md)
     - [Sch. 15 para. 13 Transfer of chargeable interest to a partnership consisting wholly of bodies corporate](schedule/15/paragraph/13.md)
-    - [Sch. 15 para. 14 Transfer of partnership interest: consideration given and chargeable interest held](schedule/15/paragraph/14.md)
+    - [Sch. 15 para. 14 Transfer for consideration of interest in property-investment partnership](schedule/15/paragraph/14.md)
     - [Sch. 15 para. 15 Exclusion of market rent leases](schedule/15/paragraph/15.md)
     - [Sch. 15 para. 16 Partnership interests: application of provisions about exchanges etc.](schedule/15/paragraph/16.md)
     - [Sch. 15 para. 17 Transfer of partnership interest pursuant to earlier arrangements](schedule/15/paragraph/17.md)
@@ -859,6 +860,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2006-04-12
     - [Sch. 16 para. 6](schedule/16/paragraph/6.md)
   - Consideration for exercise of power of appointment or discretion
     - [Sch. 16 para. 7](schedule/16/paragraph/7.md)
+  - Reallocation of trust property as between beneficiaries
+    - [Sch. 16 para. 8](schedule/16/paragraph/8.md)
 - SCHEDULE 17 Stamp duty land tax: General and Special Commissioners, appeals and other proceedings
   - General and Special Commissioners: application of general provisions
     - [Sch. 17 para. 1](schedule/17/paragraph/1.md)
@@ -896,6 +899,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2006-04-12
     - [Sch. 17A para. 8](schedule/17A/paragraph/8.md)
   - Rent for overlap period in case of grant of further lease
     - [Sch. 17A para. 9](schedule/17A/paragraph/9.md)
+  - Backdated lease granted to tenant holding over
+    - [Sch. 17A para. 9A](schedule/17A/paragraph/9A.md)
   - Tenants’ obligations etc that do not count as chargeable consideration
     - [Sch. 17A para. 10](schedule/17A/paragraph/10.md)
   - Cases where assignment of lease treated as grant of lease
@@ -906,7 +911,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2006-04-12
     - [Sch. 17A para. 12A](schedule/17A/paragraph/12A.md)
   - Assignment of agreement for lease
     - [Sch. 17A para. 12B](schedule/17A/paragraph/12B.md)
-  - Increase of rent treated as grant of new lease: variation of lease
+  - Increase of rent treated as grant of new lease: variation of lease in first five years
     - [Sch. 17A para. 13](schedule/17A/paragraph/13.md)
   - Increase of rent treated as grant of new lease: abnormal increase after fifth year
     - [Sch. 17A para. 14](schedule/17A/paragraph/14.md)
