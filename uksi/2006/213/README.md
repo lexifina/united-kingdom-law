@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2006-07-25, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2006-08-01, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2006-07-25
+Source: https://www.legislation.gov.uk/uksi/2006/213/2006-08-01
 
 ## Contents
 
@@ -129,6 +129,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2006-07-25
 - [reg. 120 Manner of supply of information](regulation/120.md)
 - [reg. 121 Criminal offence](regulation/121.md)
 - [reg. 122 Modifications in respect of pathfinder authorities](regulation/122.md)
+- [reg. 64A Treatment of fee loans](regulation/64A.md)
 - [reg. 91A Cases in which payments to a housing authority are to take the form of a rent allowance](regulation/91A.md)
 - [Sch. 1, para. 1 Ineligible service charges](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2 Amount ineligible for meals](schedule/1/paragraph/2.md)
