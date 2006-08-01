@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2006-07-25, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2006-08-01, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2006-07-25
+Source: https://www.legislation.gov.uk/uksi/1996/207/2006-08-01
 
 ## Contents
 
@@ -178,6 +178,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2006-07-25
 - [reg. 102C Calculation of income of participants in the self-employment route ...](regulation/102C.md)
 - [reg. 102D Deduction in respect of tax for participants in the self-employment route...](regulation/102D.md)
 - [reg. 136A Treatment of payments from access funds](regulation/136A.md)
+- [reg. 136B Treatment of fee loans](regulation/136B.md)
 - [reg. 137a Further disregard of student’s income](regulation/137a.md)
 - [reg. 140A Period when a person is not a person in hardship](regulation/140A.md)
 - [reg. 146A Meaning of “couple in hardship”](regulation/146A.md)
