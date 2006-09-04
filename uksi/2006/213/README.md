@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2006-09-01, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2006-09-04, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2006-09-01
+Source: https://www.legislation.gov.uk/uksi/2006/213/2006-09-04
 
 ## Contents
 
@@ -310,6 +310,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2006-09-01
 - [Sch. 6, para. 58](schedule/6/paragraph/58.md)
 - [Sch. 6, para. 59](schedule/6/paragraph/59.md)
 - [Sch. 6, para. 60](schedule/6/paragraph/60.md)
+- [Sch. 6, para. 14A](schedule/6/paragraph/14A.md)
 - [Sch. 7, para. 1](schedule/7/paragraph/1.md)
 - [Sch. 7, para. 2](schedule/7/paragraph/2.md)
 - [Sch. 7, para. 3](schedule/7/paragraph/3.md)
