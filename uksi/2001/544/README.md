@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2005-12-05, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2006-10-01, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2005-12-05
+Source: https://www.legislation.gov.uk/uksi/2001/544/2006-10-01
 
 ## Contents
 
@@ -59,7 +59,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2005-12-05
 - [art. 49 Instructions in the course of providing a network](article/49.md)
 - [art. 50 Other exclusions](article/50.md)
 - [art. 51 Establishing etc. a collective investment scheme](article/51.md)
-- [art. 52 Establishing etc. a stakeholder pension scheme](article/52.md)
+- [art. 52 Establishing etc. a pension scheme](article/52.md)
 - [art. 53 Advising on investments](article/53.md)
 - [art. 54 Advice given in newspapers etc.](article/54.md)
 - [art. 55 Other exclusions](article/55.md)
@@ -89,7 +89,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2005-12-05
 - [art. 79 Instruments giving entitlements to investments](article/79.md)
 - [art. 80 Certificates representing certain securities](article/80.md)
 - [art. 81 Units in a collective investment scheme](article/81.md)
-- [art. 82 Rights under a stakeholder pension scheme](article/82.md)
+- [art. 82 Rights under a pension scheme](article/82.md)
 - [art. 83 Options](article/83.md)
 - [art. 84 Futures](article/84.md)
 - [art. 85 Contracts for differences etc.](article/85.md)
