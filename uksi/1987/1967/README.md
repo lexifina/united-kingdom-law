@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2006-10-02, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2006-10-07, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2006-10-02
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2006-10-07
 
 ## Contents
 
@@ -308,7 +308,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2006-10-02
 - [Sch. 1B, para. 13 Blind persons](schedule/1B/paragraph/13.md)
 - [Sch. 1B, para. 14 Pregnancy](schedule/1B/paragraph/14.md)
 - [Sch. 1B, para. 15 Persons in education](schedule/1B/paragraph/15.md)
-- [Sch. 1B, para. 16 Certain persons aged 50 who have not been in remunerative work for 10 years](schedule/1B/paragraph/16.md)
 - [Sch. 1B, para. 18 Refugees](schedule/1B/paragraph/18.md)
 - [Sch. 1B, para. 19 Persons required to attend court or tribunal](schedule/1B/paragraph/19.md)
 - [Sch. 1B, para. 20 Persons affected by a trade dispute](schedule/1B/paragraph/20.md)
