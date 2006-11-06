@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2006-10-01, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2006-11-06, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2006-10-01
+Source: https://www.legislation.gov.uk/uksi/2001/544/2006-11-06
 
 ## Contents
 
@@ -108,7 +108,9 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2006-10-01
 - [art. 12A Information society services](article/12A.md)
 - [art. 18A Dealing by a company in its own shares](article/18A.md)
 - [art. 25A Arranging regulated mortgage contracts](article/25A.md)
-- [art. 28A Arranging contracts to which the arranger is a party](article/28A.md)
+- [art. 25B Arranging regulated home reversion plans](article/25B.md)
+- [art. 25C Arranging regulated home purchase plans](article/25C.md)
+- [art. 28A Arranging contracts or plans to which the arranger is a party](article/28A.md)
 - [art. 29A Arrangements made in the course of administration by authorised person](article/29A.md)
 - [art. 33A Introducing to authorised persons etc.](article/33A.md)
 - [art. 39A Assisting in the administration and performance of a contract of insurance](article/39A.md)
@@ -118,10 +120,20 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2006-10-01
 - [art. 52A Information society services](article/52A.md)
 - [art. 52B Providing basic advice on stakeholder products](article/52B.md)
 - [art. 53A Advising on regulated mortgage contracts](article/53A.md)
+- [art. 53B Advising on regulated home reversion plans](article/53B.md)
+- [art. 53C Advising on regulated home purchase plans](article/53C.md)
 - [art. 54A Advice given in the course of administration by authorised person](article/54A.md)
 - [art. 58A Information society services](article/58A.md)
 - [art. 60A Information society services](article/60A.md)
 - [art. 63A Other exclusions](article/63A.md)
+- [art. 63B Entering into and administering regulated home reversion plans](article/63B.md)
+- [art. 63C Arranging administration by authorised person](article/63C.md)
+- [art. 63D Administration pursuant to agreement with authorised person](article/63D.md)
+- [art. 63E Other exclusions](article/63E.md)
+- [art. 63F Entering into and administering regulated home purchase plans](article/63F.md)
+- [art. 63G Arranging administration by authorised person](article/63G.md)
+- [art. 63H Administration pursuant to agreement with authorised person](article/63H.md)
+- [art. 63I Other exclusions](article/63I.md)
 - [art. 72A Information society services](article/72A.md)
 - [art. 72B Activities carried on by a provider of relevant goods or services](article/72B.md)
 - [art. 72C Provision of information on an incidental basis](article/72C.md)
@@ -129,6 +141,8 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2006-10-01
 - [art. 72E Business Angel-led Enterprise Capital Funds](article/72E.md)
 - [art. 72F Interpretation](article/72F.md)
 - [art. 74A Electronic money](article/74A.md)
+- [art. 88A Regulated home reversion plans](article/88A.md)
+- [art. 88B Regulated home purchase plans](article/88B.md)
 - [art. 9A Sums received in exchange for electronic money](article/9A.md)
 - [art. 9AA Information society services](article/9AA.md)
 - [art. 9B Issuing electronic money](article/9B.md)
