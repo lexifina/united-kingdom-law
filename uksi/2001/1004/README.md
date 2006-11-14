@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2006-08-14, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2006-11-14, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2006-08-14
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2006-11-14
 
 ## Contents
 
@@ -263,6 +263,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2006-08-14
 - [Sch. 3, para. 13 Commonwealth War Graves Commission and British Council: extra cost of living allowance](schedule/3/part/VIII/paragraph/13.md)
 - [Sch. 3, para. 14 Overseas medical treatment](schedule/3/part/VIII/paragraph/14.md)
 - [Sch. 3, para. 15 Experts Seconded to European Commission](schedule/3/part/VIII/paragraph/15.md)
+- [Sch. 3, para. 12A HM Forces’ operational allowance](schedule/3/part/VIII/paragraph/12A.md)
 - [Sch. 3, para. 4A Travel between employments where duties performed abroad](schedule/3/part/VIII/paragraph/4A.md)
 - [Sch. 3, para. 4B Travel costs and expenses where duties performed abroad: earner’s travel](schedule/3/part/VIII/paragraph/4B.md)
 - [Sch. 3, para. 4C Travel costs and expenses where duties performed abroad: visiting spouse’s, civil partner’s or child’s travel](schedule/3/part/VIII/paragraph/4C.md)
