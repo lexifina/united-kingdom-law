@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2006-11-14, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2006-11-16, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2006-11-14
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2006-11-16
 
 ## Contents
 
@@ -228,7 +228,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2006-11-14
 - [Sch. 3, para. 6A Meal vouchers](schedule/3/part/V/paragraph/6A.md)
 - [Sch. 3, para. 1 Pension payments and pension contributions disregarded](schedule/3/part/VI/paragraph/1.md)
 - [Sch. 3, para. 2 Contributions to, and benefits from, registered pension schemes](schedule/3/part/VI/paragraph/2.md)
-- [Sch. 3, para. 3 Migrant member relief and corresponding relief](schedule/3/part/VI/paragraph/3.md)
+- [Sch. 3, para. 3 Migrant member relief and corresponding relief etc.](schedule/3/part/VI/paragraph/3.md)
 - [Sch. 3, para. 4 Funded unapproved retirement benefit schemes.](schedule/3/part/VI/paragraph/4.md)
 - [Sch. 3, para. 5 Payments to pension previously taken into account in calculating earnings](schedule/3/part/VI/paragraph/5.md)
 - [Sch. 3, para. 7 Payments to pension schemes exempt from UK taxation under double taxation agreements](schedule/3/part/VI/paragraph/7.md)
