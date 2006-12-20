@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2006-11-20, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2006-12-20, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2006-11-20
+Source: https://www.legislation.gov.uk/uksi/2006/213/2006-12-20
 
 ## Contents
 
@@ -130,6 +130,8 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2006-11-20
 - [reg. 121 Criminal offence](regulation/121.md)
 - [reg. 122 Modifications in respect of pathfinder authorities](regulation/122.md)
 - [reg. 64A Treatment of fee loans](regulation/64A.md)
+- [reg. 83A Electronic claims for benefit](regulation/83A.md)
+- [reg. 88A Notice of changes of circumstances given electronically](regulation/88A.md)
 - [reg. 91A Cases in which payments to a housing authority are to take the form of a rent allowance](regulation/91A.md)
 - [Sch. 1, para. 1 Ineligible service charges](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2 Amount ineligible for meals](schedule/1/paragraph/2.md)
@@ -360,3 +362,10 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2006-11-20
 - [Sch. 10, para. 11 Amendment of regulation 17](schedule/10/paragraph/11.md)
 - [Sch. 10, para. 12 Insertion of regulation 18A](schedule/10/paragraph/12.md)
 - [Sch. 10, para. 13 Amendment of regulations 95 and 96](schedule/10/paragraph/13.md)
+- [Sch. 11, para. 1 Interpretation](schedule/11/paragraph/1.md)
+- [Sch. 11, para. 2 Conditions for the use of electronic communication](schedule/11/paragraph/2.md)
+- [Sch. 11, para. 3 Use of intermediaries](schedule/11/paragraph/3.md)
+- [Sch. 11, para. 4 Effect of delivering information by means of electronic communication](schedule/11/paragraph/4.md)
+- [Sch. 11, para. 5 Proof of identity of sender or recipient of information](schedule/11/paragraph/5.md)
+- [Sch. 11, para. 6 Proof of delivery of information](schedule/11/paragraph/6.md)
+- [Sch. 11, para. 7 Proof of content of information](schedule/11/paragraph/7.md)
