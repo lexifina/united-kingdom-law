@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2006-08-11, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2007-01-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2006-08-11
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2007-01-01
 
 ## Contents
 
