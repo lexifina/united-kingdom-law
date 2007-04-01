@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2007-01-01, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2007-04-01, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2007-01-01
+Source: https://www.legislation.gov.uk/uksi/2001/544/2007-04-01
 
 ## Contents
 
@@ -110,6 +110,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2007-01-01
 - [art. 25A Arranging regulated mortgage contracts](article/25A.md)
 - [art. 25B Arranging regulated home reversion plans](article/25B.md)
 - [art. 25C Arranging regulated home purchase plans](article/25C.md)
+- [art. 25D Operating a multilateral trading facility](article/25D.md)
 - [art. 28A Arranging contracts or plans to which the arranger is a party](article/28A.md)
 - [art. 29A Arrangements made in the course of administration by authorised person](article/29A.md)
 - [art. 33A Introducing to authorised persons etc.](article/33A.md)
@@ -182,3 +183,24 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2007-01-01
 - [Sch. 1, para. VI Capital redemption contracts](schedule/1/paragraph/VI.md)
 - [Sch. 1, para. VII Pension fund management](schedule/1/paragraph/VII.md)
 - [Sch. 1, para. VIII Collective insurance etc.](schedule/1/paragraph/VIII.md)
+- [Sch. 2, para. 1](schedule/2/paragraph/1.md)
+- [Sch. 2, para. 2](schedule/2/paragraph/2.md)
+- [Sch. 2, para. 3](schedule/2/paragraph/3.md)
+- [Sch. 2, para. 4](schedule/2/paragraph/4.md)
+- [Sch. 2, para. 5](schedule/2/paragraph/5.md)
+- [Sch. 2, para. 6](schedule/2/paragraph/6.md)
+- [Sch. 2, para. 7](schedule/2/paragraph/7.md)
+- [Sch. 2, para. 8](schedule/2/paragraph/8.md)
+- [Sch. 2, para. 9](schedule/2/paragraph/9.md)
+- [Sch. 2, para. 10](schedule/2/paragraph/10.md)
+- [Sch. 2, para. 1n1](schedule/2/paragraph/1n1.md)
+- [Sch. 2, para. 2n1](schedule/2/paragraph/2n1.md)
+- [Sch. 2, para. 3n1](schedule/2/paragraph/3n1.md)
+- [Sch. 2, para. 4n1](schedule/2/paragraph/4n1.md)
+- [Sch. 2, para. 5n1](schedule/2/paragraph/5n1.md)
+- [Sch. 2, para. 6n1](schedule/2/paragraph/6n1.md)
+- [Sch. 2, para. 7n1](schedule/2/paragraph/7n1.md)
+- [Sch. 2, para. 8n1](schedule/2/paragraph/8n1.md)
+- [Sch. 3, para. 1](schedule/3/paragraph/1.md)
+- [Sch. 3, para. 2](schedule/3/paragraph/2.md)
+- [Sch. 3, para. 3](schedule/3/paragraph/3.md)
