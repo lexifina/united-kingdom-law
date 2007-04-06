@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2006-11-16, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2007-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2006-11-16
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2007-04-06
 
 ## Contents
 
@@ -320,6 +320,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2006-11-16
 - [Sch. 4, para. 29 Payments by cheque](schedule/4/paragraph/29.md)
 - [Sch. 4, para. 30 Provisions for direct payment](schedule/4/paragraph/30.md)
 - [Sch. 4, para. 31 Direct collection involving deductions working sheets](schedule/4/paragraph/31.md)
+- [Sch. 4, para. 11A Payments of earnings-related contributions in respect of retrospective earnings](schedule/4/paragraph/11A.md)
 - [Sch. 4, para. 17A Application of paragraphs 16 and 17 in cases of wilful failure to pay](schedule/4/paragraph/17A.md)
 - [Sch. 4, para. 4A Intermediaries](schedule/4/paragraph/4A.md)
 - [Sch. 5, para. 1](schedule/5/paragraph/1.md)
