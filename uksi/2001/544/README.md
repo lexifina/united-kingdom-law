@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2007-04-06, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2007-06-06, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2007-04-06
+Source: https://www.legislation.gov.uk/uksi/2001/544/2007-06-06
 
 ## Contents
 
@@ -201,6 +201,3 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2007-04-06
 - [Sch. 2, para. 6n1](schedule/2/paragraph/6n1.md)
 - [Sch. 2, para. 7n1](schedule/2/paragraph/7n1.md)
 - [Sch. 2, para. 8n1](schedule/2/paragraph/8n1.md)
-- [Sch. 3, para. 1](schedule/3/paragraph/1.md)
-- [Sch. 3, para. 2](schedule/3/paragraph/2.md)
-- [Sch. 3, para. 3](schedule/3/paragraph/3.md)
