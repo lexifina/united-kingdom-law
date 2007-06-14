@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2007-05-01, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2007-06-14, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2007-05-01
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2007-06-14
 
 ## Contents
 
@@ -74,7 +74,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2007-05-01
 - [reg. 76 Reduction in certain cases](regulation/76.md)
 - [reg. 77 Modification of section 23(5) of the Act](regulation/77.md)
 - [reg. 21AA Special cases: supplemental – persons from abroad](regulation/21AA.md)
-- [reg. 21ZA Treatment of refugees](regulation/21ZA.md)
 - [reg. 22A Reduction in applicable amount where the claimant is appealing against a decision which embodies a determination that he is not incapable of work](regulation/22A.md)
 - [reg. 23A Income of participants in the self-employment route...](regulation/23A.md)
 - [reg. 25A Child support](regulation/25A.md)
@@ -210,7 +209,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2007-05-01
 - [Sch. 9, para. 54](schedule/9/paragraph/54.md)
 - [Sch. 9, para. 55](schedule/9/paragraph/55.md)
 - [Sch. 9, para. 56](schedule/9/paragraph/56.md)
-- [Sch. 9, para. 57](schedule/9/paragraph/57.md)
 - [Sch. 9, para. 58](schedule/9/paragraph/58.md)
 - [Sch. 9, para. 61](schedule/9/paragraph/61.md)
 - [Sch. 9, para. 66](schedule/9/paragraph/66.md)
@@ -319,7 +317,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2007-05-01
 - [Sch. 1B, para. 28 Persons engaged in training](schedule/1B/paragraph/28.md)
 - [Sch. 1B, para. 14A Parental leave](schedule/1B/paragraph/14A.md)
 - [Sch. 1B, para. 14B Paternity Leave](schedule/1B/paragraph/14B.md)
-- [Sch. 1B, para. 18A](schedule/1B/paragraph/18A.md)
 - [Sch. 1B, para. 26n1](schedule/1B/paragraph/26n1.md)
 - [Sch. 1B, para. 27n1](schedule/1B/paragraph/27n1.md)
 - [Sch. 1B, para. 9A Persons who have commenced remunerative work](schedule/1B/paragraph/9A.md)
