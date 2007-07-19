@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2007-05-03, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2007-07-19, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2007-05-03
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2007-07-19
 
 ## Contents
 
@@ -91,6 +91,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2007-05-03
     - [s. 57 Disadvantaged areas relief](section/57.md)
     - [s. 57A Sale and leaseback arrangements](section/57A.md)
     - [s. 58A Relief for certain acquisitions of residential property](section/58A.md)
+    - [s. 58B Relief for new zero-carbon homes](section/58B.md)
+    - [s. 58C Relief for new zero-carbon homes: supplemental](section/58C.md)
     - [s. 60 Compulsory purchase facilitating development](section/60.md)
     - [s. 61 Compliance with planning obligations](section/61.md)
     - [s. 62 Group relief and reconstruction or acquisition relief](section/62.md)
@@ -109,8 +111,12 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2007-05-03
     - [s. 72A Alternative property finance in Scotland: land sold to financial institution and person in common](section/72A.md)
     - [s. 73 Alternative property finance: land sold to financial institution and re-sold to person](section/73.md)
     - [s. 73A Sections 71A to 73: supplemental](section/73A.md)
+    - [s. 73B Exempt interests](section/73B.md)
     - [s. 74 Collective enfranchisement by leaseholders](section/74.md)
     - [s. 75 Crofting community right to buy](section/75.md)
+    - [s. 75A Anti-avoidance](section/75A.md)
+    - [s. 75B Anti-avoidance: incidental transactions](section/75B.md)
+    - [s. 75C Anti-avoidance: supplemental](section/75C.md)
   - Returns and other administrative matters
     - [s. 76 Duty to deliver land transaction return](section/76.md)
     - [s. 77 Notifiable transactions](section/77.md)
@@ -269,7 +275,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2007-05-03
   - Administrative matters
     - [s. 202 Deduction of tax from interest: recognised clearing houses etc](section/202.md)
     - [s. 203 Authorised unit trusts: interest distributions paid gross](section/203.md)
-    - [s. 204 Mandatory electronic payment by large employers](section/204.md)
+    - [s. 204 Mandatory electronic payment](section/204.md)
     - [s. 205 Use of electronic means of payment under other provisions](section/205.md)
     - [s. 206 Admissibility of evidence not affected by offer of settlement etc](section/206.md)
     - [s. 207 Consequential claims etc](section/207.md)
@@ -481,6 +487,11 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2007-05-03
     - [Sch. 9 para. 5](schedule/9/paragraph/5.md)
   - Rent to mortgage or rent to loan: chargeable consideration
     - [Sch. 9 para. 6](schedule/9/paragraph/6.md)
+    - [Sch. 9 para. 7 Shared ownership trust: introduction](schedule/9/paragraph/7.md)
+    - [Sch. 9 para. 8 Shared ownership trust: “purchaser”](schedule/9/paragraph/8.md)
+    - [Sch. 9 para. 9 Shared ownership trust: election for market value treatment](schedule/9/paragraph/9.md)
+    - [Sch. 9 para. 10 Shared ownership trust: treatment of staircasing transaction](schedule/9/paragraph/10.md)
+    - [Sch. 9 para. 11 Shared ownership trust: treatment of additional payments where no election made](schedule/9/paragraph/11.md)
 - SCHEDULE 10 Stamp duty land tax: returns, enquiries, assessments and appeals
   - Part 1 Land transaction returns
     - Contents of return
@@ -579,6 +590,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2007-05-03
       - [Sch. 11 para. 1](schedule/11/paragraph/1.md)
     - Form and contents of self-certificate
       - [Sch. 11 para. 2](schedule/11/paragraph/2.md)
+      - [Sch. 11 para. 2A Declaration by agent](schedule/11/paragraph/2A.md)
+      - [Sch. 11 para. 2B Declaration by the relevant Official Solicitor](schedule/11/paragraph/2B.md)
     - Tax-related penalty for fraud or negligence
       - [Sch. 11 para. 3](schedule/11/paragraph/3.md)
   - Part 2 Duty to keep and preserve records
@@ -816,7 +829,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2007-05-03
     - [Sch. 15 para. 11 Transfer of chargeable interest to a partnership: chargeable consideration including rent](schedule/15/paragraph/11.md)
     - [Sch. 15 para. 12 Transfer of chargeable interest to a partnership: sum of the lower proportions](schedule/15/paragraph/12.md)
     - [Sch. 15 para. 13 Transfer of chargeable interest to a partnership consisting wholly of bodies corporate](schedule/15/paragraph/13.md)
-    - [Sch. 15 para. 14 Transfer for consideration of interest in property-investment partnership](schedule/15/paragraph/14.md)
+    - [Sch. 15 para. 14 Transfer ... of interest in property-investment partnership](schedule/15/paragraph/14.md)
     - [Sch. 15 para. 15 Exclusion of market rent leases](schedule/15/paragraph/15.md)
     - [Sch. 15 para. 16 Partnership interests: application of provisions about exchanges etc.](schedule/15/paragraph/16.md)
     - [Sch. 15 para. 17 Transfer of partnership interest pursuant to earlier arrangements](schedule/15/paragraph/17.md)
@@ -832,6 +845,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2007-05-03
       - [Sch. 15 para. 25 Application of exemptions and reliefs](schedule/15/paragraph/25.md)
       - [Sch. 15 para. 26 Application of disadvantaged areas relief](schedule/15/paragraph/26.md)
       - [Sch. 15 para. 27 Application of group relief](schedule/15/paragraph/27.md)
+      - [Sch. 15 para. 27A](schedule/15/paragraph/27A.md)
       - [Sch. 15 para. 28 Application of charities relief](schedule/15/paragraph/28.md)
       - [Sch. 15 para. 29 Acquisition of interest in partnership not chargeable except as specially provided](schedule/15/paragraph/29.md)
       - [Sch. 15 para. 30 Transactions that are not notifiable](schedule/15/paragraph/30.md)
@@ -860,8 +874,6 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2007-05-03
     - [Sch. 16 para. 6](schedule/16/paragraph/6.md)
   - Consideration for exercise of power of appointment or discretion
     - [Sch. 16 para. 7](schedule/16/paragraph/7.md)
-  - Reallocation of trust property as between beneficiaries
-    - [Sch. 16 para. 8](schedule/16/paragraph/8.md)
 - SCHEDULE 17 Stamp duty land tax: General and Special Commissioners, appeals and other proceedings
   - General and Special Commissioners: application of general provisions
     - [Sch. 17 para. 1](schedule/17/paragraph/1.md)
