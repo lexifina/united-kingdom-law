@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2007-07-18, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2007-08-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2007-07-18
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2007-08-06
 
 ## Contents
 
@@ -324,6 +324,17 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2007-07-18
 - [Sch. 4, para. 31 Direct collection involving deductions working sheets](schedule/4/paragraph/31.md)
 - [Sch. 4, para. 11A Payments of earnings-related contributions in respect of retrospective earnings](schedule/4/paragraph/11A.md)
 - [Sch. 4, para. 17A Application of paragraphs 16 and 17 in cases of wilful failure to pay](schedule/4/paragraph/17A.md)
+- [Sch. 4, para. 29A Interpretation of this Part](schedule/4/paragraph/29A.md)
+- [Sch. 4, para. 29B Relevant contributions debts of managed service companies](schedule/4/paragraph/29B.md)
+- [Sch. 4, para. 29C Transfer of debt of managed service company](schedule/4/paragraph/29C.md)
+- [Sch. 4, para. 29D Time limits for issue of transfer notices](schedule/4/paragraph/29D.md)
+- [Sch. 4, para. 29E Contents of transfer notice](schedule/4/paragraph/29E.md)
+- [Sch. 4, para. 29F Payment of the specified amount](schedule/4/paragraph/29F.md)
+- [Sch. 4, para. 29G Appeals](schedule/4/paragraph/29G.md)
+- [Sch. 4, para. 29H Procedure on appeals](schedule/4/paragraph/29H.md)
+- [Sch. 4, para. 29J Withdrawal of transfer notices](schedule/4/paragraph/29J.md)
+- [Sch. 4, para. 29K Application of Part 6 of the Taxes Management Act 1970](schedule/4/paragraph/29K.md)
+- [Sch. 4, para. 29L Repayment of surplus amounts](schedule/4/paragraph/29L.md)
 - [Sch. 4, para. 4A Intermediaries](schedule/4/paragraph/4A.md)
 - [Sch. 5, para. 1](schedule/5/paragraph/1.md)
 - [Sch. 5, para. 2](schedule/5/paragraph/2.md)
