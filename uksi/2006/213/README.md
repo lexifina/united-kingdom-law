@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2007-09-24, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2007-10-01, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2007-09-24
+Source: https://www.legislation.gov.uk/uksi/2006/213/2007-10-01
 
 ## Contents
 
@@ -153,6 +153,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2007-09-24
 - [Sch. 2, para. 10](schedule/2/paragraph/10.md)
 - [Sch. 2, para. 11](schedule/2/paragraph/11.md)
 - [Sch. 2, para. 12](schedule/2/paragraph/12.md)
+- [Sch. 2, para. 11A](schedule/2/paragraph/11A.md)
 - [Sch. 3, para. 10 Pensioner Premium for persons 75 and over](schedule/3/paragraph/10.md)
 - [Sch. 3, para. 11 Higher Pensioner Premium](schedule/3/paragraph/11.md)
 - [Sch. 3, para. 12 Disability Premium](schedule/3/paragraph/12.md)
@@ -170,7 +171,6 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2007-09-24
 - [Sch. 3, para. 5](schedule/3/part/3/paragraph/5.md)
 - [Sch. 3, para. 6](schedule/3/part/3/paragraph/6.md)
 - [Sch. 3, para. 7](schedule/3/part/3/paragraph/7.md)
-- [Sch. 3, para. 8 Bereavement premium](schedule/3/part/3/paragraph/8.md)
 - [Sch. 3, para. 9 Pensioner Premium for persons under 75](schedule/3/part/3/paragraph/9.md)
 - [Sch. 4, para. 1](schedule/4/paragraph/1.md)
 - [Sch. 4, para. 2](schedule/4/paragraph/2.md)
