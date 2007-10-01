@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2007-09-05, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2007-10-01, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2007-09-05
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2007-10-01
 
 ## Contents
 
@@ -163,9 +163,12 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2007-09-05
 - [reg. 22A Amounts to be treated as earnings in connection with the use of qualifying vehicles other than cycles](regulation/22A.md)
 - [reg. 49A Conditions relating to Class 3 contributions: transfers to the Communities’ pension scheme](regulation/49A.md)
 - [reg. 50A Class 3 contributions: tax years 1996-97 to 2001-02](regulation/50A.md)
+- [reg. 50B Class 3 contributions: tax years 1993-94 to 2007-08](regulation/50B.md)
 - [reg. 52A Return of contributions paid in excess of maxima prescribed in regulation 21](regulation/52A.md)
+- [reg. 61A Voluntary Class 2 contributions: tax years 1993-94 to 2007-08](regulation/61A.md)
 - [reg. 65A Amount of Class 3 contributions payable by virtue of regulation 50A](regulation/65A.md)
 - [reg. 65B Amount of Class 3 contributions payable after issue of a full gender recognition certificate](regulation/65B.md)
+- [reg. 65ZA Amounts of Class 2 and Class 3 contributions in certain cases where earnings removed](regulation/65ZA.md)
 - [reg. 90A Whether information has been delivered electronically](regulation/90A.md)
 - [reg. 90B Proof of content of electronic delivery](regulation/90B.md)
 - [reg. 90C Proof of identity of person sending or receiving electronic delivery](regulation/90C.md)
