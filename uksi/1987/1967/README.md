@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2007-09-01, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2007-10-01, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2007-09-01
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2007-10-01
 
 ## Contents
 
@@ -114,7 +114,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2007-09-01
 - [Sch. 2, para. 14B Person in receipt of benefit](schedule/2/paragraph/14B.md)
 - [Sch. 2, para. 14ZA Carer premium](schedule/2/paragraph/14ZA.md)
 - [Sch. 2, para. 1A](schedule/2/paragraph/1A.md)
-- [Sch. 2, para. 8A Bereavement Premium](schedule/2/paragraph/8A.md)
 - [Sch. 2, para. 9A Pensioner premium for persons 75 and over](schedule/2/paragraph/9A.md)
 - [Sch. 3, para. 1 Housing Costs](schedule/3/paragraph/1.md)
 - [Sch. 3, para. 2 Circumstances in which a person is liable to meet housing costs](schedule/3/paragraph/2.md)
