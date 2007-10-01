@@ -2,9 +2,9 @@
 
 S.I. 1996/2745. Made 1996-10-28.
 
-The files here are the text legislation.gov.uk publishes as in force from 2006-03-06, one file per provision. Earlier versions, from 1996-10-28, are in the history before it: `git log -- uksi/1996/2745` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2007-10-01, one file per provision. Earlier versions, from 1996-10-28, are in the history before it: `git log -- uksi/1996/2745` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/2745/2006-03-06
+Source: https://www.legislation.gov.uk/uksi/1996/2745/2007-10-01
 
 ## Contents
 
@@ -37,6 +37,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/2745/2006-03-06
 - [Sch. 1, para. 9](schedule/1/paragraph/9.md)
 - [Sch. 1, para. 10](schedule/1/paragraph/10.md)
 - [Sch. 1, para. 11](schedule/1/paragraph/11.md)
+- [Sch. 1, para. 12](schedule/1/paragraph/12.md)
 - [Sch. 2, para. 1](schedule/2/paragraph/1.md)
 - [Sch. 2, para. 2](schedule/2/paragraph/2.md)
 - [Sch. 2, para. 3](schedule/2/paragraph/3.md)
