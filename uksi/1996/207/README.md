@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2007-09-01, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2007-10-01, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2007-09-01
+Source: https://www.legislation.gov.uk/uksi/1996/207/2007-10-01
 
 ## Contents
 
@@ -247,7 +247,6 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2007-09-01
 - [Sch. 1, para. 20J Carer Premium](schedule/1/paragraph/20J.md)
 - [Sch. 1, para. 20K Member of a joint-claim couple in receipt of concessionary payments](schedule/1/paragraph/20K.md)
 - [Sch. 1, para. 20L Person in receipt of benefit](schedule/1/paragraph/20L.md)
-- [Sch. 1, para. 9A Bereavement Premium](schedule/1/paragraph/9A.md)
 - [Sch. 2, para. 1 Housing Costs](schedule/2/paragraph/1.md)
 - [Sch. 2, para. 2 Circumstances in which a person is liable to meet housing costs](schedule/2/paragraph/2.md)
 - [Sch. 2, para. 3 Circumstances in which a person is to be treated as occupying a dwelling as his home](schedule/2/paragraph/3.md)
@@ -289,6 +288,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2007-09-01
 - [Sch. 6, para. 19](schedule/6/paragraph/19.md)
 - [Sch. 6, para. 20](schedule/6/paragraph/20.md)
 - [Sch. 6, para. 21](schedule/6/paragraph/21.md)
+- [Sch. 6, para. 1A](schedule/6/paragraph/1A.md)
 - [Sch. 7, para. 1](schedule/7/paragraph/1.md)
 - [Sch. 7, para. 2](schedule/7/paragraph/2.md)
 - [Sch. 7, para. 3](schedule/7/paragraph/3.md)
