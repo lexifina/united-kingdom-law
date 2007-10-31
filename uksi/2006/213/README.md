@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2007-10-01, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2007-10-31, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2007-10-01
+Source: https://www.legislation.gov.uk/uksi/2006/213/2007-10-31
 
 ## Contents
 
@@ -129,6 +129,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2007-10-01
 - [reg. 120 Manner of supply of information](regulation/120.md)
 - [reg. 121 Criminal offence](regulation/121.md)
 - [reg. 122 Modifications in respect of pathfinder authorities](regulation/122.md)
+- [reg. 109A Verifying information](regulation/109A.md)
 - [reg. 64A Treatment of fee loans](regulation/64A.md)
 - [reg. 83A Electronic claims for benefit](regulation/83A.md)
 - [reg. 88A Notice of changes of circumstances given electronically](regulation/88A.md)
