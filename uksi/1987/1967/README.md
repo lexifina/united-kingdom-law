@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2007-10-01, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2007-12-17, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2007-10-01
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2007-12-17
 
 ## Contents
 
@@ -134,7 +134,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2007-10-01
 - [Sch. 3, para. 17 Other housing costs](schedule/3/paragraph/17.md)
 - [Sch. 3, para. 18 Non-dependant deductions](schedule/3/paragraph/18.md)
 - [Sch. 3, para. 19 Rounding of fractions](schedule/3/paragraph/19.md)
-- [Sch. 3, para. 1A Previous entitlement to income-based jobseeker’s allowance](schedule/3/paragraph/1A.md)
+- [Sch. 3, para. 1A Previous entitlement to income-based jobseeker’s allowance or state pension credit](schedule/3/paragraph/1A.md)
 - [Sch. 8, para. 1](schedule/8/paragraph/1.md)
 - [Sch. 8, para. 2](schedule/8/paragraph/2.md)
 - [Sch. 8, para. 3](schedule/8/paragraph/3.md)
