@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2007-10-01, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2007-12-17, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2007-10-01
+Source: https://www.legislation.gov.uk/uksi/1996/207/2007-12-17
 
 ## Contents
 
@@ -233,7 +233,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2007-10-01
 - [Sch. 1, para. 19 Person in receipt of benefit](schedule/1/paragraph/19.md)
 - [Sch. 1, para. 21](schedule/1/paragraph/21.md)
 - [Sch. 1, para. 15A Enhanced disability premium](schedule/1/paragraph/15A.md)
-- [Sch. 1, para. 1A Previous entitlement to income support](schedule/1/paragraph/1A.md)
+- [Sch. 1, para. 1A Previous entitlement to income support or state pension credit](schedule/1/paragraph/1A.md)
 - [Sch. 1, para. 20A](schedule/1/paragraph/20A.md)
 - [Sch. 1, para. 20B](schedule/1/paragraph/20B.md)
 - [Sch. 1, para. 20C](schedule/1/paragraph/20C.md)
