@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2007-12-17, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2008-02-25, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2007-12-17
+Source: https://www.legislation.gov.uk/uksi/1996/207/2008-02-25
 
 ## Contents
 
@@ -200,7 +200,6 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2007-12-17
 - [reg. 3C Entitlement of a new joint-claim couple to a jobseeker’s allowance](regulation/3C.md)
 - [reg. 3D Further circumstances in which a joint-claim couple may be entitled to a joint-claim jobseeker’s allowance](regulation/3D.md)
 - [reg. 3E Entitlement of a member of a joint-claim couple to a jobseeker’s allowance without a claim being made jointly by the couple](regulation/3E.md)
-- [reg. 3F Transitional case couples: prescribed circumstances and period for the purposes of paragraph 8A(2) of Schedule 1](regulation/3F.md)
 - [reg. 3G Supply of information](regulation/3G.md)
 - [reg. 47A Jobseeking periods: periods of interruption of employment](regulation/47A.md)
 - [reg. 55A Periods of sickness and persons receiving treatment outside Great Britain](regulation/55A.md)
