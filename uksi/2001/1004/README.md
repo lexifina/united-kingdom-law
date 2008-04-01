@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2007-10-30, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2008-04-01, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2007-10-30
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2008-04-01
 
 ## Contents
 
@@ -200,6 +200,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2007-10-30
 - [Sch. 2, para. 15 Apportionment of earnings comprised in a cash or non-cash voucher provided for benefit of two or more employed earners](schedule/2/paragraph/15.md)
 - [Sch. 2, para. 11A Exercise, assignment or release of share option — market value of option or resulting shares increased by things done otherwise than for genuine commercial purposes](schedule/2/paragraph/11A.md)
 - [Sch. 3, para. 9](schedule/3/paragraph/9.md)
+- [Sch. 3, para. 12B HM Forces’ Council Tax Relief](schedule/3/paragraph/12B.md)
 - [Sch. 3, para. 1](schedule/3/part/I/paragraph/1.md)
 - [Sch. 3, para. 2 Interpretation](schedule/3/part/I/paragraph/2.md)
 - [Sch. 3, para. 1 Certain payments in kind to be disregarded](schedule/3/part/II/paragraph/1.md)
