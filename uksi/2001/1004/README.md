@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2008-04-01, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2008-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2008-04-01
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2008-04-06
 
 ## Contents
 
@@ -168,6 +168,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2008-04-01
 - [reg. 61A Voluntary Class 2 contributions: tax years 1993-94 to 2007-08](regulation/61A.md)
 - [reg. 65A Amount of Class 3 contributions payable by virtue of regulation 50A](regulation/65A.md)
 - [reg. 65B Amount of Class 3 contributions payable after issue of a full gender recognition certificate](regulation/65B.md)
+- [reg. 65C Late payment of voluntary Class 2 and 3 contributions for tax year 2005-06](regulation/65C.md)
 - [reg. 65ZA Amounts of Class 2 and Class 3 contributions in certain cases where earnings removed](regulation/65ZA.md)
 - [reg. 90A Whether information has been delivered electronically](regulation/90A.md)
 - [reg. 90B Proof of content of electronic delivery](regulation/90B.md)
@@ -200,7 +201,10 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2008-04-01
 - [Sch. 2, para. 15 Apportionment of earnings comprised in a cash or non-cash voucher provided for benefit of two or more employed earners](schedule/2/paragraph/15.md)
 - [Sch. 2, para. 11A Exercise, assignment or release of share option — market value of option or resulting shares increased by things done otherwise than for genuine commercial purposes](schedule/2/paragraph/11A.md)
 - [Sch. 3, para. 9](schedule/3/paragraph/9.md)
+- [Sch. 3, para. 18 Payments made from the In-Work Emergency Discretion Fund](schedule/3/paragraph/18.md)
+- [Sch. 3, para. 19 Payments made from the In-Work Emergency Fund](schedule/3/paragraph/19.md)
 - [Sch. 3, para. 12B HM Forces’ Council Tax Relief](schedule/3/paragraph/12B.md)
+- [Sch. 3, para. 7E Van fuel](schedule/3/paragraph/7E.md)
 - [Sch. 3, para. 1](schedule/3/part/I/paragraph/1.md)
 - [Sch. 3, para. 2 Interpretation](schedule/3/part/I/paragraph/2.md)
 - [Sch. 3, para. 1 Certain payments in kind to be disregarded](schedule/3/part/II/paragraph/1.md)
