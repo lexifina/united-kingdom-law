@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2008-04-07, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2008-04-14, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2008-04-07
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2008-04-14
 
 ## Contents
 
@@ -193,8 +193,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2008-04-07
 - [Sch. 9, para. 37](schedule/9/paragraph/37.md)
 - [Sch. 9, para. 39](schedule/9/paragraph/39.md)
 - [Sch. 9, para. 40](schedule/9/paragraph/40.md)
-- [Sch. 9, para. 41](schedule/9/paragraph/41.md)
-- [Sch. 9, para. 42](schedule/9/paragraph/42.md)
 - [Sch. 9, para. 43](schedule/9/paragraph/43.md)
 - [Sch. 9, para. 45](schedule/9/paragraph/45.md)
 - [Sch. 9, para. 46](schedule/9/paragraph/46.md)
@@ -257,8 +255,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2008-04-07
 - [Sch. 10, para. 29](schedule/10/paragraph/29.md)
 - [Sch. 10, para. 30](schedule/10/paragraph/30.md)
 - [Sch. 10, para. 31](schedule/10/paragraph/31.md)
-- [Sch. 10, para. 32](schedule/10/paragraph/32.md)
-- [Sch. 10, para. 33](schedule/10/paragraph/33.md)
 - [Sch. 10, para. 34](schedule/10/paragraph/34.md)
 - [Sch. 10, para. 36](schedule/10/paragraph/36.md)
 - [Sch. 10, para. 37](schedule/10/paragraph/37.md)
@@ -316,6 +312,4 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2008-04-07
 - [Sch. 1B, para. 28 Persons engaged in training](schedule/1B/paragraph/28.md)
 - [Sch. 1B, para. 14A Parental leave](schedule/1B/paragraph/14A.md)
 - [Sch. 1B, para. 14B Paternity Leave](schedule/1B/paragraph/14B.md)
-- [Sch. 1B, para. 26n1](schedule/1B/paragraph/26n1.md)
-- [Sch. 1B, para. 27n1](schedule/1B/paragraph/27n1.md)
 - [Sch. 1B, para. 9A Persons who have commenced remunerative work](schedule/1B/paragraph/9A.md)
