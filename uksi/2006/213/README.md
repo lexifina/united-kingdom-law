@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2008-04-07, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2008-04-14, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2008-04-07
+Source: https://www.legislation.gov.uk/uksi/2006/213/2008-04-14
 
 ## Contents
 
@@ -248,7 +248,6 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2008-04-07
 - [Sch. 5, para. 34](schedule/5/paragraph/34.md)
 - [Sch. 5, para. 35](schedule/5/paragraph/35.md)
 - [Sch. 5, para. 36](schedule/5/paragraph/36.md)
-- [Sch. 5, para. 37](schedule/5/paragraph/37.md)
 - [Sch. 5, para. 38](schedule/5/paragraph/38.md)
 - [Sch. 5, para. 39](schedule/5/paragraph/39.md)
 - [Sch. 5, para. 40](schedule/5/paragraph/40.md)
@@ -259,7 +258,6 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2008-04-07
 - [Sch. 5, para. 45](schedule/5/paragraph/45.md)
 - [Sch. 5, para. 46](schedule/5/paragraph/46.md)
 - [Sch. 5, para. 47](schedule/5/paragraph/47.md)
-- [Sch. 5, para. 48](schedule/5/paragraph/48.md)
 - [Sch. 5, para. 49](schedule/5/paragraph/49.md)
 - [Sch. 5, para. 50](schedule/5/paragraph/50.md)
 - [Sch. 5, para. 51](schedule/5/paragraph/51.md)
@@ -304,7 +302,6 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2008-04-07
 - [Sch. 6, para. 26](schedule/6/paragraph/26.md)
 - [Sch. 6, para. 27](schedule/6/paragraph/27.md)
 - [Sch. 6, para. 28](schedule/6/paragraph/28.md)
-- [Sch. 6, para. 29](schedule/6/paragraph/29.md)
 - [Sch. 6, para. 30](schedule/6/paragraph/30.md)
 - [Sch. 6, para. 31](schedule/6/paragraph/31.md)
 - [Sch. 6, para. 32](schedule/6/paragraph/32.md)
