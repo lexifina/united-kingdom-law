@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2008-04-14, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2008-05-19, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2008-04-14
+Source: https://www.legislation.gov.uk/uksi/2006/213/2008-05-19
 
 ## Contents
 
@@ -177,10 +177,8 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2008-04-14
 - [Sch. 2, para. 7n1](schedule/2/paragraph/7n1.md)
 - [Sch. 2, para. 8n1](schedule/2/paragraph/8n1.md)
 - [Sch. 2, para. 9n1](schedule/2/paragraph/9n1.md)
-- [Sch. 3, para. 10 Pensioner Premium for persons 75 and over](schedule/3/paragraph/10.md)
-- [Sch. 3, para. 11 Higher Pensioner Premium](schedule/3/paragraph/11.md)
 - [Sch. 3, para. 12 Disability Premium](schedule/3/paragraph/12.md)
-- [Sch. 3, para. 13 Additional Condition for the Higher Pensioner and Disability Premiums](schedule/3/paragraph/13.md)
+- [Sch. 3, para. 13 Additional Condition for the...Disability Premium](schedule/3/paragraph/13.md)
 - [Sch. 3, para. 14 Severe Disability Premium](schedule/3/paragraph/14.md)
 - [Sch. 3, para. 15 Enhanced disability premium](schedule/3/paragraph/15.md)
 - [Sch. 3, para. 16 Disabled child premium](schedule/3/paragraph/16.md)
@@ -194,7 +192,6 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2008-04-14
 - [Sch. 3, para. 5](schedule/3/part/3/paragraph/5.md)
 - [Sch. 3, para. 6](schedule/3/part/3/paragraph/6.md)
 - [Sch. 3, para. 7](schedule/3/part/3/paragraph/7.md)
-- [Sch. 3, para. 9 Pensioner Premium for persons under 75](schedule/3/part/3/paragraph/9.md)
 - [Sch. 4, para. 1](schedule/4/paragraph/1.md)
 - [Sch. 4, para. 2](schedule/4/paragraph/2.md)
 - [Sch. 4, para. 3](schedule/4/paragraph/3.md)
@@ -229,7 +226,6 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2008-04-14
 - [Sch. 5, para. 15](schedule/5/paragraph/15.md)
 - [Sch. 5, para. 16](schedule/5/paragraph/16.md)
 - [Sch. 5, para. 17](schedule/5/paragraph/17.md)
-- [Sch. 5, para. 18](schedule/5/paragraph/18.md)
 - [Sch. 5, para. 19](schedule/5/paragraph/19.md)
 - [Sch. 5, para. 20](schedule/5/paragraph/20.md)
 - [Sch. 5, para. 21](schedule/5/paragraph/21.md)
