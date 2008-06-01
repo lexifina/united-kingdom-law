@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2008-02-19, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2008-06-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-02-19
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-06-01
 
 ## Contents
 
@@ -356,12 +356,9 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-02-19
     - [Sch. 4 para. 15](schedule/4/paragraph/15.md)
   - Indemnity given by purchaser
     - [Sch. 4 para. 16](schedule/4/paragraph/16.md)
-  - Purchaser bearing inheritance tax liability
-    - [Sch. 4 para. 16A](schedule/4/paragraph/16A.md)
-  - Purchaser bearing capital gains tax liability
-    - [Sch. 4 para. 16B](schedule/4/paragraph/16B.md)
-  - Costs of enfranchisement
-    - [Sch. 4 para. 16C](schedule/4/paragraph/16C.md)
+    - [Sch. 4 para. 16A Purchaser bearing inheritance tax liability](schedule/4/paragraph/16A.md)
+    - [Sch. 4 para. 16B Purchaser bearing capital gains tax liability](schedule/4/paragraph/16B.md)
+    - [Sch. 4 para. 16C Costs of enfranchisement](schedule/4/paragraph/16C.md)
   - Arrangements involving public or educational bodies
     - [Sch. 4 para. 17](schedule/4/paragraph/17.md)
 - SCHEDULE 5 Stamp duty land tax: amount of tax chargeable: rent
@@ -874,6 +871,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-02-19
     - [Sch. 16 para. 6](schedule/16/paragraph/6.md)
   - Consideration for exercise of power of appointment or discretion
     - [Sch. 16 para. 7](schedule/16/paragraph/7.md)
+    - [Sch. 16 para. 8 Reallocation of trust property as between beneficiaries](schedule/16/paragraph/8.md)
 - SCHEDULE 17 Stamp duty land tax: General and Special Commissioners, appeals and other proceedings
   - General and Special Commissioners: application of general provisions
     - [Sch. 17 para. 1](schedule/17/paragraph/1.md)
