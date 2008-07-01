@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2008-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2008-07-01, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2008-04-06
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2008-07-01
 
 ## Contents
 
@@ -203,6 +203,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2008-04-06
 - [Sch. 3, para. 9](schedule/3/paragraph/9.md)
 - [Sch. 3, para. 18 Payments made from the In-Work Emergency Discretion Fund](schedule/3/paragraph/18.md)
 - [Sch. 3, para. 19 Payments made from the In-Work Emergency Fund](schedule/3/paragraph/19.md)
+- [Sch. 3, para. 20 Up-Front Childcare Fund payments](schedule/3/paragraph/20.md)
 - [Sch. 3, para. 12B HM Forces’ Council Tax Relief](schedule/3/paragraph/12B.md)
 - [Sch. 3, para. 7E Van fuel](schedule/3/paragraph/7E.md)
 - [Sch. 3, para. 1](schedule/3/part/I/paragraph/1.md)
