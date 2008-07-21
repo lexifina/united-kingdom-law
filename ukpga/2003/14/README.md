@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2008-06-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2008-07-21, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-06-01
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-07-21
 
 ## Contents
 
@@ -110,7 +110,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-06-01
     - [s. 72 Alternative property finance in Scotland: land sold to financial institution and leased to person](section/72.md)
     - [s. 72A Alternative property finance in Scotland: land sold to financial institution and person in common](section/72A.md)
     - [s. 73 Alternative property finance: land sold to financial institution and re-sold to person](section/73.md)
-    - [s. 73A Sections 71A to 73: supplemental](section/73A.md)
+    - [s. 73A Sections 71A to 73: relationship with Schedule 7](section/73A.md)
+    - [s. 73AB Sections 71A to 72A: arrangements to transfer control of financial institution](section/73AB.md)
     - [s. 73B Exempt interests](section/73B.md)
     - [s. 74 Collective enfranchisement by leaseholders](section/74.md)
     - [s. 75 Crofting community right to buy](section/75.md)
@@ -120,6 +121,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-06-01
   - Returns and other administrative matters
     - [s. 76 Duty to deliver land transaction return](section/76.md)
     - [s. 77 Notifiable transactions](section/77.md)
+    - [s. 77A Exceptions for certain acquisitions of major interests in land](section/77A.md)
     - [s. 78 Returns, enquiries, assessments and related matters](section/78.md)
     - [s. 79 Registration of land transactions etc](section/79.md)
     - [s. 80 Adjustment where contingency ceases or consideration is ascertained](section/80.md)
@@ -380,8 +382,10 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-06-01
     - [Sch. 5 para. 7](schedule/5/paragraph/7.md)
   - Temporal discount rate
     - [Sch. 5 para. 8](schedule/5/paragraph/8.md)
-  - Tax chargeable in respect of consideration other than rent
+  - Tax chargeable in respect of consideration other than rent: general
     - [Sch. 5 para. 9](schedule/5/paragraph/9.md)
+  - Tax chargeable in respect of consideration other than rent: 0% band
+    - [Sch. 5 para. 9A](schedule/5/paragraph/9A.md)
   - Increase of rent treated as grant of new lease
     - [Sch. 5 para. 10](schedule/5/paragraph/10.md)
   - Interpretation
@@ -439,6 +443,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-06-01
       - [Sch. 7 para. 3](schedule/7/paragraph/3.md)
     - Cases in which group relief not withdrawn
       - [Sch. 7 para. 4](schedule/7/paragraph/4.md)
+    - Group relief not withdrawn where vendor leaves group
+      - [Sch. 7 para. 4ZA](schedule/7/paragraph/4ZA.md)
     - Withdrawal of group relief in certain cases involving successive transactions
       - [Sch. 7 para. 4A](schedule/7/paragraph/4A.md)
     - Recovery of group relief from another group company or controlling director
@@ -480,6 +486,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-06-01
     - [Sch. 9 para. 4](schedule/9/paragraph/4.md)
   - Shared ownership lease: treatment of staircasing transaction
     - [Sch. 9 para. 4A](schedule/9/paragraph/4A.md)
+  - Shared ownership lease: grant not linked with staircasing transactions etc
+    - [Sch. 9 para. 4B](schedule/9/paragraph/4B.md)
   - Shared ownership leases: meaning of “qualifying body” and “preserved right to buy”
     - [Sch. 9 para. 5](schedule/9/paragraph/5.md)
   - Rent to mortgage or rent to loan: chargeable consideration
@@ -489,6 +497,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-06-01
     - [Sch. 9 para. 9 Shared ownership trust: election for market value treatment](schedule/9/paragraph/9.md)
     - [Sch. 9 para. 10 Shared ownership trust: treatment of staircasing transaction](schedule/9/paragraph/10.md)
     - [Sch. 9 para. 11 Shared ownership trust: treatment of additional payments where no election made](schedule/9/paragraph/11.md)
+    - [Sch. 9 para. 12 Shared ownership trust: declaration not linked with staircasing transactions etc](schedule/9/paragraph/12.md)
 - SCHEDULE 10 Stamp duty land tax: returns, enquiries, assessments and appeals
   - Part 1 Land transaction returns
     - Contents of return
@@ -581,7 +590,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-06-01
       - [Sch. 10 para. 39](schedule/10/paragraph/39.md)
     - Agreement to postpone payment of tax
       - [Sch. 10 para. 40](schedule/10/paragraph/40.md)
-- SCHEDULE 11 Stamp duty land tax: self-certificates
+- SCHEDULE 11 Stamp duty land tax: record-keeping where transaction is not notifiable
   - Part 1 General
     - Introductory
       - [Sch. 11 para. 1](schedule/11/paragraph/1.md)
@@ -667,7 +676,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-06-01
       - [Sch. 12 para. 5](schedule/12/paragraph/5.md)
     - Proceedings in High Court or Court of Session
       - [Sch. 12 para. 6](schedule/12/paragraph/6.md)
-    - Evidence of unpaid tax
+    - ...
       - [Sch. 12 para. 7](schedule/12/paragraph/7.md)
 - SCHEDULE 13 Stamp duty land tax: information powers
   - Part 1 Power of authorised officer to call for documents or information from taxpayer
@@ -825,6 +834,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-06-01
     - [Sch. 15 para. 10 Transfer of chargeable interest to a partnership: general](schedule/15/paragraph/10.md)
     - [Sch. 15 para. 11 Transfer of chargeable interest to a partnership: chargeable consideration including rent](schedule/15/paragraph/11.md)
     - [Sch. 15 para. 12 Transfer of chargeable interest to a partnership: sum of the lower proportions](schedule/15/paragraph/12.md)
+    - [Sch. 15 para. 12A Election by property-investment partnership to disapply paragraph 10](schedule/15/paragraph/12A.md)
     - [Sch. 15 para. 13 Transfer of chargeable interest to a partnership consisting wholly of bodies corporate](schedule/15/paragraph/13.md)
     - [Sch. 15 para. 14 Transfer ... of interest in property-investment partnership](schedule/15/paragraph/14.md)
     - [Sch. 15 para. 15 Exclusion of market rent leases](schedule/15/paragraph/15.md)
@@ -1218,6 +1228,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-06-01
     - [Sch. 26 para. 4](schedule/26/paragraph/4.md)
   - Investment managers: application of 20% rule to collective investment schemes
     - [Sch. 26 para. 5](schedule/26/paragraph/5.md)
+  - Profits attributable to permanent establishment: disregard of profits of certain investment transactions
+    - [Sch. 26 para. 5A](schedule/26/paragraph/5A.md)
   - Lloyd’s agents
     - [Sch. 26 para. 6](schedule/26/paragraph/6.md)
   - General supplementary provisions
