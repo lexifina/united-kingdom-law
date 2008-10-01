@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2008-09-01, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2008-10-01, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2008-09-01
+Source: https://www.legislation.gov.uk/uksi/2006/213/2008-10-01
 
 ## Contents
 
@@ -90,8 +90,6 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2008-09-01
 - [reg. 81 Rent free periods](regulation/81.md)
 - [reg. 82 Who may claim](regulation/82.md)
 - [reg. 83 Time and manner in which claims are to be made](regulation/83.md)
-- [reg. 84 Date of claim where claim sent or delivered to a gateway office](regulation/84.md)
-- [reg. 85 Date of claim where claim sent or delivered to an office of a designated authority](regulation/85.md)
 - [reg. 86 Evidence and information](regulation/86.md)
 - [reg. 87 Amendment and withdrawal of claim](regulation/87.md)
 - [reg. 88 Duty to notify changes of circumstances](regulation/88.md)
@@ -130,6 +128,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2008-09-01
 - [reg. 122 Modifications in respect of former pathfinder authorities](regulation/122.md)
 - [reg. 109A Verifying information](regulation/109A.md)
 - [reg. 114A Information to be provided to rent officers](regulation/114A.md)
+- [reg. 121A Supply of benefit administration information between authorities](regulation/121A.md)
 - [reg. 12B Eligible rent](regulation/12B.md)
 - [reg. 12C Eligible rent and maximum rent](regulation/12C.md)
 - [reg. 12D Eligible rent and maximum rent (LHA)](regulation/12D.md)
