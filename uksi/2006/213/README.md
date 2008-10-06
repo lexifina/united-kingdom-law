@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2008-10-01, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2008-10-06, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2008-10-01
+Source: https://www.legislation.gov.uk/uksi/2006/213/2008-10-06
 
 ## Contents
 
@@ -83,8 +83,6 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2008-10-01
 - [reg. 74 Non-dependant deductions](regulation/74.md)
 - [reg. 75 Minimum housing benefit](regulation/75.md)
 - [reg. 76 Date on which entitlement is to commence](regulation/76.md)
-- [reg. 77 Date on which housing benefit is to end](regulation/77.md)
-- [reg. 78 Date on which housing benefit is to end where entitlement to severe disablement allowance or incapacity benefit ceases](regulation/78.md)
 - [reg. 79 Date on which change of circumstances is to take effect](regulation/79.md)
 - [reg. 80 Calculation of weekly amounts](regulation/80.md)
 - [reg. 81 Rent free periods](regulation/81.md)
@@ -119,7 +117,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2008-10-01
 - [reg. 112 Request for information](regulation/112.md)
 - [reg. 113 Interpretation](regulation/113.md)
 - [reg. 115 Information to be supplied by an authority to another authority](regulation/115.md)
-- [reg. 116 Supply of information: extended payments (severe disablement allowance and incapacity benefit)](regulation/116.md)
+- [reg. 116 Supply of information – extended payments (qualifying contributory benefits)](regulation/116.md)
 - [reg. 117 Requiring information from landlords and agents](regulation/117.md)
 - [reg. 118 Circumstances for requiring information](regulation/118.md)
 - [reg. 119 Relevant information](regulation/119.md)
@@ -139,6 +137,14 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2008-10-01
 - [reg. 13ZB Change in reckonable rent](regulation/13ZB.md)
 - [reg. 18A Amended determinations](regulation/18A.md)
 - [reg. 64A Treatment of fee loans](regulation/64A.md)
+- [reg. 72A Duration of extended payment period](regulation/72A.md)
+- [reg. 72B Amount of extended payment](regulation/72B.md)
+- [reg. 72C Extended payments – movers](regulation/72C.md)
+- [reg. 72D Relationship between extended payment and entitlement to housing benefit under the general conditions of entitlement](regulation/72D.md)
+- [reg. 73A Duration of extended payment period (qualifying contributory benefits)](regulation/73A.md)
+- [reg. 73B Amount of extended payment (qualifying contributory benefits)](regulation/73B.md)
+- [reg. 73C Extended payments (qualifying contributory benefits) – movers](regulation/73C.md)
+- [reg. 73D Relationship between extended payment (qualifying contributory benefits) and entitlement to housing benefit under the general conditions of entitlement](regulation/73D.md)
 - [reg. 83A Electronic claims for benefit](regulation/83A.md)
 - [reg. 88A Notice of changes of circumstances given electronically](regulation/88A.md)
 - [reg. 91A Cases in which payments to a housing authority are to take the form of a rent allowance](regulation/91A.md)
@@ -330,27 +336,6 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2008-10-01
 - [Sch. 6, para. 60](schedule/6/paragraph/60.md)
 - [Sch. 6, para. 14A](schedule/6/paragraph/14A.md)
 - [Sch. 6, para. 19A](schedule/6/paragraph/19A.md)
-- [Sch. 7, para. 1](schedule/7/paragraph/1.md)
-- [Sch. 7, para. 2](schedule/7/paragraph/2.md)
-- [Sch. 7, para. 3](schedule/7/paragraph/3.md)
-- [Sch. 7, para. 4 Movers](schedule/7/paragraph/4.md)
-- [Sch. 7, para. 5 Movers and rent allowances](schedule/7/paragraph/5.md)
-- [Sch. 7, para. 6 Movers and rent rebates](schedule/7/paragraph/6.md)
-- [Sch. 7, para. 7 Movers and extended payments](schedule/7/paragraph/7.md)
-- [Sch. 7, para. 8 Maximum housing benefit](schedule/7/paragraph/8.md)
-- [Sch. 7, para. 9 Movers with two homes](schedule/7/paragraph/9.md)
-- [Sch. 7, para. 10](schedule/7/paragraph/10.md)
-- [Sch. 7, para. 11](schedule/7/paragraph/11.md)
-- [Sch. 8, para. 1 Condition for an extended payment (severe disablement allowance and incapacity benefit)](schedule/8/paragraph/1.md)
-- [Sch. 8, para. 2 Calculation and payment of an extended payment (severe disablement allowance and incapacity benefit)](schedule/8/paragraph/2.md)
-- [Sch. 8, para. 3 Movers](schedule/8/paragraph/3.md)
-- [Sch. 8, para. 4 Movers and rent allowances.](schedule/8/paragraph/4.md)
-- [Sch. 8, para. 5 Movers and rent rebates](schedule/8/paragraph/5.md)
-- [Sch. 8, para. 6 Movers and extended payments (severe disablement allowance and incapacity benefit)](schedule/8/paragraph/6.md)
-- [Sch. 8, para. 7 Maximum housing benefit](schedule/8/paragraph/7.md)
-- [Sch. 8, para. 8 Movers with two homes](schedule/8/paragraph/8.md)
-- [Sch. 8, para. 9 Adjustment of entitlement in respect of an extended payment (severe disablement allowance and incapacity benefit)](schedule/8/paragraph/9.md)
-- [Sch. 8, para. 10 Interpretation](schedule/8/paragraph/10.md)
 - [Sch. 9, para. 1](schedule/9/paragraph/1.md)
 - [Sch. 9, para. 2](schedule/9/paragraph/2.md)
 - [Sch. 9, para. 3](schedule/9/paragraph/3.md)
