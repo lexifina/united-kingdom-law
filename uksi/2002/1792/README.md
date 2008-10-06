@@ -2,9 +2,9 @@
 
 S.I. 2002/1792. Made 2002-07-11.
 
-The files here are the text legislation.gov.uk publishes as in force from 2008-04-14, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2008-10-06, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2002/1792/2008-04-14
+Source: https://www.legislation.gov.uk/uksi/2002/1792/2008-10-06
 
 ## Contents
 
@@ -39,6 +39,7 @@ Source: https://www.legislation.gov.uk/uksi/2002/1792/2008-04-14
 - [reg. 17B Earnings of self-employed earners](regulation/17B.md)
 - [reg. 17ZA Treatment of final payments of income](regulation/17ZA.md)
 - [reg. 24A Rounding of fractions](regulation/24A.md)
+- [reg. 3A Persons temporarily absent from Great Britain on 6th October 2008](regulation/3A.md)
 - [Sch. I, para. 1 Severe disablement](schedule/I/paragraph/1.md)
 - [Sch. I, para. 2 Persons residing with the claimant whose presence is ignored](schedule/I/paragraph/2.md)
 - [Sch. I, para. 3](schedule/I/paragraph/3.md)
