@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2008-10-06, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2008-10-27, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2008-10-06
+Source: https://www.legislation.gov.uk/uksi/2006/213/2008-10-27
 
 ## Contents
 
@@ -190,6 +190,12 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2008-10-06
 - [Sch. 3, para. 17 Carer premium](schedule/3/paragraph/17.md)
 - [Sch. 3, para. 18 Persons in receipt of concessionary payments](schedule/3/paragraph/18.md)
 - [Sch. 3, para. 19 Person in receipt of benefit](schedule/3/paragraph/19.md)
+- [Sch. 3, para. 21](schedule/3/paragraph/21.md)
+- [Sch. 3, para. 22](schedule/3/paragraph/22.md)
+- [Sch. 3, para. 23 The work-related activity component](schedule/3/paragraph/23.md)
+- [Sch. 3, para. 24 The support component](schedule/3/paragraph/24.md)
+- [Sch. 3, para. 25](schedule/3/paragraph/25.md)
+- [Sch. 3, para. 26](schedule/3/paragraph/26.md)
 - [Sch. 3, para. 1](schedule/3/part/1/paragraph/1.md)
 - [Sch. 3, para. 2](schedule/3/part/1/paragraph/2.md)
 - [Sch. 3, para. 3](schedule/3/part/2/paragraph/3.md)
@@ -275,6 +281,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2008-10-06
 - [Sch. 5, para. 62](schedule/5/paragraph/62.md)
 - [Sch. 5, para. 63](schedule/5/paragraph/63.md)
 - [Sch. 5, para. 28A](schedule/5/paragraph/28A.md)
+- [Sch. 5, para. 47A](schedule/5/paragraph/47A.md)
 - [Sch. 6, para. 1](schedule/6/paragraph/1.md)
 - [Sch. 6, para. 2](schedule/6/paragraph/2.md)
 - [Sch. 6, para. 3](schedule/6/paragraph/3.md)
