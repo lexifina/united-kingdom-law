@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the instrument as made. This is the oldest version in this history; later versions follow it.
+The files here are the text legislation.gov.uk publishes as in force from 2008-10-27, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/made
+Source: https://www.legislation.gov.uk/uksi/2008/794/2008-10-27
 
 ## Contents
 
@@ -92,8 +92,7 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/made
 - [reg. 82 Effect of additional statutory paternity pay on a contributory allowance](regulation/82.md)
 - [reg. 83 Calculation of income and capital of members of claimant’s family and of a polygamous marriage](regulation/83.md)
 - [reg. 84 Income of participants in the self-employment route](regulation/84.md)
-- [reg. 85 Liable relative payments](regulation/85.md)
-- [reg. 86 Child support](regulation/86.md)
+- [reg. 85 Child maintenance or liable relative payments](regulation/85.md)
 - [reg. 87 Calculation of income and capital of students](regulation/87.md)
 - [reg. 88 Calculation of income which consists of earnings of participants in exempt work](regulation/88.md)
 - [reg. 89 Calculation of income where pension payments, PPF periodic payments or councillor’s allowance payable](regulation/89.md)
@@ -127,17 +126,12 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/made
 - [reg. 117 Capital jointly held](regulation/117.md)
 - [reg. 118 Calculation of tariff income from capital](regulation/118.md)
 - [reg. 119 Interpretation](regulation/119.md)
-- [reg. 120 Treatment of liable relative payments](regulation/120.md)
+- [reg. 120 Treatment of child maintenance or liable relative payments](regulation/120.md)
 - [reg. 121 Disregard of payments treated as not relevant income](regulation/121.md)
 - [reg. 122 Period over which periodical payments are to be taken into account](regulation/122.md)
 - [reg. 123 Period over which payments other than periodical payments are to be taken into account](regulation/123.md)
-- [reg. 124 Calculation of the weekly amount of a liable relative payment](regulation/124.md)
-- [reg. 125 Date on which a liable relative payment is to be treated as paid](regulation/125.md)
-- [reg. 126 Liable relative payments to be treated as capital](regulation/126.md)
-- [reg. 127 Treatment of child support maintenance](regulation/127.md)
-- [reg. 128 Calculation of the weekly amount of payments of child support maintenance](regulation/128.md)
-- [reg. 129 Date on which child support maintenance is to be treated as paid](regulation/129.md)
-- [reg. 130 Disregard of payments treated as not relevant income](regulation/130.md)
+- [reg. 124 Calculation of the weekly amount of a child maintenance or liable relative payment](regulation/124.md)
+- [reg. 125 Date on which a child maintenance or liable relative payment is to be treated as paid](regulation/125.md)
 - [reg. 131 Interpretation](regulation/131.md)
 - [reg. 132 Calculation of grant income](regulation/132.md)
 - [reg. 133 Calculation of covenant income where a contribution is assessed](regulation/133.md)
@@ -177,6 +171,7 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/made
 - [reg. 167 Modification in the calculation of income](regulation/167.md)
 - [reg. 168 Reduction in certain cases](regulation/168.md)
 - [reg. 169 Payment of a contributory allowance for days of certain regular treatment](regulation/169.md)
+- [reg. 72A Financial Assistance Scheme](regulation/72A.md)
 - [Sch. 1, para. 1](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2](schedule/1/paragraph/2.md)
 - [Sch. 1, para. 3](schedule/1/paragraph/3.md)
@@ -187,6 +182,10 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/made
 - [Sch. 1, para. 8](schedule/1/paragraph/8.md)
 - [Sch. 1, para. 9](schedule/1/paragraph/9.md)
 - [Sch. 1, para. 10](schedule/1/paragraph/10.md)
+- [Sch. 4, para. 1](schedule/4/paragraph/1.md)
+- [Sch. 4, para. 2](schedule/4/paragraph/2.md)
+- [Sch. 4, para. 3](schedule/4/paragraph/3.md)
+- [Sch. 4, para. 4](schedule/4/paragraph/4.md)
 - [Sch. 4, para. 5 Pensioner premium](schedule/4/paragraph/5.md)
 - [Sch. 4, para. 6 Severe disability premium](schedule/4/paragraph/6.md)
 - [Sch. 4, para. 7 Enhanced disability premium](schedule/4/paragraph/7.md)
@@ -195,11 +194,7 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/made
 - [Sch. 4, para. 10 Persons in receipt of benefit](schedule/4/paragraph/10.md)
 - [Sch. 4, para. 12](schedule/4/paragraph/12.md)
 - [Sch. 4, para. 13](schedule/4/paragraph/13.md)
-- [Sch. 4, para. 1](schedule/4/part/1/paragraph/1.md)
-- [Sch. 4, para. 2](schedule/4/part/2/paragraph/2.md)
-- [Sch. 4, para. 3](schedule/4/part/2/paragraph/3.md)
-- [Sch. 4, para. 4](schedule/4/part/2/paragraph/4.md)
-- [Sch. 6, para. 1 Housing costs](schedule/6/paragraph/1.md)
+- [Sch. 6, para. 1](schedule/6/paragraph/1.md)
 - [Sch. 6, para. 2 Remunerative work](schedule/6/paragraph/2.md)
 - [Sch. 6, para. 3 Previous entitlement to other income-related benefits](schedule/6/paragraph/3.md)
 - [Sch. 6, para. 4 Circumstances in which a person is liable to meet housing costs](schedule/6/paragraph/4.md)
