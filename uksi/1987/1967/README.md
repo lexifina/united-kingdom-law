@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2008-09-01, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2008-10-27, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2008-09-01
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2008-10-27
 
 ## Contents
 
@@ -23,7 +23,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2008-09-01
 - [reg. 18 Polygamous marriages](regulation/18.md)
 - [reg. 21 Special cases](regulation/21.md)
 - [reg. 23 Calculation of income and capital of members of claimant’s family and of a polygamous marriage](regulation/23.md)
-- [reg. 25 Liable relative payments](regulation/25.md)
+- [reg. 25 Child maintenance or liable relative payments](regulation/25.md)
 - [reg. 26 Calculation of income and capital of students](regulation/26.md)
 - [reg. 27 Rounding of fractions](regulation/27.md)
 - [reg. 28 Calculation of income](regulation/28.md)
@@ -50,12 +50,11 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2008-09-01
 - [reg. 52 Capital jointly held](regulation/52.md)
 - [reg. 53 Calculation of tariff income from capital](regulation/53.md)
 - [reg. 54 Interpretation](regulation/54.md)
-- [reg. 55 Treatment of liable relative payments](regulation/55.md)
+- [reg. 55 Treatment of child maintenance or liable relative payments](regulation/55.md)
 - [reg. 56 Period over which periodical payments are to be taken into account](regulation/56.md)
 - [reg. 57 Period over which payments other than periodical payments are to be taken into account](regulation/57.md)
-- [reg. 58 Calculation of the weekly amount of a liable relative payment](regulation/58.md)
-- [reg. 59 Date on which a liable relative payment is to be treated as paid](regulation/59.md)
-- [reg. 60 Liable relative payments to be treated as capital](regulation/60.md)
+- [reg. 58 Calculation of the weekly amount of a child maintenance or liable relative payment](regulation/58.md)
+- [reg. 59 Date on which a child maintenance or liable relative payment is to be treated as paid](regulation/59.md)
 - [reg. 61 Interpretation](regulation/61.md)
 - [reg. 62 Calculation of grant income](regulation/62.md)
 - [reg. 63 Calculation of covenant income where a contribution is assessed](regulation/63.md)
@@ -76,7 +75,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2008-09-01
 - [reg. 21AA Special cases: supplemental – persons from abroad](regulation/21AA.md)
 - [reg. 22A Reduction in applicable amount where the claimant is appealing against a decision which embodies a determination that he is not incapable of work](regulation/22A.md)
 - [reg. 23A Income of participants in the self-employment route...](regulation/23A.md)
-- [reg. 25A Child support](regulation/25A.md)
 - [reg. 2A Disapplication of section 1(1A) of the Administration Act](regulation/2A.md)
 - [reg. 39A Interpretation](regulation/39A.md)
 - [reg. 39B Treatment of gross receipts of participants in the self-employment route...](regulation/39B.md)
@@ -86,11 +84,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2008-09-01
 - [reg. 4ZA Prescribed categories of person](regulation/4ZA.md)
 - [reg. 51A Diminishing notional capital rule](regulation/51A.md)
 - [reg. 55A Disregard of payments treated as not relevant income](regulation/55A.md)
-- [reg. 60A Interpretation](regulation/60A.md)
-- [reg. 60B Treatment of child support maintenance](regulation/60B.md)
-- [reg. 60C Calculation of the weekly amount of payments of child support maintenance](regulation/60C.md)
-- [reg. 60D Date on which child support maintenance is to be treated as paid](regulation/60D.md)
-- [reg. 60E Disregard of payments treated as not relevant income](regulation/60E.md)
 - [reg. 66A Treatment of student loans](regulation/66A.md)
 - [reg. 66B Treatment of payments from access funds](regulation/66B.md)
 - [reg. 66C Treatment of fee loans](regulation/66C.md)
@@ -134,7 +127,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2008-09-01
 - [Sch. 3, para. 17 Other housing costs](schedule/3/paragraph/17.md)
 - [Sch. 3, para. 18 Non-dependant deductions](schedule/3/paragraph/18.md)
 - [Sch. 3, para. 19 Rounding of fractions](schedule/3/paragraph/19.md)
-- [Sch. 3, para. 1A Previous entitlement to income-based jobseeker’s allowance or state pension credit](schedule/3/paragraph/1A.md)
+- [Sch. 3, para. 1A Previous entitlement to income-based jobseeker’s allowance, income-related employment and support allowance or state pension credit](schedule/3/paragraph/1A.md)
 - [Sch. 8, para. 1](schedule/8/paragraph/1.md)
 - [Sch. 8, para. 2](schedule/8/paragraph/2.md)
 - [Sch. 8, para. 3](schedule/8/paragraph/3.md)
