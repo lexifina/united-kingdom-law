@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2008-10-27, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2008-11-17, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2008-10-27
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2008-11-17
 
 ## Contents
 
@@ -187,7 +187,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2008-10-27
 - [Sch. 9, para. 39](schedule/9/paragraph/39.md)
 - [Sch. 9, para. 40](schedule/9/paragraph/40.md)
 - [Sch. 9, para. 43](schedule/9/paragraph/43.md)
-- [Sch. 9, para. 45](schedule/9/paragraph/45.md)
 - [Sch. 9, para. 46](schedule/9/paragraph/46.md)
 - [Sch. 9, para. 47](schedule/9/paragraph/47.md)
 - [Sch. 9, para. 48](schedule/9/paragraph/48.md)
