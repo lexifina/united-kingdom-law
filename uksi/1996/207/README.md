@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2008-11-17, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2008-11-24, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2008-11-17
+Source: https://www.legislation.gov.uk/uksi/1996/207/2008-11-24
 
 ## Contents
 
@@ -197,6 +197,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2008-11-17
 - [reg. 47A Jobseeking periods: periods of interruption of employment](regulation/47A.md)
 - [reg. 55A Periods of sickness and persons receiving treatment outside Great Britain](regulation/55A.md)
 - [reg. 65A Attendance, information and evidence](regulation/65A.md)
+- [reg. 73A Just cause for the purpose of sections 19(6)(b) and 20A(2)(e)](regulation/73A.md)
 - [reg. 74A Person in receipt of a training allowance](regulation/74A.md)
 - [reg. 74B Reduced allowance where one member of a joint-claim couple is subject to a sanction](regulation/74B.md)
 - [reg. 85A Special cases: supplemental – persons from abroad](regulation/85A.md)
