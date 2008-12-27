@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2008-11-03, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2008-12-27, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2008-11-03
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2008-12-27
 
 ## Contents
 
@@ -169,6 +169,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2008-11-03
 - [reg. 65A Amount of Class 3 contributions payable by virtue of regulation 50A](regulation/65A.md)
 - [reg. 65B Amount of Class 3 contributions payable after issue of a full gender recognition certificate](regulation/65B.md)
 - [reg. 65C Late payment of voluntary Class 2 and 3 contributions for tax year 2005-06](regulation/65C.md)
+- [reg. 65D Late payment of voluntary Class 2 and 3 contributions for tax year 2006-07](regulation/65D.md)
 - [reg. 65ZA Amounts of Class 2 and Class 3 contributions in certain cases where earnings removed](regulation/65ZA.md)
 - [reg. 90A Whether information has been delivered electronically](regulation/90A.md)
 - [reg. 90B Proof of content of electronic delivery](regulation/90B.md)
