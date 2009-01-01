@@ -2,9 +2,9 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2008-07-21, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2009-01-01, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/1994/22/2008-07-21
+Source: https://www.legislation.gov.uk/ukpga/1994/22/2009-01-01
 
 ## Contents
 
@@ -23,7 +23,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2008-07-21
     - [s. 7C Recovery of section 7A supplements: Scotland](section/7C.md)
     - [s. 8 Vehicles removed into UK.](section/8.md)
     - [s. 9 Temporary vehicle licences.](section/9.md)
-    - [s. 10 Transfer and surrender of vehicle licences.](section/10.md)
+    - [s. 10 Transfer ... of vehicle licences.](section/10.md)
   - Trade licences
     - [s. 11 Issue of trade licences.](section/11.md)
     - [s. 12 Use of vehicles by holders of trade licences.](section/12.md)
@@ -35,7 +35,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2008-07-21
     - [s. 16 Exceptions from charge at higher rate in case of tractive units.](section/16.md)
     - [s. 17 Other exceptions from charge at higher rate.](section/17.md)
     - [s. 18 Vehicles for export becoming liable to VAT.](section/18.md)
-    - [s. 19 Surrender of licences.](section/19.md)
+    - [s. 19 Rebates](section/19.md)
     - [s. 19A Payment for licences by cheque.](section/19A.md)
     - [s. 19B Issue of licences before payment of duty.](section/19B.md)
     - [s. 19C Fee for payment of duty by credit card](section/19C.md)
@@ -261,7 +261,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2008-07-21
     - [Sch. 2 para. 24](schedule/2/paragraph/24.md)
   - Light passenger vehicles with low CO2 emissions
     - [Sch. 2 para. 25](schedule/2/paragraph/25.md)
-- SCHEDULE 2A
+- SCHEDULE 2A Immobilisation, removal and disposal of vehicles
   - Immobilisation
     - [Sch. 2A para. 1](schedule/2A/paragraph/1.md)
   - Offences connected with immobilisation
