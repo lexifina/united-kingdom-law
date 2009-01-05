@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2008-11-24, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2009-01-05, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2008-11-24
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2009-01-05
 
 ## Contents
 
@@ -188,7 +188,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2008-11-24
 - [Sch. 9, para. 40](schedule/9/paragraph/40.md)
 - [Sch. 9, para. 43](schedule/9/paragraph/43.md)
 - [Sch. 9, para. 46](schedule/9/paragraph/46.md)
-- [Sch. 9, para. 47](schedule/9/paragraph/47.md)
 - [Sch. 9, para. 48](schedule/9/paragraph/48.md)
 - [Sch. 9, para. 49](schedule/9/paragraph/49.md)
 - [Sch. 9, para. 50](schedule/9/paragraph/50.md)
@@ -215,6 +214,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2008-11-24
 - [Sch. 9, para. 4A](schedule/9/paragraph/4A.md)
 - [Sch. 9, para. 5A](schedule/9/paragraph/5A.md)
 - [Sch. 9, para. 5B](schedule/9/paragraph/5B.md)
+- [Sch. 9, para. 5C](schedule/9/paragraph/5C.md)
 - [Sch. 9, para. 64n1](schedule/9/paragraph/64n1.md)
 - [Sch. 10, para. 1](schedule/10/paragraph/1.md)
 - [Sch. 10, para. 2](schedule/10/paragraph/2.md)
@@ -259,9 +259,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2008-11-24
 - [Sch. 10, para. 44](schedule/10/paragraph/44.md)
 - [Sch. 10, para. 45](schedule/10/paragraph/45.md)
 - [Sch. 10, para. 46](schedule/10/paragraph/46.md)
-- [Sch. 10, para. 47](schedule/10/paragraph/47.md)
-- [Sch. 10, para. 48](schedule/10/paragraph/48.md)
-- [Sch. 10, para. 49](schedule/10/paragraph/49.md)
 - [Sch. 10, para. 52](schedule/10/paragraph/52.md)
 - [Sch. 10, para. 56](schedule/10/paragraph/56.md)
 - [Sch. 10, para. 58](schedule/10/paragraph/58.md)
