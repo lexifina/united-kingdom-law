@@ -2,9 +2,9 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2009-01-01, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2009-04-01, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/1994/22/2009-01-01
+Source: https://www.legislation.gov.uk/ukpga/1994/22/2009-04-01
 
 ## Contents
 
@@ -261,7 +261,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2009-01-01
     - [Sch. 2 para. 24](schedule/2/paragraph/24.md)
   - Light passenger vehicles with low CO2 emissions
     - [Sch. 2 para. 25](schedule/2/paragraph/25.md)
-- SCHEDULE 2A Immobilisation, removal and disposal of vehicles
+- SCHEDULE 2A
   - Immobilisation
     - [Sch. 2A para. 1](schedule/2A/paragraph/1.md)
   - Offences connected with immobilisation
