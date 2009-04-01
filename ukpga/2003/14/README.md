@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2008-12-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2009-04-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-12-01
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2009-04-01
 
 ## Contents
 
@@ -52,13 +52,18 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-12-01
     - [s. 30 Demands for penalties](section/30.md)
     - [s. 31 Time limits for demands for penalties](section/31.md)
     - [s. 32 No prosecution after demand notice for penalty under section 26](section/32.md)
-  - Reviews
-    - [s. 33 Right to review of certain decisions](section/33.md)
+  - Appeals and reviews
+    - [s. 33 Right to appeal against certain decisions](section/33.md)
+    - [s. 33A Offer of review](section/33A.md)
+    - [s. 33B Review by HMRC](section/33B.md)
+    - [s. 33C Extensions of time](section/33C.md)
+    - [s. 33D Review out of time](section/33D.md)
+    - [s. 33E Nature of review etc](section/33E.md)
+    - [s. 33F Bringing of appeals](section/33F.md)
     - [s. 34 Time limit and right to further review](section/34.md)
     - [s. 35 Powers of Commissioners on a review](section/35.md)
-  - Appeals
-    - [s. 36 Appeals to a tribunal](section/36.md)
-    - [s. 37 Appeal tribunals](section/37.md)
+    - [s. 36n Appeals to a tribunal](section/36n.md)
+    - [s. 37n Appeal tribunals](section/37n.md)
   - Evidence
     - [s. 38 Admissibility of certain statements and documents](section/38.md)
   - Miscellaneous and supplementary
@@ -542,7 +547,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-12-01
       - [Sch. 10 para. 17](schedule/10/paragraph/17.md)
     - Amendment of return by taxpayer during enquiry
       - [Sch. 10 para. 18](schedule/10/paragraph/18.md)
-    - Referral of questions to Special Commissioners during enquiry
+    - Referral of questions to the tribunal during enquiry
       - [Sch. 10 para. 19](schedule/10/paragraph/19.md)
     - Withdrawal of notice of referral
       - [Sch. 10 para. 20](schedule/10/paragraph/20.md)
@@ -577,19 +582,49 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-12-01
       - [Sch. 10 para. 33](schedule/10/paragraph/33.md)
     - Relief in case of mistake in return
       - [Sch. 10 para. 34](schedule/10/paragraph/34.md)
-  - Part 7 Appeals against Revenue decisions on tax
+  - Part 7 Reviews and appeals
     - Right of appeal
       - [Sch. 10 para. 35](schedule/10/paragraph/35.md)
     - Notice of appeal
       - [Sch. 10 para. 36](schedule/10/paragraph/36.md)
+    - Appeal: HMRC review or determination by tribunal
+      - [Sch. 10 para. 36A](schedule/10/paragraph/36A.md)
+    - Appellant requires review by HMRC
+      - [Sch. 10 para. 36B](schedule/10/paragraph/36B.md)
+    - HMRC offer review
+      - [Sch. 10 para. 36C](schedule/10/paragraph/36C.md)
+    - Notifying appeal to the tribunal
+      - [Sch. 10 para. 36D](schedule/10/paragraph/36D.md)
+    - Nature of review etc
+      - [Sch. 10 para. 36E](schedule/10/paragraph/36E.md)
+    - Effect of conclusions of review
+      - [Sch. 10 para. 36F](schedule/10/paragraph/36F.md)
+    - Notifying appeal to tribunal after review concluded
+      - [Sch. 10 para. 36G](schedule/10/paragraph/36G.md)
+    - Notifying appeal to tribunal after review offered but not accepted
+      - [Sch. 10 para. 36H](schedule/10/paragraph/36H.md)
+    - Other interpretation
+      - [Sch. 10 para. 36I](schedule/10/paragraph/36I.md)
     - Settling of appeals by agreement
       - [Sch. 10 para. 37](schedule/10/paragraph/37.md)
     - Recovery of tax not postponed by appeal
       - [Sch. 10 para. 38](schedule/10/paragraph/38.md)
-    - Direction by Commissioners to postpone payment
+    - Direction by the tribunal to postpone payment
       - [Sch. 10 para. 39](schedule/10/paragraph/39.md)
     - Agreement to postpone payment of tax
       - [Sch. 10 para. 40](schedule/10/paragraph/40.md)
+    - Tribunal determinations
+      - [Sch. 10 para. 40n1](schedule/10/paragraph/40n1.md)
+    - Assessments and self assessments
+      - [Sch. 10 para. 40n2](schedule/10/paragraph/40n2.md)
+    - Payment of stamp duty land tax where there is a further appeal
+      - [Sch. 10 para. 40n3](schedule/10/paragraph/40n3.md)
+    - Late notice of appeal
+      - [Sch. 10 para. 40n4](schedule/10/paragraph/40n4.md)
+    - Questions to be determined by the relevant Lands Tribunal
+      - [Sch. 10 para. 40n5](schedule/10/paragraph/40n5.md)
+    - Meaning of HMRC
+      - [Sch. 10 para. 40n6](schedule/10/paragraph/40n6.md)
 - SCHEDULE 11 Stamp duty land tax: record-keeping where transaction is not notifiable
   - Part 1 General
     - Introductory
@@ -682,7 +717,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-12-01
   - Part 1 Power of authorised officer to call for documents or information from taxpayer
     - Notice requiring taxpayer to deliver documents or provide information
       - [Sch. 13 para. 1](schedule/13/paragraph/1.md)
-    - Requirement of consent of General or Special Commissioner
+    - Requirement of consent of the tribunal
       - [Sch. 13 para. 2](schedule/13/paragraph/2.md)
     - Contents of notice under this Part
       - [Sch. 13 para. 3](schedule/13/paragraph/3.md)
@@ -693,7 +728,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2008-12-01
   - Part 2 Power of authorised officer to call for documents from third party
     - Notice requiring documents to be delivered or made available
       - [Sch. 13 para. 6](schedule/13/paragraph/6.md)
-    - Requirement of consent of General or Special Commissioner
+    - Requirement of consent of the tribunal
       - [Sch. 13 para. 7](schedule/13/paragraph/7.md)
     - Contents of notice under paragraph 6
       - [Sch. 13 para. 8](schedule/13/paragraph/8.md)
