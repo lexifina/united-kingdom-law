@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2009-03-18, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2009-04-01, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2009-03-18
+Source: https://www.legislation.gov.uk/uksi/2006/213/2009-04-01
 
 ## Contents
 
@@ -196,6 +196,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2009-03-18
 - [Sch. 3, para. 24 The support component](schedule/3/paragraph/24.md)
 - [Sch. 3, para. 25](schedule/3/paragraph/25.md)
 - [Sch. 3, para. 26](schedule/3/paragraph/26.md)
+- [Sch. 3, para. 1A](schedule/3/paragraph/1A.md)
 - [Sch. 3, para. 1](schedule/3/part/1/paragraph/1.md)
 - [Sch. 3, para. 2](schedule/3/part/1/paragraph/2.md)
 - [Sch. 3, para. 3](schedule/3/part/2/paragraph/3.md)
