@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2008-12-27, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2009-04-01, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2008-12-27
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2009-04-01
 
 ## Contents
 
@@ -87,7 +87,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2008-12-27
 - [reg. 83 Set-off of Class 1A contributions falling to be repaid against earnings-related contributions](regulation/83.md)
 - [reg. 84 Special provisions relating to primary Class 1 contributions](regulation/84.md)
 - [reg. 86 Special provisions relating to culpable employed earners and to secondary contributors or employers exempted by treaty etc., from enforcement of the Act or liability under it](regulation/86.md)
-- [reg. 87 Notification of commencement or cessation of payment of Class 2 or Class 3 contributions](regulation/87.md)
+- [reg. 87 Notification of commencement or cessation of payment of Class 2 or Class 3 contributions on or before 5th April 2009](regulation/87.md)
 - [reg. 88 Notification of change of address](regulation/88.md)
 - [reg. 89 Method of, and time for, payment of Class 2 and Class 3 contributions etc.](regulation/89.md)
 - [reg. 90 Arrangements approved by the Board for method of, and time for, payment of Class 2 and Class 3 contributions](regulation/90.md)
@@ -171,6 +171,13 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2008-12-27
 - [reg. 65C Late payment of voluntary Class 2 and 3 contributions for tax year 2005-06](regulation/65C.md)
 - [reg. 65D Late payment of voluntary Class 2 and 3 contributions for tax year 2006-07](regulation/65D.md)
 - [reg. 65ZA Amounts of Class 2 and Class 3 contributions in certain cases where earnings removed](regulation/65ZA.md)
+- [reg. 87A Notification of commencement or cessation of payment of Class 2 or Class 3 contributions on or after 6th April 2009](regulation/87A.md)
+- [reg. 87B Penalty for failure to notify](regulation/87B.md)
+- [reg. 87C Disclosure](regulation/87C.md)
+- [reg. 87D Reduction of penalty for disclosure](regulation/87D.md)
+- [reg. 87E Special reduction](regulation/87E.md)
+- [reg. 87F Notice of decision etc.](regulation/87F.md)
+- [reg. 87G Double jeopardy](regulation/87G.md)
 - [reg. 90A Whether information has been delivered electronically](regulation/90A.md)
 - [reg. 90B Proof of content of electronic delivery](regulation/90B.md)
 - [reg. 90C Proof of identity of person sending or receiving electronic delivery](regulation/90C.md)
@@ -328,7 +335,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2008-12-27
 - [Sch. 4, para. 23 Additional return by employer at end of year where liability transferred to employed earner: elections under paragraph 3B(1) of Schedule 1 to the Act.](schedule/4/paragraph/23.md)
 - [Sch. 4, para. 24 Special return by employer at end of voyage period](schedule/4/paragraph/24.md)
 - [Sch. 4, para. 25 Return by employer of recovery under the Statutory Sick Pay Percentage Threshold Order](schedule/4/paragraph/25.md)
-- [Sch. 4, para. 26 Inspection of employer’s records](schedule/4/paragraph/26.md)
+- [Sch. 4, para. 26 Retention by employer of contribution and election records](schedule/4/paragraph/26.md)
 - [Sch. 4, para. 27 Death of an employer](schedule/4/paragraph/27.md)
 - [Sch. 4, para. 28 Succession to a business, etc](schedule/4/paragraph/28.md)
 - [Sch. 4, para. 29 Payments by cheque](schedule/4/paragraph/29.md)
@@ -336,6 +343,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2008-12-27
 - [Sch. 4, para. 31 Direct collection involving deductions working sheets](schedule/4/paragraph/31.md)
 - [Sch. 4, para. 11A Payments of earnings-related contributions in respect of retrospective earnings](schedule/4/paragraph/11A.md)
 - [Sch. 4, para. 17A Application of paragraphs 16 and 17 in cases of wilful failure to pay](schedule/4/paragraph/17A.md)
+- [Sch. 4, para. 26A Certificate of employer’s liability to pay contributions after inspection of documents](schedule/4/paragraph/26A.md)
 - [Sch. 4, para. 29A Interpretation of this Part](schedule/4/paragraph/29A.md)
 - [Sch. 4, para. 29B Relevant contributions debts of managed service companies](schedule/4/paragraph/29B.md)
 - [Sch. 4, para. 29C Transfer of debt of managed service company](schedule/4/paragraph/29C.md)
