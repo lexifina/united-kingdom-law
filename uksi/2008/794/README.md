@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2009-03-18, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2009-04-06, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2009-03-18
+Source: https://www.legislation.gov.uk/uksi/2008/794/2009-04-06
 
 ## Contents
 
@@ -171,6 +171,7 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2009-03-18
 - [reg. 167 Modification in the calculation of income](regulation/167.md)
 - [reg. 168 Reduction in certain cases](regulation/168.md)
 - [reg. 169 Payment of a contributory allowance for days of certain regular treatment](regulation/169.md)
+- [reg. 2A Disapplication of section 1(1A) of the Social Security Administration Act 1992](regulation/2A.md)
 - [reg. 72A Financial Assistance Scheme](regulation/72A.md)
 - [Sch. 1, para. 1](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2](schedule/1/paragraph/2.md)
