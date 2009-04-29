@@ -2,9 +2,9 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2009-04-01, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2009-04-29, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/1994/22/2009-04-01
+Source: https://www.legislation.gov.uk/ukpga/1994/22/2009-04-29
 
 ## Contents
 
@@ -243,14 +243,22 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2009-04-01
     - [Sch. 2 para. 20](schedule/2/paragraph/20.md)
   - Vehicles used between different parts of land
     - [Sch. 2 para. 20A](schedule/2/paragraph/20A.md)
-    - [Sch. 2 para. 20B Tractors](schedule/2/paragraph/20B.md)
-    - [Sch. 2 para. 20C Light agricultural vehicles](schedule/2/paragraph/20C.md)
-    - [Sch. 2 para. 20D Agricultural engines](schedule/2/paragraph/20D.md)
-    - [Sch. 2 para. 20E Mowing machines](schedule/2/paragraph/20E.md)
-    - [Sch. 2 para. 20F Steam powered vehicles](schedule/2/paragraph/20F.md)
-    - [Sch. 2 para. 20G Electrically propelled vehicles](schedule/2/paragraph/20G.md)
-    - [Sch. 2 para. 20H Snow ploughs](schedule/2/paragraph/20H.md)
-    - [Sch. 2 para. 20J Gritters](schedule/2/paragraph/20J.md)
+  - Tractors
+    - [Sch. 2 para. 20B](schedule/2/paragraph/20B.md)
+  - Light agricultural vehicles
+    - [Sch. 2 para. 20C](schedule/2/paragraph/20C.md)
+  - Agricultural engines
+    - [Sch. 2 para. 20D](schedule/2/paragraph/20D.md)
+  - Mowing machines
+    - [Sch. 2 para. 20E](schedule/2/paragraph/20E.md)
+  - Steam powered vehicles
+    - [Sch. 2 para. 20F](schedule/2/paragraph/20F.md)
+  - Electrically propelled vehicles
+    - [Sch. 2 para. 20G](schedule/2/paragraph/20G.md)
+  - Snow ploughs
+    - [Sch. 2 para. 20H](schedule/2/paragraph/20H.md)
+  - Gritters
+    - [Sch. 2 para. 20J](schedule/2/paragraph/20J.md)
   - Vehicles used for short journeys between different parts of person’s land
     - [Sch. 2 para. 21](schedule/2/paragraph/21.md)
   - Vehicle testing etc.
@@ -261,7 +269,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2009-04-01
     - [Sch. 2 para. 24](schedule/2/paragraph/24.md)
   - Light passenger vehicles with low CO2 emissions
     - [Sch. 2 para. 25](schedule/2/paragraph/25.md)
-- SCHEDULE 2A
+- SCHEDULE 2A Immobilisation, removal and disposal of vehicles
   - Immobilisation
     - [Sch. 2A para. 1](schedule/2A/paragraph/1.md)
   - Offences connected with immobilisation
