@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2009-04-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2009-06-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2009-04-01
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2009-06-01
 
 ## Contents
 
@@ -621,7 +621,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2009-04-01
       - [Sch. 10 para. 40n3](schedule/10/paragraph/40n3.md)
     - Late notice of appeal
       - [Sch. 10 para. 40n4](schedule/10/paragraph/40n4.md)
-    - Questions to be determined by the relevant Lands Tribunal
+    - Questions to be determined by the relevant tribunal
       - [Sch. 10 para. 40n5](schedule/10/paragraph/40n5.md)
     - Meaning of HMRC
       - [Sch. 10 para. 40n6](schedule/10/paragraph/40n6.md)
