@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2009-06-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2009-07-21, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2009-06-01
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2009-07-21
 
 ## Contents
 
@@ -118,7 +118,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2009-06-01
     - [s. 73A Sections 71A to 73: relationship with Schedule 7](section/73A.md)
     - [s. 73AB Sections 71A to 72A: arrangements to transfer control of financial institution](section/73AB.md)
     - [s. 73B Exempt interests](section/73B.md)
-    - [s. 74 Collective enfranchisement by leaseholders](section/74.md)
+    - [s. 73C Alternative finance investment bonds](section/73C.md)
+    - [s. 74 Exercise of collective rights by tenants of flats](section/74.md)
     - [s. 75 Crofting community right to buy](section/75.md)
     - [s. 75A Anti-avoidance](section/75A.md)
     - [s. 75B Anti-avoidance: incidental transactions](section/75B.md)
@@ -503,6 +504,10 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2009-06-01
     - [Sch. 9 para. 10 Shared ownership trust: treatment of staircasing transaction](schedule/9/paragraph/10.md)
     - [Sch. 9 para. 11 Shared ownership trust: treatment of additional payments where no election made](schedule/9/paragraph/11.md)
     - [Sch. 9 para. 12 Shared ownership trust: declaration not linked with staircasing transactions etc](schedule/9/paragraph/12.md)
+  - Rent to shared ownership lease: charge to tax
+    - [Sch. 9 para. 13](schedule/9/paragraph/13.md)
+  - Rent to shared ownership trust: charge to tax
+    - [Sch. 9 para. 14](schedule/9/paragraph/14.md)
 - SCHEDULE 10 Stamp duty land tax: returns, enquiries, assessments and appeals
   - Part 1 Land transaction returns
     - Contents of return
