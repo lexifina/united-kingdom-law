@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2009-07-21, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2009-07-30, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2009-07-21
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2009-07-30
 
 ## Contents
 
@@ -129,6 +129,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2009-07-21
     - [s. 77 Notifiable transactions](section/77.md)
     - [s. 77A Exceptions for certain acquisitions of major interests in land](section/77A.md)
     - [s. 78 Returns, enquiries, assessments and related matters](section/78.md)
+    - [s. 78A Disclosure of information contained in land transaction returns](section/78A.md)
     - [s. 79 Registration of land transactions etc](section/79.md)
     - [s. 80 Adjustment where contingency ceases or consideration is ascertained](section/80.md)
     - [s. 81 Further return where relief withdrawn](section/81.md)
