@@ -2,9 +2,9 @@
 
 S.I. 1998/1870. Made 1998-07-31.
 
-The files here are the text legislation.gov.uk publishes as in force from 2009-04-01, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2009-08-11, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1998/1870/2009-04-01
+Source: https://www.legislation.gov.uk/uksi/1998/1870/2009-08-11
 
 ## Contents
 
@@ -46,4 +46,4 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2009-04-01
 - [reg. 4B Closure of cash account prior to the opening of the same type of account to be disregarded once](regulation/4B.md)
 - [reg. 4C Removal of insurance components at 6th April 2005](regulation/4C.md)
 - [reg. 4D Removal of maxi-accounts, mini-accounts and TESSA only accounts at 6th April 2008](regulation/4D.md)
-- [reg. 5A Treatment of certain sums held in accounts managed by Northern Rock plc](regulation/5A.md)
+- [reg. 5A Treatment of sums held in accounts managed by Icesave Bank](regulation/5A.md)
