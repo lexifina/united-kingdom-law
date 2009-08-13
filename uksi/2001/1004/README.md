@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2009-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2009-08-13, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2009-04-06
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2009-08-13
 
 ## Contents
 
@@ -190,7 +190,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2009-04-06
 - [reg. 90J Default notice and appeal](regulation/90J.md)
 - [reg. 90K Default surcharge](regulation/90K.md)
 - [reg. 90L Surcharge notice and appeal](regulation/90L.md)
-- [reg. 90M Specified information and specified payments](regulation/90M.md)
+- [reg. 90M Paragraph 22 return and specified payments](regulation/90M.md)
 - [reg. 90N Mandatory use of electronic communications](regulation/90N.md)
 - [reg. 90O Standards of accuracy and completeness](regulation/90O.md)
 - [reg. 90P Penalties and appeals](regulation/90P.md)
