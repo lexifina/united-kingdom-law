@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2009-10-01, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2009-10-02, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2009-10-01
+Source: https://www.legislation.gov.uk/uksi/2008/794/2009-10-02
 
 ## Contents
 
@@ -92,7 +92,7 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2009-10-01
 - [reg. 82 Effect of additional statutory paternity pay on a contributory allowance](regulation/82.md)
 - [reg. 83 Calculation of income and capital of members of claimant’s family and of a polygamous marriage](regulation/83.md)
 - [reg. 84 Income of participants in the self-employment route](regulation/84.md)
-- [reg. 85 Child maintenance or liable relative payments](regulation/85.md)
+- [reg. 85 ... liable relative payments](regulation/85.md)
 - [reg. 87 Calculation of income and capital of students](regulation/87.md)
 - [reg. 88 Calculation of income which consists of earnings of participants in exempt work](regulation/88.md)
 - [reg. 89 Calculation of income where pension payments, PPF periodic payments or councillor’s allowance payable](regulation/89.md)
@@ -126,12 +126,12 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2009-10-01
 - [reg. 117 Capital jointly held](regulation/117.md)
 - [reg. 118 Calculation of tariff income from capital](regulation/118.md)
 - [reg. 119 Interpretation](regulation/119.md)
-- [reg. 120 Treatment of child maintenance or liable relative payments](regulation/120.md)
+- [reg. 120 Treatment of ... liable relative payments](regulation/120.md)
 - [reg. 121 Disregard of payments treated as not relevant income](regulation/121.md)
 - [reg. 122 Period over which periodical payments are to be taken into account](regulation/122.md)
 - [reg. 123 Period over which payments other than periodical payments are to be taken into account](regulation/123.md)
-- [reg. 124 Calculation of the weekly amount of a child maintenance or liable relative payment](regulation/124.md)
-- [reg. 125 Date on which a child maintenance or liable relative payment is to be treated as paid](regulation/125.md)
+- [reg. 124 Calculation of the weekly amount of a ... liable relative payment](regulation/124.md)
+- [reg. 125 Date on which a ... liable relative payment is to be treated as paid](regulation/125.md)
 - [reg. 131 Interpretation](regulation/131.md)
 - [reg. 132 Calculation of grant income](regulation/132.md)
 - [reg. 133 Calculation of covenant income where a contribution is assessed](regulation/133.md)
@@ -294,6 +294,7 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2009-10-01
 - [Sch. 8, para. 63](schedule/8/paragraph/63.md)
 - [Sch. 8, para. 64](schedule/8/paragraph/64.md)
 - [Sch. 8, para. 65](schedule/8/paragraph/65.md)
+- [Sch. 8, para. 2A](schedule/8/paragraph/2A.md)
 - [Sch. 9, para. 1](schedule/9/paragraph/1.md)
 - [Sch. 9, para. 2](schedule/9/paragraph/2.md)
 - [Sch. 9, para. 3](schedule/9/paragraph/3.md)
