@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2009-09-28, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2009-10-26, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2009-09-28
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2009-10-26
 
 ## Contents
 
@@ -209,6 +209,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2009-09-28
 - [Sch. 9, para. 76](schedule/9/paragraph/76.md)
 - [Sch. 9, para. 11A](schedule/9/paragraph/11A.md)
 - [Sch. 9, para. 25A](schedule/9/paragraph/25A.md)
+- [Sch. 9, para. 2A](schedule/9/paragraph/2A.md)
 - [Sch. 9, para. 30A](schedule/9/paragraph/30A.md)
 - [Sch. 9, para. 30ZA](schedule/9/paragraph/30ZA.md)
 - [Sch. 9, para. 4A](schedule/9/paragraph/4A.md)
@@ -302,5 +303,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2009-09-28
 - [Sch. 1B, para. 28 Persons engaged in training](schedule/1B/paragraph/28.md)
 - [Sch. 1B, para. 14A Parental leave](schedule/1B/paragraph/14A.md)
 - [Sch. 1B, para. 14B Paternity Leave](schedule/1B/paragraph/14B.md)
-- [Sch. 1B, para. 15A Circumstances in which a person in education will be treated as not being a member of a household](schedule/1B/paragraph/15A.md)
+- [Sch. 1B, para. 15A Persons under 21 with no parents, or living away from their parents, undertaking full-time, non-advanced education](schedule/1B/paragraph/15A.md)
+- [Sch. 1B, para. 2A Single persons looking after children placed with them prior to adoption](schedule/1B/paragraph/2A.md)
 - [Sch. 1B, para. 9A Persons who have commenced remunerative work](schedule/1B/paragraph/9A.md)
