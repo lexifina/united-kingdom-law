@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2009-11-02, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2009-12-05, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2009-11-02
+Source: https://www.legislation.gov.uk/uksi/1996/207/2009-12-05
 
 ## Contents
 
@@ -141,9 +141,9 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2009-11-02
 - [reg. 144 Provision of information](regulation/144.md)
 - [reg. 145 Applicable amount in hardship cases](regulation/145.md)
 - [reg. 146 Payments made on account of suspended benefit](regulation/146.md)
-- [reg. 147 Urgent cases](regulation/147.md)
-- [reg. 148 Applicable amount in urgent cases](regulation/148.md)
-- [reg. 149 Assessment of income and capital in urgent cases](regulation/149.md)
+- [reg. 147](regulation/147.md)
+- [reg. 148](regulation/148.md)
+- [reg. 149](regulation/149.md)
 - [reg. 150 Amount of a jobseeker’s allowance payable](regulation/150.md)
 - [reg. 152 Relevant week](regulation/152.md)
 - [reg. 153 Modification in the Calculation of Income](regulation/153.md)
@@ -182,7 +182,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2009-11-02
 - [reg. 146F Provision of information](regulation/146F.md)
 - [reg. 146G Applicable amount in hardship cases for joint-claim couples](regulation/146G.md)
 - [reg. 146H Payments made on account of suspended benefit](regulation/146H.md)
-- [reg. 148A Applicable amount in urgent cases: joint-claim couples](regulation/148A.md)
+- [reg. 148A](regulation/148A.md)
 - [reg. 17A Further circumstances in which a person is to be treated as available: full-time students participating in a qualifying course](regulation/17A.md)
 - [reg. 18A Actively seeking employment in the period at the beginning of a claim](regulation/18A.md)
 - [reg. 21A Further circumstances in which a qualifying person is to be treated as actively seeking employment: full-time students participating in a qualifying course](regulation/21A.md)
