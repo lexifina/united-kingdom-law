@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2009-10-26, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2009-12-30, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2009-10-26
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2009-12-30
 
 ## Contents
 
@@ -283,13 +283,10 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2009-10-26
 - [Sch. 1B, para. 4 Persons caring for another person](schedule/1B/paragraph/4.md)
 - [Sch. 1B, para. 5 Persons caring for another person](schedule/1B/paragraph/5.md)
 - [Sch. 1B, para. 6 Persons caring for another person](schedule/1B/paragraph/6.md)
-- [Sch. 1B, para. 7 Persons incapable of work](schedule/1B/paragraph/7.md)
+- [Sch. 1B, para. 7 Persons treated as capable of work and persons entitled to statutory sick pay](schedule/1B/paragraph/7.md)
 - [Sch. 1B, para. 8 Disabled workers](schedule/1B/paragraph/8.md)
 - [Sch. 1B, para. 9 Persons in employment living in residential care homes, nursing homes or residential accommodation](schedule/1B/paragraph/9.md)
-- [Sch. 1B, para. 10 Disabled students](schedule/1B/paragraph/10.md)
 - [Sch. 1B, para. 11 Disabled students](schedule/1B/paragraph/11.md)
-- [Sch. 1B, para. 12 Deaf students](schedule/1B/paragraph/12.md)
-- [Sch. 1B, para. 13 Blind persons](schedule/1B/paragraph/13.md)
 - [Sch. 1B, para. 14 Pregnancy](schedule/1B/paragraph/14.md)
 - [Sch. 1B, para. 15 Persons in education](schedule/1B/paragraph/15.md)
 - [Sch. 1B, para. 18 Refugees](schedule/1B/paragraph/18.md)
