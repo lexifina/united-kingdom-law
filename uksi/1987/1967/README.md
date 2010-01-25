@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2009-12-30, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2010-01-25, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2009-12-30
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2010-01-25
 
 ## Contents
 
@@ -64,9 +64,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2009-12-30
 - [reg. 67 Disregard of contribution](regulation/67.md)
 - [reg. 68 Income treated as capital](regulation/68.md)
 - [reg. 69 Disregard of changes occurring during summer vacation](regulation/69.md)
-- [reg. 70 Urgent cases](regulation/70.md)
-- [reg. 71 Applicable amounts in urgent cases](regulation/71.md)
-- [reg. 72 Assessment of income and capital in urgent cases](regulation/72.md)
 - [reg. 73 Amount of income support payable](regulation/73.md)
 - [reg. 74 Relevant week](regulation/74.md)
 - [reg. 75 Modifications in the calculation of income](regulation/75.md)
@@ -74,6 +71,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2009-12-30
 - [reg. 77 Modification of section 23(5) of the Act](regulation/77.md)
 - [reg. 21AA Special cases: supplemental – persons from abroad](regulation/21AA.md)
 - [reg. 22A Reduction in applicable amount where the claimant is appealing against a decision which embodies a determination that he is not incapable of work](regulation/22A.md)
+- [reg. 22B Period for which applicable amount is to be calculated where person not excluded from income support under section 115 of the Immigration and Asylum Act 1999](regulation/22B.md)
 - [reg. 23A Income of participants in the self-employment route...](regulation/23A.md)
 - [reg. 2A Disapplication of section 1(1A) of the Administration Act](regulation/2A.md)
 - [reg. 39A Interpretation](regulation/39A.md)
@@ -284,8 +282,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2009-12-30
 - [Sch. 1B, para. 5 Persons caring for another person](schedule/1B/paragraph/5.md)
 - [Sch. 1B, para. 6 Persons caring for another person](schedule/1B/paragraph/6.md)
 - [Sch. 1B, para. 7 Persons treated as capable of work and persons entitled to statutory sick pay](schedule/1B/paragraph/7.md)
-- [Sch. 1B, para. 8 Disabled workers](schedule/1B/paragraph/8.md)
-- [Sch. 1B, para. 9 Persons in employment living in residential care homes, nursing homes or residential accommodation](schedule/1B/paragraph/9.md)
 - [Sch. 1B, para. 11 Disabled students](schedule/1B/paragraph/11.md)
 - [Sch. 1B, para. 14 Pregnancy](schedule/1B/paragraph/14.md)
 - [Sch. 1B, para. 15 Persons in education](schedule/1B/paragraph/15.md)
