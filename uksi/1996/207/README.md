@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2009-12-05, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2010-01-25, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2009-12-05
+Source: https://www.legislation.gov.uk/uksi/1996/207/2010-01-25
 
 ## Contents
 
@@ -427,8 +427,8 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2009-12-05
 - [Sch. A1, para. 4 Member caring for another person](schedule/A1/paragraph/4.md)
 - [Sch. A1, para. 5 Member caring for another person](schedule/A1/paragraph/5.md)
 - [Sch. A1, para. 6 Member incapable of work](schedule/A1/paragraph/6.md)
-- [Sch. A1, para. 7 Members in employment living in residential care homes, nursing homes or residential accommodation](schedule/A1/paragraph/7.md)
-- [Sch. A1, para. 8 Disabled workers](schedule/A1/paragraph/8.md)
+- [Sch. A1, para. 7](schedule/A1/paragraph/7.md)
+- [Sch. A1, para. 8](schedule/A1/paragraph/8.md)
 - [Sch. A1, para. 9 Disabled students](schedule/A1/paragraph/9.md)
 - [Sch. A1, para. 10 Deaf students](schedule/A1/paragraph/10.md)
 - [Sch. A1, para. 11 Blind members](schedule/A1/paragraph/11.md)
