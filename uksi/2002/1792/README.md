@@ -2,9 +2,9 @@
 
 S.I. 2002/1792. Made 2002-07-11.
 
-The files here are the text legislation.gov.uk publishes as in force from 2009-11-02, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2010-03-25, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2002/1792/2009-11-02
+Source: https://www.legislation.gov.uk/uksi/2002/1792/2010-03-25
 
 ## Contents
 
@@ -63,7 +63,7 @@ Source: https://www.legislation.gov.uk/uksi/2002/1792/2009-11-02
 - [Sch. II, para. 14 Persons residing with the claimant](schedule/II/paragraph/14.md)
 - [Sch. II, para. 15 Rounding of fractions](schedule/II/paragraph/15.md)
 - [Sch. III, para. 1 Polygamous marriages](schedule/III/paragraph/1.md)
-- [Sch. III, para. 2 Further provisions in the case of patients](schedule/III/paragraph/2.md)
+- [Sch. III, para. 2 Persons serving a sentence of imprisonment detained in hospital](schedule/III/paragraph/2.md)
 - [Sch. IV, para. 1](schedule/IV/paragraph/1.md)
 - [Sch. IV, para. 2](schedule/IV/paragraph/2.md)
 - [Sch. IV, para. 3](schedule/IV/paragraph/3.md)
