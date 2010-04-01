@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2010-01-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2010-04-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2010-01-01
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2010-04-01
 
 ## Contents
 
@@ -365,9 +365,12 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2010-01-01
     - [Sch. 4 para. 15](schedule/4/paragraph/15.md)
   - Indemnity given by purchaser
     - [Sch. 4 para. 16](schedule/4/paragraph/16.md)
-    - [Sch. 4 para. 16A Purchaser bearing inheritance tax liability](schedule/4/paragraph/16A.md)
-    - [Sch. 4 para. 16B Purchaser bearing capital gains tax liability](schedule/4/paragraph/16B.md)
-    - [Sch. 4 para. 16C Costs of enfranchisement](schedule/4/paragraph/16C.md)
+  - Purchaser bearing inheritance tax liability
+    - [Sch. 4 para. 16A](schedule/4/paragraph/16A.md)
+  - Purchaser bearing capital gains tax liability
+    - [Sch. 4 para. 16B](schedule/4/paragraph/16B.md)
+  - Costs of enfranchisement
+    - [Sch. 4 para. 16C](schedule/4/paragraph/16C.md)
   - Arrangements involving public or educational bodies
     - [Sch. 4 para. 17](schedule/4/paragraph/17.md)
 - SCHEDULE 5 Stamp duty land tax: amount of tax chargeable: rent
@@ -499,12 +502,18 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2010-01-01
     - [Sch. 9 para. 5](schedule/9/paragraph/5.md)
   - Rent to mortgage or rent to loan: chargeable consideration
     - [Sch. 9 para. 6](schedule/9/paragraph/6.md)
-    - [Sch. 9 para. 7 Shared ownership trust: introduction](schedule/9/paragraph/7.md)
-    - [Sch. 9 para. 8 Shared ownership trust: “purchaser”](schedule/9/paragraph/8.md)
-    - [Sch. 9 para. 9 Shared ownership trust: election for market value treatment](schedule/9/paragraph/9.md)
-    - [Sch. 9 para. 10 Shared ownership trust: treatment of staircasing transaction](schedule/9/paragraph/10.md)
-    - [Sch. 9 para. 11 Shared ownership trust: treatment of additional payments where no election made](schedule/9/paragraph/11.md)
-    - [Sch. 9 para. 12 Shared ownership trust: declaration not linked with staircasing transactions etc](schedule/9/paragraph/12.md)
+  - Shared ownership trust: introduction
+    - [Sch. 9 para. 7](schedule/9/paragraph/7.md)
+  - Shared ownership trust: “purchaser”
+    - [Sch. 9 para. 8](schedule/9/paragraph/8.md)
+  - Shared ownership trust: election for market value treatment
+    - [Sch. 9 para. 9](schedule/9/paragraph/9.md)
+  - Shared ownership trust: treatment of staircasing transaction
+    - [Sch. 9 para. 10](schedule/9/paragraph/10.md)
+  - Shared ownership trust: treatment of additional payments where no election made
+    - [Sch. 9 para. 11](schedule/9/paragraph/11.md)
+  - Shared ownership trust: declaration not linked with staircasing transactions etc
+    - [Sch. 9 para. 12](schedule/9/paragraph/12.md)
   - Rent to shared ownership lease: charge to tax
     - [Sch. 9 para. 13](schedule/9/paragraph/13.md)
   - Rent to shared ownership trust: charge to tax
@@ -534,7 +543,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2010-01-01
   - Part 2 Duty to keep and preserve records
     - Duty to keep and preserve records
       - [Sch. 10 para. 9](schedule/10/paragraph/9.md)
-    - Preservation of information instead of original records
+    - Preservation of information etc
       - [Sch. 10 para. 10](schedule/10/paragraph/10.md)
     - Penalty for failure to keep and preserve records
       - [Sch. 10 para. 11](schedule/10/paragraph/11.md)
@@ -637,14 +646,16 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2010-01-01
       - [Sch. 11 para. 1](schedule/11/paragraph/1.md)
     - Form and contents of self-certificate
       - [Sch. 11 para. 2](schedule/11/paragraph/2.md)
-      - [Sch. 11 para. 2A Declaration by agent](schedule/11/paragraph/2A.md)
-      - [Sch. 11 para. 2B Declaration by the relevant Official Solicitor](schedule/11/paragraph/2B.md)
+    - Declaration by agent
+      - [Sch. 11 para. 2A](schedule/11/paragraph/2A.md)
+    - Declaration by the relevant Official Solicitor
+      - [Sch. 11 para. 2B](schedule/11/paragraph/2B.md)
     - Tax-related penalty for fraud or negligence
       - [Sch. 11 para. 3](schedule/11/paragraph/3.md)
   - Part 2 Duty to keep and preserve records
     - Duty to keep and preserve records
       - [Sch. 11 para. 4](schedule/11/paragraph/4.md)
-    - Preservation of information instead of original records
+    - Preservation of information etc
       - [Sch. 11 para. 5](schedule/11/paragraph/5.md)
     - Penalty for failure to keep and preserve records
       - [Sch. 11 para. 6](schedule/11/paragraph/6.md)
@@ -678,6 +689,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2010-01-01
     - [Sch. 11A para. 2](schedule/11A/paragraph/2.md)
   - Duty to keep and preserve records
     - [Sch. 11A para. 3](schedule/11A/paragraph/3.md)
+  - Preservation of information etc
+    - [Sch. 11A para. 3A](schedule/11A/paragraph/3A.md)
   - Amendment of claim by claimant
     - [Sch. 11A para. 4](schedule/11A/paragraph/4.md)
   - Correction of claim by Revenue
@@ -947,13 +960,20 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2010-01-01
   - Supplementary provisions
     - [Sch. 17 para. 11](schedule/17/paragraph/11.md)
 - SCHEDULE 17A Further provisions relating to leases
-  - [Sch. 17A para. 1 Meaning of “lease”](schedule/17A/paragraph/1.md)
-  - [Sch. 17A para. 2 Leases for a fixed term](schedule/17A/paragraph/2.md)
-  - [Sch. 17A para. 3 Leases that continue after a fixed term](schedule/17A/paragraph/3.md)
-  - [Sch. 17A para. 4 Treatment of leases for indefinite term](schedule/17A/paragraph/4.md)
-  - [Sch. 17A para. 5 Treatment of successive linked leases](schedule/17A/paragraph/5.md)
-  - [Sch. 17A para. 6 Rent](schedule/17A/paragraph/6.md)
-  - [Sch. 17A para. 7 Variable or uncertain rent](schedule/17A/paragraph/7.md)
+  - Meaning of “lease”
+    - [Sch. 17A para. 1](schedule/17A/paragraph/1.md)
+  - Leases for a fixed term
+    - [Sch. 17A para. 2](schedule/17A/paragraph/2.md)
+  - Leases that continue after a fixed term
+    - [Sch. 17A para. 3](schedule/17A/paragraph/3.md)
+  - Treatment of leases for indefinite term
+    - [Sch. 17A para. 4](schedule/17A/paragraph/4.md)
+  - Treatment of successive linked leases
+    - [Sch. 17A para. 5](schedule/17A/paragraph/5.md)
+  - Rent
+    - [Sch. 17A para. 6](schedule/17A/paragraph/6.md)
+  - Variable or uncertain rent
+    - [Sch. 17A para. 7](schedule/17A/paragraph/7.md)
   - First rent review in final quarter of fifth year
     - [Sch. 17A para. 7A](schedule/17A/paragraph/7A.md)
   - Adjustment where rent ceases to be uncertain
