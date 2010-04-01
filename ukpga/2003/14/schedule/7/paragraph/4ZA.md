@@ -2,9 +2,9 @@
 title: Finance Act 2003, Sch. 7 para. 4ZA
 heading:
 status: In force
-extent:
-version: 2008-07-21
-source: https://www.legislation.gov.uk/ukpga/2003/14/schedule/7/paragraph/4ZA/2008-07-21
+extent: E+W+S+N.I.
+version: 2010-04-01
+source: https://www.legislation.gov.uk/ukpga/2003/14/schedule/7/paragraph/4ZA/2010-04-01
 ---
 
 # Sch. 7 para. 4ZA
@@ -32,7 +32,7 @@ source: https://www.legislation.gov.uk/ukpga/2003/14/schedule/7/paragraph/4ZA/20
 
 (7) Sub-paragraph (4) does not apply where—
 
-- (a) there is a change in the control of the purchaser because a loan creditor (within the meaning of section 417(7) to (9) of the Taxes Act 1988) obtains control of, or ceases to control, the purchaser, and
+- (a) there is a change in the control of the purchaser because a loan creditor (within the meaning given by section 453 of the Corporation Tax Act 2010) obtains control of, or ceases to control, the purchaser, and
 - (b) the other persons who controlled the purchaser before that change continue to do so.
 
-(8) In this paragraph references to “control” shall be interpreted in accordance with section 416 of the Taxes Act 1988 (subject to sub-paragraph (6)).
+(8) In this paragraph references to “control” shall be interpreted in accordance with sections 450 and 451 of the Corporation Tax Act 2010 (subject to sub-paragraph (6)).
