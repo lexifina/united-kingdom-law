@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2010-04-01, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2010-04-05, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2010-04-01
+Source: https://www.legislation.gov.uk/uksi/1996/207/2010-04-05
 
 ## Contents
 
@@ -187,6 +187,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2010-04-01
 - [reg. 18A Actively seeking employment in the period at the beginning of a claim](regulation/18A.md)
 - [reg. 21A Further circumstances in which a qualifying person is to be treated as actively seeking employment: full-time students participating in a qualifying course](regulation/21A.md)
 - [reg. 23A Attendance by members of a joint-claim couple](regulation/23A.md)
+- [reg. 24A Alternative means of notifying changes of circumstances](regulation/24A.md)
 - [reg. 2A Disapplication of section 1(1A) of the Administration Act](regulation/2A.md)
 - [reg. 3A Prescribed description of a joint-claim couple for the purposes of section 1(4)](regulation/3A.md)
 - [reg. 3B Entitlement of a former joint-claim couple to a jobseeker’s allowance](regulation/3B.md)
