@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2010-04-01, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2010-04-05, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2010-04-01
+Source: https://www.legislation.gov.uk/uksi/2006/213/2010-04-05
 
 ## Contents
 
@@ -149,6 +149,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2010-04-01
 - [reg. 73D Relationship between extended payment (qualifying contributory benefits) and entitlement to housing benefit under the general conditions of entitlement](regulation/73D.md)
 - [reg. 83A Electronic claims for benefit](regulation/83A.md)
 - [reg. 88A Notice of changes of circumstances given electronically](regulation/88A.md)
+- [reg. 88ZA Alternative means of notifying changes of circumstances](regulation/88ZA.md)
 - [reg. 91A Cases in which payments to a housing authority are to take the form of a rent allowance](regulation/91A.md)
 - [Sch. 1, para. 1 Ineligible service charges](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2 Amount ineligible for meals](schedule/1/paragraph/2.md)
