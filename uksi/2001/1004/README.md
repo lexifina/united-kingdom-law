@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2009-10-01, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2010-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2009-10-01
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2010-04-06
 
 ## Contents
 
@@ -171,6 +171,8 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2009-10-01
 - [reg. 65C Late payment of voluntary Class 2 and 3 contributions for tax year 2005-06](regulation/65C.md)
 - [reg. 65D Late payment of voluntary Class 2 and 3 contributions for tax year 2006-07](regulation/65D.md)
 - [reg. 65ZA Amounts of Class 2 and Class 3 contributions in certain cases where earnings removed](regulation/65ZA.md)
+- [reg. 67A Penalty for failure to make payments on time: Class 1 contributions](regulation/67A.md)
+- [reg. 67B Penalty for failure to make payments on time: Class 1A and Class 1B contributions](regulation/67B.md)
 - [reg. 87A Notification of commencement or cessation of payment of Class 2 or Class 3 contributions on or after 6th April 2009](regulation/87A.md)
 - [reg. 87B Penalty for failure to notify](regulation/87B.md)
 - [reg. 87C Disclosure](regulation/87C.md)
@@ -186,12 +188,9 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2009-10-01
 - [reg. 90F Proof of payment sent electronically](regulation/90F.md)
 - [reg. 90G Use of unauthorised method of electronic communications](regulation/90G.md)
 - [reg. 90H Mandatory electronic payment](regulation/90H.md)
-- [reg. 90I Employer in default if specified payment not received by applicable due date](regulation/90I.md)
-- [reg. 90J Default notice and appeal](regulation/90J.md)
-- [reg. 90K Default surcharge](regulation/90K.md)
-- [reg. 90L Surcharge notice and appeal](regulation/90L.md)
 - [reg. 90M Paragraph 22 return and specified payments](regulation/90M.md)
 - [reg. 90N Mandatory use of electronic communications](regulation/90N.md)
+- [reg. 90NA Employers](regulation/90NA.md)
 - [reg. 90O Standards of accuracy and completeness](regulation/90O.md)
 - [reg. 90P Penalties and appeals](regulation/90P.md)
 - [reg. 90Q Appeals: supplementary provisions](regulation/90Q.md)
@@ -300,7 +299,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2009-10-01
 - [Sch. 3, para. 5 Gratuities and offerings](schedule/3/part/X/paragraph/5.md)
 - [Sch. 3, para. 6 Redundancy payments](schedule/3/part/X/paragraph/6.md)
 - [Sch. 3, para. 7 Sickness payments attributable to contributions made by employed earner](schedule/3/part/X/paragraph/7.md)
-- [Sch. 3, para. 8 Expenses and other payments not charged to tax under Extra-Statutory Concessions](schedule/3/part/X/paragraph/8.md)
+- [Sch. 3, para. 8 Expenses and other payments not charged to income tax under miscellaneous exemptions](schedule/3/part/X/paragraph/8.md)
 - [Sch. 3, para. 9 VAT on the supply of goods and services by employed earner](schedule/3/part/X/paragraph/9.md)
 - [Sch. 3, para. 10 Employee’s indemnity insurance](schedule/3/part/X/paragraph/10.md)
 - [Sch. 3, para. 11 Fees and subscriptions to professional bodies, learned societies etc](schedule/3/part/X/paragraph/11.md)
