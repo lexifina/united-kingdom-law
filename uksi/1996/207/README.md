@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2010-04-05, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2010-04-06, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2010-04-05
+Source: https://www.legislation.gov.uk/uksi/1996/207/2010-04-06
 
 ## Contents
 
@@ -34,7 +34,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2010-04-05
 - [reg. 24 Provision of information and evidence](regulation/24.md)
 - [reg. 25 Entitlement ceasing on a failure to comply](regulation/25.md)
 - [reg. 26 Time at which entitlement is to cease](regulation/26.md)
-- [reg. 27 Where entitlement is not to cease](regulation/27.md)
+- [reg. 27 Where entitlement is not to cease under regulation 25(1)(c)](regulation/27.md)
 - [reg. 28 Matters to be taken into account in determining whether a claimant has good cause for failing to comply with a notice under regulation 23](regulation/28.md)
 - [reg. 29 Matters to be taken into account in determining whether a claimant has good cause for failing to provide a signed declaration](regulation/29.md)
 - [reg. 30 Circumstances in which a claimant is to be regarded as having good cause for failing to comply with a notification under regulation 23 or 23A](regulation/30.md)
@@ -188,6 +188,8 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2010-04-05
 - [reg. 21A Further circumstances in which a qualifying person is to be treated as actively seeking employment: full-time students participating in a qualifying course](regulation/21A.md)
 - [reg. 23A Attendance by members of a joint-claim couple](regulation/23A.md)
 - [reg. 24A Alternative means of notifying changes of circumstances](regulation/24A.md)
+- [reg. 27A Circumstances in which an allowance is not to be payable](regulation/27A.md)
+- [reg. 27B Prescribed period for the purposes of regulation 27A](regulation/27B.md)
 - [reg. 2A Disapplication of section 1(1A) of the Administration Act](regulation/2A.md)
 - [reg. 3A Prescribed description of a joint-claim couple for the purposes of section 1(4)](regulation/3A.md)
 - [reg. 3B Entitlement of a former joint-claim couple to a jobseeker’s allowance](regulation/3B.md)
@@ -215,7 +217,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2010-04-05
 - [Sch. 1, para. 6](schedule/1/paragraph/6.md)
 - [Sch. 1, para. 7](schedule/1/paragraph/7.md)
 - [Sch. 1, para. 8](schedule/1/paragraph/8.md)
-- [Sch. 1, para. 10 Pensioner premium for persons over 60](schedule/1/paragraph/10.md)
+- [Sch. 1, para. 10 Pensioner premium for persons over the qualifying age for state pension credit](schedule/1/paragraph/10.md)
 - [Sch. 1, para. 11 Pensioner premium where claimant’s partner has attained the age of 75](schedule/1/paragraph/11.md)
 - [Sch. 1, para. 12 Higher Pensioner Premium](schedule/1/paragraph/12.md)
 - [Sch. 1, para. 13 Disability Premium](schedule/1/paragraph/13.md)
@@ -232,7 +234,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2010-04-05
 - [Sch. 1, para. 20B](schedule/1/paragraph/20B.md)
 - [Sch. 1, para. 20C](schedule/1/paragraph/20C.md)
 - [Sch. 1, para. 20D](schedule/1/paragraph/20D.md)
-- [Sch. 1, para. 20E Pensioner premium where one member of a joint-claim couple has attained the age of 60](schedule/1/paragraph/20E.md)
+- [Sch. 1, para. 20E Pensioner premium where one member of a joint-claim couple has attained the qualifying age for state pension credit](schedule/1/paragraph/20E.md)
 - [Sch. 1, para. 20F Higher Pensioner Premium](schedule/1/paragraph/20F.md)
 - [Sch. 1, para. 20G Disability Premium](schedule/1/paragraph/20G.md)
 - [Sch. 1, para. 20H Additional Conditions for Higher Pensioner and Disability Premium](schedule/1/paragraph/20H.md)
@@ -434,7 +436,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2010-04-05
 - [Sch. A1, para. 10 Deaf students](schedule/A1/paragraph/10.md)
 - [Sch. A1, para. 11 Blind members](schedule/A1/paragraph/11.md)
 - [Sch. A1, para. 12 Pregnancy](schedule/A1/paragraph/12.md)
-- [Sch. A1, para. 13 Members aged 60 or over](schedule/A1/paragraph/13.md)
+- [Sch. A1, para. 13 Members who have attained the qualifying age for state pension credit](schedule/A1/paragraph/13.md)
 - [Sch. A1, para. 14 Refugees](schedule/A1/paragraph/14.md)
 - [Sch. A1, para. 15 Members required to attend a court or tribunal](schedule/A1/paragraph/15.md)
 - [Sch. A1, para. 16 Young persons in training](schedule/A1/paragraph/16.md)
