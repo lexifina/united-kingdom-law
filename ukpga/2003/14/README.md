@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2010-04-07, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2010-04-08, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2010-04-07
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2010-04-08
 
 ## Contents
 
@@ -95,6 +95,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2010-04-07
   - Reliefs
     - [s. 57 Disadvantaged areas relief](section/57.md)
     - [s. 57A Sale and leaseback arrangements](section/57A.md)
+    - [s. 57AA First-time buyers](section/57AA.md)
     - [s. 58A Relief for certain acquisitions of residential property](section/58A.md)
     - [s. 58B Relief for new zero-carbon homes](section/58B.md)
     - [s. 58C Relief for new zero-carbon homes: supplemental](section/58C.md)
@@ -119,6 +120,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2010-04-07
     - [s. 73AB Sections 71A to 72A: arrangements to transfer control of financial institution](section/73AB.md)
     - [s. 73B Exempt interests](section/73B.md)
     - [s. 73C Alternative finance investment bonds](section/73C.md)
+    - [s. 73CA Sections 71A to 73: first-time buyers](section/73CA.md)
     - [s. 74 Exercise of collective rights by tenants of flats](section/74.md)
     - [s. 75 Crofting community right to buy](section/75.md)
     - [s. 75A Anti-avoidance](section/75A.md)
@@ -518,6 +520,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2010-04-07
     - [Sch. 9 para. 13](schedule/9/paragraph/13.md)
   - Rent to shared ownership trust: charge to tax
     - [Sch. 9 para. 14](schedule/9/paragraph/14.md)
+  - First-time buyers
+    - [Sch. 9 para. 14n1](schedule/9/paragraph/14n1.md)
 - SCHEDULE 10 Stamp duty land tax: returns, enquiries, assessments and appeals
   - Part 1 Land transaction returns
     - Contents of return
