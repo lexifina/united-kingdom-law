@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2010-04-07, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2010-04-12, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2010-04-07
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2010-04-12
 
 ## Contents
 
@@ -23,7 +23,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2010-04-07
 - [reg. 18 Polygamous marriages](regulation/18.md)
 - [reg. 21 Special cases](regulation/21.md)
 - [reg. 23 Calculation of income and capital of members of claimant’s family and of a polygamous marriage](regulation/23.md)
-- [reg. 25 Child maintenance or liable relative payments](regulation/25.md)
+- [reg. 25 ... liable relative payments](regulation/25.md)
 - [reg. 26 Calculation of income and capital of students](regulation/26.md)
 - [reg. 27 Rounding of fractions](regulation/27.md)
 - [reg. 28 Calculation of income](regulation/28.md)
@@ -50,11 +50,11 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2010-04-07
 - [reg. 52 Capital jointly held](regulation/52.md)
 - [reg. 53 Calculation of tariff income from capital](regulation/53.md)
 - [reg. 54 Interpretation](regulation/54.md)
-- [reg. 55 Treatment of child maintenance or liable relative payments](regulation/55.md)
+- [reg. 55 Treatment of ... liable relative payments](regulation/55.md)
 - [reg. 56 Period over which periodical payments are to be taken into account](regulation/56.md)
 - [reg. 57 Period over which payments other than periodical payments are to be taken into account](regulation/57.md)
-- [reg. 58 Calculation of the weekly amount of a child maintenance or liable relative payment](regulation/58.md)
-- [reg. 59 Date on which a child maintenance or liable relative payment is to be treated as paid](regulation/59.md)
+- [reg. 58 Calculation of the weekly amount of a ... liable relative payment](regulation/58.md)
+- [reg. 59 Date on which a ... liable relative payment is to be treated as paid](regulation/59.md)
 - [reg. 61 Interpretation](regulation/61.md)
 - [reg. 62 Calculation of grant income](regulation/62.md)
 - [reg. 63 Calculation of covenant income where a contribution is assessed](regulation/63.md)
