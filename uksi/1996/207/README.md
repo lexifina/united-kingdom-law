@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2010-04-06, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2010-04-12, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2010-04-06
+Source: https://www.legislation.gov.uk/uksi/1996/207/2010-04-12
 
 ## Contents
 
@@ -90,7 +90,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2010-04-06
 - [reg. 85 Special cases](regulation/85.md)
 - [reg. 87 Transitional supplement to income-based jobseeker’s allowance](regulation/87.md)
 - [reg. 88 Calculation of income and capital of members of claimant’s family and of a polygamous marriage](regulation/88.md)
-- [reg. 89 child maintenance or Liable relative payments](regulation/89.md)
+- [reg. 89 ... Liable relative payments](regulation/89.md)
 - [reg. 91 Calculation of income and capital of full-time students](regulation/91.md)
 - [reg. 92 Rounding of fractions](regulation/92.md)
 - [reg. 93 Calculation of income](regulation/93.md)
@@ -118,12 +118,12 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2010-04-06
 - [reg. 115 Capital jointly held](regulation/115.md)
 - [reg. 116 Calculation of tariff income from capital](regulation/116.md)
 - [reg. 117 Interpretation](regulation/117.md)
-- [reg. 118 Treatment of child maintenance or liable relative payments](regulation/118.md)
+- [reg. 118 Treatment of ... liable relative payments](regulation/118.md)
 - [reg. 119 Disregard of payments treated as not relevant income](regulation/119.md)
 - [reg. 120 Period over which periodical payments are to be taken into account](regulation/120.md)
 - [reg. 121 Period over which payments other than periodical payments are to be taken into account](regulation/121.md)
-- [reg. 122 Calculation of the weekly amount of a child maintenance or liable relative payment](regulation/122.md)
-- [reg. 123 Date on which a child maintenance or liable relative payment is to be treated as paid](regulation/123.md)
+- [reg. 122 Calculation of the weekly amount of a ...liable relative payment](regulation/122.md)
+- [reg. 123 Date on which a... liable relative payment is to be treated as paid](regulation/123.md)
 - [reg. 130 Interpretation](regulation/130.md)
 - [reg. 131 Calculation of grant income](regulation/131.md)
 - [reg. 132 Calculation of covenant income where a contribution is assessed](regulation/132.md)
