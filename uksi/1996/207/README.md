@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2010-04-13, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2010-04-26, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2010-04-13
+Source: https://www.legislation.gov.uk/uksi/1996/207/2010-04-26
 
 ## Contents
 
@@ -173,6 +173,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2010-04-13
 - [reg. 136A Treatment of payments from access funds](regulation/136A.md)
 - [reg. 136B Treatment of fee loans](regulation/136B.md)
 - [reg. 137a Further disregard of student’s income](regulation/137a.md)
+- [reg. 13A Additional restrictions on availability for lone parents](regulation/13A.md)
 - [reg. 140A Period when a person is not a person in hardship](regulation/140A.md)
 - [reg. 146A Meaning of “couple in hardship”](regulation/146A.md)
 - [reg. 146B Period when a joint-claim couple is not in hardship](regulation/146B.md)
