@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2010-05-05, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2010-06-28, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2010-05-05
+Source: https://www.legislation.gov.uk/uksi/2008/794/2010-06-28
 
 ## Contents
 
@@ -13,7 +13,6 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2010-05-05
 - [reg. 3 Rounding of fractions](regulation/3.md)
 - [reg. 4 The end of the assessment phase](regulation/4.md)
 - [reg. 5 The assessment phase – previous claimants](regulation/5.md)
-- [reg. 6 The assessment phase – claimants appealing against a decision](regulation/6.md)
 - [reg. 7 Circumstances where the condition that the assessment phase has ended before entitlement to the support component or the work-related activity component arises does not apply](regulation/7.md)
 - [reg. 8 Relaxation of the first contribution condition](regulation/8.md)
 - [reg. 9 Condition relating to youth – claimants aged 20 or over but under 25](regulation/9.md)
@@ -57,7 +56,6 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2010-05-05
 - [reg. 47 Requirement to take part in a work-focused health-related assessment](regulation/47.md)
 - [reg. 48 Work-focused health-related assessment](regulation/48.md)
 - [reg. 49 Notification of assessment](regulation/49.md)
-- [reg. 50 Determination of the place of the work-focused health-related assessment](regulation/50.md)
 - [reg. 51 Taking part in a work-focused health-related assessment](regulation/51.md)
 - [reg. 52 Deferral of requirement to take part in a work-focused health-related assessment](regulation/52.md)
 - [reg. 53 Failure to take part in a work-focused health-related assessment](regulation/53.md)
@@ -171,7 +169,9 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2010-05-05
 - [reg. 167 Modification in the calculation of income](regulation/167.md)
 - [reg. 168 Reduction in certain cases](regulation/168.md)
 - [reg. 169 Payment of a contributory allowance for days of certain regular treatment](regulation/169.md)
+- [reg. 147A Claimants appealing a decision](regulation/147A.md)
 - [reg. 2A Disapplication of section 1(1A) of the Social Security Administration Act 1992](regulation/2A.md)
+- [reg. 32A Claimants to be treated as not having limited capability for work at the end of the period covered by medical evidence](regulation/32A.md)
 - [reg. 72A Financial Assistance Scheme](regulation/72A.md)
 - [Sch. 1, para. 1](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2](schedule/1/paragraph/2.md)
@@ -229,6 +229,7 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2010-05-05
 - [Sch. 7, para. 12](schedule/7/paragraph/12.md)
 - [Sch. 7, para. 13](schedule/7/paragraph/13.md)
 - [Sch. 7, para. 14](schedule/7/paragraph/14.md)
+- [Sch. 7, para. 5A](schedule/7/paragraph/5A.md)
 - [Sch. 8, para. 1](schedule/8/paragraph/1.md)
 - [Sch. 8, para. 2](schedule/8/paragraph/2.md)
 - [Sch. 8, para. 3](schedule/8/paragraph/3.md)
