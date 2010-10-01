@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2010-09-01, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2010-10-01, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2010-09-01
+Source: https://www.legislation.gov.uk/uksi/2008/794/2010-10-01
 
 ## Contents
 
@@ -37,7 +37,6 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2010-09-01
 - [reg. 28 Night workers](regulation/28.md)
 - [reg. 29 Exceptional circumstances](regulation/29.md)
 - [reg. 30 Conditions for treating a claimant as having limited capability for work until a determination about limited capability for work has been made](regulation/30.md)
-- [reg. 31 Claimant who claims jobseeker’s allowance to be treated as not having limited capability for work](regulation/31.md)
 - [reg. 32 Certain claimants to be treated as not having limited capability for work](regulation/32.md)
 - [reg. 33 Additional circumstances where claimants are to be treated as having limited capability for work](regulation/33.md)
 - [reg. 34 Determination of limited capability for work-related activity](regulation/34.md)
