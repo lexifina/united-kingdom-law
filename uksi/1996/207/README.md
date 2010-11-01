@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2010-10-01, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2010-11-01, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2010-10-01
+Source: https://www.legislation.gov.uk/uksi/1996/207/2010-11-01
 
 ## Contents
 
@@ -198,6 +198,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2010-10-01
 - [reg. 3D Further circumstances in which a joint-claim couple may be entitled to a joint-claim jobseeker’s allowance](regulation/3D.md)
 - [reg. 3E Entitlement of a member of a joint-claim couple to a jobseeker’s allowance without a claim being made jointly by the couple](regulation/3E.md)
 - [reg. 3G Supply of information](regulation/3G.md)
+- [reg. 45A The contribution-based conditions and relevant earnings](regulation/45A.md)
 - [reg. 47A Jobseeking periods: periods of interruption of employment](regulation/47A.md)
 - [reg. 55A Periods of sickness and persons receiving treatment outside Great Britain](regulation/55A.md)
 - [reg. 65A Attendance, information and evidence](regulation/65A.md)
@@ -430,12 +431,9 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2010-10-01
 - [Sch. A1, para. 3 Member caring for another person](schedule/A1/paragraph/3.md)
 - [Sch. A1, para. 4 Member caring for another person](schedule/A1/paragraph/4.md)
 - [Sch. A1, para. 5 Member caring for another person](schedule/A1/paragraph/5.md)
-- [Sch. A1, para. 6 Member incapable of work](schedule/A1/paragraph/6.md)
+- [Sch. A1, para. 6 Member treated as capable of work, or member entitled to statutory sick pay](schedule/A1/paragraph/6.md)
 - [Sch. A1, para. 7](schedule/A1/paragraph/7.md)
 - [Sch. A1, para. 8](schedule/A1/paragraph/8.md)
-- [Sch. A1, para. 9 Disabled students](schedule/A1/paragraph/9.md)
-- [Sch. A1, para. 10 Deaf students](schedule/A1/paragraph/10.md)
-- [Sch. A1, para. 11 Blind members](schedule/A1/paragraph/11.md)
 - [Sch. A1, para. 12 Pregnancy](schedule/A1/paragraph/12.md)
 - [Sch. A1, para. 13 Members who have attained the qualifying age for state pension credit](schedule/A1/paragraph/13.md)
 - [Sch. A1, para. 14 Refugees](schedule/A1/paragraph/14.md)
