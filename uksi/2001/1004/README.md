@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2010-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2010-11-14, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2010-04-06
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2010-11-14
 
 ## Contents
 
@@ -16,7 +16,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2010-04-06
 - [reg. 6 Earnings period for earnings to be aggregated where the earnings periods for those earnings otherwise would be of different lengths](regulation/6.md)
 - [reg. 7 Treatment of earnings paid otherwise than at regular intervals](regulation/7.md)
 - [reg. 8 Earnings periods for directors](regulation/8.md)
-- [reg. 9 Earnings period for statutory maternity pay, statutory paternity pay, statutory adoption pay and statutory sick pay paid by the Board](regulation/9.md)
+- [reg. 9 Earnings period for statutory maternity pay, ordinary and additional statutory paternity pay, statutory adoption pay and statutory sick pay paid by the Board](regulation/9.md)
 - [reg. 10 Earnings limits and thresholds](regulation/10.md)
 - [reg. 11 Prescribed equivalents](regulation/11.md)
 - [reg. 12 Calculation of earnings-related contributions](regulation/12.md)
