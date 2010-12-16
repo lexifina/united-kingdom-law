@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2010-04-08, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2010-12-16, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2010-04-08
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2010-12-16
 
 ## Contents
 
@@ -596,11 +596,21 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2010-04-08
       - [Sch. 10 para. 31](schedule/10/paragraph/31.md)
     - Assessment procedure
       - [Sch. 10 para. 32](schedule/10/paragraph/32.md)
-  - Part 6 Relief in case of excessive assessment
+  - Part 6 Relief in case of overpaid tax or excessive assessment
     - Relief in case of double assessment
       - [Sch. 10 para. 33](schedule/10/paragraph/33.md)
-    - Relief in case of mistake in return
+    - Claim for relief for overpaid tax etc
       - [Sch. 10 para. 34](schedule/10/paragraph/34.md)
+    - Cases in which Commissioners not liable to give effect to a claim
+      - [Sch. 10 para. 34A](schedule/10/paragraph/34A.md)
+    - Making a claim
+      - [Sch. 10 para. 34B](schedule/10/paragraph/34B.md)
+    - The claimant: partnerships
+      - [Sch. 10 para. 34C](schedule/10/paragraph/34C.md)
+    - Assessment of claimant in connection with claim
+      - [Sch. 10 para. 34D](schedule/10/paragraph/34D.md)
+    - Contract settlements
+      - [Sch. 10 para. 34E](schedule/10/paragraph/34E.md)
   - Part 7 Reviews and appeals
     - Right of appeal
       - [Sch. 10 para. 35](schedule/10/paragraph/35.md)
