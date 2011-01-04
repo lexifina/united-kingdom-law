@@ -2,9 +2,9 @@
 
 S.I. 1998/1870. Made 1998-07-31.
 
-The files here are the text legislation.gov.uk publishes as in force from 2010-04-09, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2011-01-04, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1998/1870/2010-04-09
+Source: https://www.legislation.gov.uk/uksi/1998/1870/2011-01-04
 
 ## Contents
 
@@ -42,6 +42,7 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2010-04-09
 - [reg. 34 Capital gains tax—adaptation of enactments](regulation/34.md)
 - [reg. 35 Administration of tax in relation to accounts—supplementary](regulation/35.md)
 - [reg. 36 Application of the provisions of Chapter II of Part XIII of the Taxes Act and of Chapter 9 of Part 4 of ITTOIA 2005 to policies where an investor ceases to be or was not entitled to relief from tax](regulation/36.md)
+- [reg. 21A Further requirements relating to transfers between cash accounts](regulation/21A.md)
 - [reg. 4A Repair of certain incompatible accounts and excess subscriptions](regulation/4A.md)
 - [reg. 4B Closure of cash account prior to the opening of the same type of account to be disregarded once](regulation/4B.md)
 - [reg. 4C Removal of insurance components at 6th April 2005](regulation/4C.md)
