@@ -2,9 +2,9 @@
 
 S.I. 2004/1483. Made 2004-06-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2005-05-31, one file per provision. Earlier versions, from 2004-06-05, are in the history before it: `git log -- uksi/2004/1483` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2011-02-01, one file per provision. Earlier versions, from 2004-06-05, are in the history before it: `git log -- uksi/2004/1483` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2004/1483/2005-05-31
+Source: https://www.legislation.gov.uk/uksi/2004/1483/2011-02-01
 
 ## Contents
 
@@ -18,3 +18,4 @@ Source: https://www.legislation.gov.uk/uksi/2004/1483/2005-05-31
 - [reg. 8 Revocation of Regulations](regulation/8.md)
 - [reg. 9 Amendment of Regulations](regulation/9.md)
 - [reg. 10 Savings](regulation/10.md)
+- [reg. 4A Calculation of the amount of rebate (indebtedness discharged in part)](regulation/4A.md)
