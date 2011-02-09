@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2010-06-30, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2011-02-09, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2010-06-30
+Source: https://www.legislation.gov.uk/uksi/2001/544/2011-02-09
 
 ## Contents
 
@@ -157,6 +157,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2010-06-30
 - [art. 9AA Information society services](article/9AA.md)
 - [art. 9AB Funds received for payment services](article/9AB.md)
 - [art. 9B Issuing electronic money](article/9B.md)
+- [art. 9BA](article/9BA.md)
 - [art. 9C Persons certified as small issuers etc.](article/9C.md)
 - [art. 9D Applications for certificates](article/9D.md)
 - [art. 9E Revocation of certificate on Authority’s own initiative](article/9E.md)
@@ -166,7 +167,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2010-06-30
 - [art. 9I False claims to be a certified person](article/9I.md)
 - [art. 9J Exclusion of electronic money from the compensation scheme](article/9J.md)
 - [art. 9K Record of certified persons](article/9K.md)
-- [art. 9L Funds received for payment services](article/9L.md)
+- [art. 9L](article/9L.md)
 - [Sch. 1, para. 1 Accident](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2 Sickness](schedule/1/paragraph/2.md)
 - [Sch. 1, para. 3 Land vehicles](schedule/1/paragraph/3.md)
