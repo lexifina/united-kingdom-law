@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2010-11-14, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2011-02-28, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2010-11-14
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2011-02-28
 
 ## Contents
 
@@ -208,10 +208,12 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2010-11-14
 - [Sch. 2, para. 15 Apportionment of earnings comprised in a cash or non-cash voucher provided for benefit of two or more employed earners](schedule/2/paragraph/15.md)
 - [Sch. 2, para. 11A Exercise, assignment or release of share option — market value of option or resulting shares increased by things done otherwise than for genuine commercial purposes](schedule/2/paragraph/11A.md)
 - [Sch. 3, para. 9](schedule/3/paragraph/9.md)
+- [Sch. 3, para. 16 Expenses of MPs and other representatives](schedule/3/paragraph/16.md)
 - [Sch. 3, para. 18 Payments made from the In-Work Emergency Discretion Fund](schedule/3/paragraph/18.md)
 - [Sch. 3, para. 19 Payments made from the In-Work Emergency Fund](schedule/3/paragraph/19.md)
 - [Sch. 3, para. 20 Up-Front Childcare Fund payments](schedule/3/paragraph/20.md)
 - [Sch. 3, para. 21 Better off in Work Credit payments](schedule/3/paragraph/21.md)
+- [Sch. 3, para. 22 Fees relating to the Protection of Vulnerable Groups (Scotland) Scheme](schedule/3/paragraph/22.md)
 - [Sch. 3, para. 12B HM Forces’ Council Tax Relief](schedule/3/paragraph/12B.md)
 - [Sch. 3, para. 7E Van fuel](schedule/3/paragraph/7E.md)
 - [Sch. 3, para. 1](schedule/3/part/I/paragraph/1.md)
