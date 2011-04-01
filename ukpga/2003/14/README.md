@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2011-02-25, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2011-04-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2011-02-25
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2011-04-01
 
 ## Contents
 
@@ -594,6 +594,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2011-02-25
       - [Sch. 10 para. 30](schedule/10/paragraph/30.md)
     - Time limit for assessment
       - [Sch. 10 para. 31](schedule/10/paragraph/31.md)
+    - Losses brought about carelessly or deliberately
+      - [Sch. 10 para. 31A](schedule/10/paragraph/31A.md)
     - Assessment procedure
       - [Sch. 10 para. 32](schedule/10/paragraph/32.md)
   - Part 6 Relief in case of overpaid tax or excessive assessment
