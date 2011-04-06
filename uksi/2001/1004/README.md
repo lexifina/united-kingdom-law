@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2011-02-28, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2011-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2011-02-28
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2011-04-06
 
 ## Contents
 
@@ -165,6 +165,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2011-02-28
 - [reg. 50A Class 3 contributions: tax years 1996-97 to 2001-02](regulation/50A.md)
 - [reg. 50B Class 3 contributions: tax years 1993-94 to 2007-08](regulation/50B.md)
 - [reg. 52A Return of contributions paid in excess of maxima prescribed in regulation 21](regulation/52A.md)
+- [reg. 55A Repayment of Class 1A contributions: certain earnings no longer treated as earnings for income tax purposes](regulation/55A.md)
 - [reg. 61A Voluntary Class 2 contributions: tax years 1993-94 to 2007-08](regulation/61A.md)
 - [reg. 65A Amount of Class 3 contributions payable by virtue of regulation 50A](regulation/65A.md)
 - [reg. 65B Amount of Class 3 contributions payable after issue of a full gender recognition certificate](regulation/65B.md)
@@ -215,6 +216,9 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2011-02-28
 - [Sch. 3, para. 21 Better off in Work Credit payments](schedule/3/paragraph/21.md)
 - [Sch. 3, para. 22 Fees relating to the Protection of Vulnerable Groups (Scotland) Scheme](schedule/3/paragraph/22.md)
 - [Sch. 3, para. 12B HM Forces’ Council Tax Relief](schedule/3/paragraph/12B.md)
+- [Sch. 3, para. 15A Experts seconded to a body of the European Union](schedule/3/paragraph/15A.md)
+- [Sch. 3, para. 6B Interpretation – qualifying childcare vouchers](schedule/3/paragraph/6B.md)
+- [Sch. 3, para. 7A Qualifying childcare vouchers for employees who join a scheme on or after 6th April 2011](schedule/3/paragraph/7A.md)
 - [Sch. 3, para. 7E Van fuel](schedule/3/paragraph/7E.md)
 - [Sch. 3, para. 1](schedule/3/part/I/paragraph/1.md)
 - [Sch. 3, para. 2 Interpretation](schedule/3/part/I/paragraph/2.md)
@@ -243,7 +247,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2011-02-28
 - [Sch. 3, para. 3](schedule/3/part/V/paragraph/3.md)
 - [Sch. 3, para. 5](schedule/3/part/V/paragraph/5.md)
 - [Sch. 3, para. 6](schedule/3/part/V/paragraph/6.md)
-- [Sch. 3, para. 7 Qualifying childcare vouchers](schedule/3/part/V/paragraph/7.md)
+- [Sch. 3, para. 7 Qualifying childcare vouchers for employees who joined a scheme before 6th April 2011](schedule/3/part/V/paragraph/7.md)
 - [Sch. 3, para. 8](schedule/3/part/V/paragraph/8.md)
 - [Sch. 3, para. 5A](schedule/3/part/V/paragraph/5A.md)
 - [Sch. 3, para. 5B](schedule/3/part/V/paragraph/5B.md)
