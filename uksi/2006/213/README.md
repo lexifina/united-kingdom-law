@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2011-04-22, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2011-04-25, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2011-04-22
+Source: https://www.legislation.gov.uk/uksi/2006/213/2011-04-25
 
 ## Contents
 
@@ -294,6 +294,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2011-04-22
 - [Sch. 5, para. 28A](schedule/5/paragraph/28A.md)
 - [Sch. 5, para. 2A](schedule/5/paragraph/2A.md)
 - [Sch. 5, para. 47A](schedule/5/paragraph/47A.md)
+- [Sch. 5, para. A2](schedule/5/paragraph/A2.md)
 - [Sch. 6, para. 1](schedule/6/paragraph/1.md)
 - [Sch. 6, para. 2](schedule/6/paragraph/2.md)
 - [Sch. 6, para. 3](schedule/6/paragraph/3.md)
@@ -355,6 +356,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2011-04-22
 - [Sch. 6, para. 14A](schedule/6/paragraph/14A.md)
 - [Sch. 6, para. 19A](schedule/6/paragraph/19A.md)
 - [Sch. 6, para. 41A](schedule/6/paragraph/41A.md)
+- [Sch. 6, para. A2](schedule/6/paragraph/A2.md)
 - [Sch. 9, para. 1](schedule/9/paragraph/1.md)
 - [Sch. 9, para. 2](schedule/9/paragraph/2.md)
 - [Sch. 9, para. 3](schedule/9/paragraph/3.md)
