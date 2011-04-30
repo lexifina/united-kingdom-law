@@ -2,9 +2,9 @@
 title: Financial Services and Markets Act 2000 (Regulated Activities) Order 2001, art. 9BA
 heading: 
 status: In force
-extent:
-version: 2011-02-09
-source: https://www.legislation.gov.uk/uksi/2001/544/article/9BA/2011-02-09
+extent: E+W+S+N.I.
+version: 2011-04-30
+source: https://www.legislation.gov.uk/uksi/2001/544/article/9BA/2011-04-30
 ---
 
 # 9BA 
