@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2011-04-22, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2011-06-01, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2011-04-22
+Source: https://www.legislation.gov.uk/uksi/2008/794/2011-06-01
 
 ## Contents
 
@@ -52,17 +52,10 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2011-04-22
 - [reg. 44 Claimants who are treated as not entitled to any allowance at all by reason of regulation 40(1) are to be treated as not having limited capability for work](regulation/44.md)
 - [reg. 45 Exempt work](regulation/45.md)
 - [reg. 46 Effect of work on entitlement to contributory allowance where claimant is receiving certain regular treatment](regulation/46.md)
-- [reg. 47 Requirement to take part in a work-focused health-related assessment](regulation/47.md)
-- [reg. 48 Work-focused health-related assessment](regulation/48.md)
-- [reg. 49 Notification of assessment](regulation/49.md)
-- [reg. 51 Taking part in a work-focused health-related assessment](regulation/51.md)
-- [reg. 52 Deferral of requirement to take part in a work-focused health-related assessment](regulation/52.md)
-- [reg. 53 Failure to take part in a work-focused health-related assessment](regulation/53.md)
 - [reg. 54 Requirement to take part in a work-focused interview](regulation/54.md)
 - [reg. 55 Work-focused interview](regulation/55.md)
 - [reg. 56 Notification of interview](regulation/56.md)
 - [reg. 57 Taking part in a work-focused interview](regulation/57.md)
-- [reg. 58 Action plan](regulation/58.md)
 - [reg. 59 Deferral of requirement to take part in a work-focused interview](regulation/59.md)
 - [reg. 60 Requirement to take part in a work-focused interview not to apply](regulation/60.md)
 - [reg. 61 Failure to take part in a work-focused interview](regulation/61.md)
@@ -295,6 +288,7 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2011-04-22
 - [Sch. 8, para. 63](schedule/8/paragraph/63.md)
 - [Sch. 8, para. 64](schedule/8/paragraph/64.md)
 - [Sch. 8, para. 65](schedule/8/paragraph/65.md)
+- [Sch. 8, para. 15A](schedule/8/paragraph/15A.md)
 - [Sch. 8, para. 2A](schedule/8/paragraph/2A.md)
 - [Sch. 9, para. 1](schedule/9/paragraph/1.md)
 - [Sch. 9, para. 2](schedule/9/paragraph/2.md)
@@ -354,4 +348,5 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2011-04-22
 - [Sch. 9, para. 56](schedule/9/paragraph/56.md)
 - [Sch. 9, para. 57](schedule/9/paragraph/57.md)
 - [Sch. 9, para. 58](schedule/9/paragraph/58.md)
+- [Sch. 9, para. 32A](schedule/9/paragraph/32A.md)
 - [Sch. 9, para. 38A](schedule/9/paragraph/38A.md)
