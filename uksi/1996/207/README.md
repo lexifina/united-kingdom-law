@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2011-05-20, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2011-06-20, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2011-05-20
+Source: https://www.legislation.gov.uk/uksi/1996/207/2011-06-20
 
 ## Contents
 
@@ -189,6 +189,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2011-05-20
 - [reg. 21A Further circumstances in which a qualifying person is to be treated as actively seeking employment: full-time students participating in a qualifying course](regulation/21A.md)
 - [reg. 23A Attendance by members of a joint-claim couple](regulation/23A.md)
 - [reg. 24A Alternative means of notifying changes of circumstances](regulation/24A.md)
+- [reg. 24B Information given electronically](regulation/24B.md)
 - [reg. 27A Circumstances in which an allowance is not to be payable](regulation/27A.md)
 - [reg. 27B Prescribed period for the purposes of regulation 27A](regulation/27B.md)
 - [reg. 2A Disapplication of section 1(1A) of the Administration Act](regulation/2A.md)
