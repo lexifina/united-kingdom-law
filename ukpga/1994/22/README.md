@@ -2,9 +2,9 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2010-04-08, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2011-07-19, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/1994/22/2010-04-08
+Source: https://www.legislation.gov.uk/ukpga/1994/22/2011-07-19
 
 ## Contents
 
@@ -189,6 +189,8 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2010-04-08
       - [Sch. 1 para. 11A](schedule/1/paragraph/11A.md)
       - [Sch. 1 para. 11B](schedule/1/paragraph/11B.md)
       - [Sch. 1 para. 11C](schedule/1/paragraph/11C.md)
+    - Certain vehicles without road-friendly suspension
+      - [Sch. 1 para. 11D](schedule/1/paragraph/11D.md)
     - Farmers’ goods vehicles and showmen’s goods vehicles
       - [Sch. 1 para. 12](schedule/1/paragraph/12.md)
     - Vehicles with reduced plated weights
