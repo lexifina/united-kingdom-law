@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2011-04-22, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2011-07-19, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2011-04-22
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2011-07-19
 
 ## Contents
 
@@ -99,6 +99,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2011-04-22
     - [s. 58A Relief for certain acquisitions of residential property](section/58A.md)
     - [s. 58B Relief for new zero-carbon homes](section/58B.md)
     - [s. 58C Relief for new zero-carbon homes: supplemental](section/58C.md)
+    - [s. 58D Transfers involving multiple dwellings](section/58D.md)
     - [s. 60 Compulsory purchase facilitating development](section/60.md)
     - [s. 61 Compliance with planning obligations](section/61.md)
     - [s. 62 Group relief and reconstruction or acquisition relief](section/62.md)
@@ -119,6 +120,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2011-04-22
     - [s. 73A Sections 71A to 73: relationship with Schedule 7](section/73A.md)
     - [s. 73AB Sections 71A to 72A: arrangements to transfer control of financial institution](section/73AB.md)
     - [s. 73B Exempt interests](section/73B.md)
+    - [s. 73BA Meaning of “financial institution”](section/73BA.md)
     - [s. 73C Alternative finance investment bonds](section/73C.md)
     - [s. 73CA Sections 71A to 73: first-time buyers](section/73CA.md)
     - [s. 74 Exercise of collective rights by tenants of flats](section/74.md)
@@ -445,6 +447,21 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2011-04-22
   - [Sch. 6a para. 9 Meaning of “refurbishment” and “the permitted amount”](schedule/6a/paragraph/9.md)
   - [Sch. 6a para. 10 Connected companies etc](schedule/6a/paragraph/10.md)
   - [Sch. 6a para. 11 Withdrawal of relief under this Schedule](schedule/6a/paragraph/11.md)
+- SCHEDULE 6B Transfers involving multiple dwellings
+  - Introduction
+    - [Sch. 6B para. 1](schedule/6B/paragraph/1.md)
+  - Transactions to which this Schedule applies
+    - [Sch. 6B para. 2](schedule/6B/paragraph/2.md)
+  - Key terms
+    - [Sch. 6B para. 3](schedule/6B/paragraph/3.md)
+  - The relief
+    - [Sch. 6B para. 4](schedule/6B/paragraph/4.md)
+  - The percentages
+    - [Sch. 6B para. 5](schedule/6B/paragraph/5.md)
+  - Adjustment for change of circumstances
+    - [Sch. 6B para. 6](schedule/6B/paragraph/6.md)
+  - What counts as a dwelling
+    - [Sch. 6B para. 7](schedule/6B/paragraph/7.md)
 - SCHEDULE 7 Stamp duty land tax: group relief and reconstruction and acquisition reliefs
   - Part 1 Group relief
     - Group relief
