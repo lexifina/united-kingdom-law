@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2011-10-28, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2011-10-31, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2011-10-28
+Source: https://www.legislation.gov.uk/uksi/1996/207/2011-10-31
 
 ## Contents
 
@@ -446,3 +446,4 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2011-10-28
 - [Sch. A1, para. 16 Young persons in training](schedule/A1/paragraph/16.md)
 - [Sch. A1, para. 17 Trade disputes](schedule/A1/paragraph/17.md)
 - [Sch. A1, para. 6A Member has limited capability for work](schedule/A1/paragraph/6A.md)
+- [Sch. A1, para. 6B](schedule/A1/paragraph/6B.md)
