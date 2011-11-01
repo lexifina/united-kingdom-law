@@ -1,0 +1,27 @@
+---
+title: Individual Savings Account Regulations 1998, reg. 4ZE
+heading: Permitted withdrawals from a junior ISA account where the named child is terminally ill
+status: In force
+extent: E+W+S+N.I.
+version: 2011-11-01
+source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/4ZE/2011-11-01
+---
+
+# 4ZE Permitted withdrawals from a junior ISA account where the named child is terminally ill
+
+(1) A registered contact may make a claim to the Board for withdrawals from a junior ISA account to be permitted in accordance with this regulation.
+
+(2) The claim shall be—
+
+- (a) made in a manner prescribed by the Board, which shall include the giving of any consent necessary for the verification or consideration of the claim, and
+- (b) accepted in either of the following cases:
+  Case 1The named child holding the account has been, or is, accepted by the Department for Work and Pensions as falling within section 72(5) of the Social Security Contributions and Benefits Act 1992 (special rules for terminally ill person’s entitlement to care component of disability living allowance).
+  Case 2Evidence that the named child holding the account is terminally ill has been supplied to the satisfaction of the Board.
+
+(3) The Board shall issue a letter to the registered contact authorising withdrawals from the account under this regulation, and shall also notify the account manager.
+
+(4) Once a claim has been accepted, withdrawals of any amount (including the proceeds from a policy of life insurance and an amount sufficient to close the account) may be made by the registered contact at any time (but this does not include the transfer of a policy of life insurance otherwise than in accordance with regulation 21B).
+
+(5) Where account investments are withdrawn in a form other than sterling currency, the named child shall be treated as having sold the account investments in question, and as having reacquired them in his personal capacity, for a consideration equal to their market value at the time of their withdrawal.
+
+(6) In this regulation, “terminally ill” has the meaning in section 66(2)(a) of the Social Security Contributions and Benefits Act 1992.

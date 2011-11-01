@@ -2,9 +2,9 @@
 
 S.I. 1998/1870. Made 1998-07-31.
 
-The files here are the text legislation.gov.uk publishes as in force from 2011-04-06, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2011-11-01, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1998/1870/2011-04-06
+Source: https://www.legislation.gov.uk/uksi/1998/1870/2011-11-01
 
 ## Contents
 
@@ -16,9 +16,9 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2011-04-06
 - [reg. 7 Qualifying investments for a stocks and shares component](regulation/7.md)
 - [reg. 8 Qualifying investments for a cash component](regulation/8.md)
 - [reg. 9 Insurance policies](regulation/9.md)
-- [reg. 10 Qualifying individuals who may invest under an account](regulation/10.md)
+- [reg. 10 Qualifying individuals who may invest under an account that is not a junior ISA account](regulation/10.md)
 - [reg. 11 Account investor ceasing to qualify](regulation/11.md)
-- [reg. 12 Conditions for application to subscribe to an account](regulation/12.md)
+- [reg. 12 Conditions for application to open an account that is not a junior ISA account](regulation/12.md)
 - [reg. 14 Account manager—qualifications and Board’s approval](regulation/14.md)
 - [reg. 15 Special requirements relating to insurer-managers](regulation/15.md)
 - [reg. 16 Account manager—appointment of tax representative](regulation/16.md)
@@ -26,27 +26,37 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2011-04-06
 - [reg. 18 Account manager—appeal against withdrawal of Board’s approval](regulation/18.md)
 - [reg. 19 Account manager ceasing to act](regulation/19.md)
 - [reg. 20 Account manager ceasing to qualify](regulation/20.md)
-- [reg. 21 Transfers relating to accounts](regulation/21.md)
+- [reg. 21 Transfers relating accounts other than junior ISA accounts](regulation/21.md)
 - [reg. 22 Exemption from tax of account income and gains](regulation/22.md)
-- [reg. 23 Interest on cash deposits held under a stocks and shares component...](regulation/23.md)
+- [reg. 23 Interest on cash deposits held under a stocks and shares component of an account that is not a junior ISA account](regulation/23.md)
 - [reg. 24 Tax liabilities and reliefs—account manager to act on behalf of account investor](regulation/24.md)
 - [reg. 25 Repayments in respect of tax to account manager—interim claims](regulation/25.md)
 - [reg. 26 Repayments in respect of tax to account manager—annual returns and annual claims](regulation/26.md)
 - [reg. 27 Account manager’s returns and claims—supplementary provisions](regulation/27.md)
 - [reg. 28 Assessments for withdrawing relief and recovering tax](regulation/28.md)
 - [reg. 29 Records to be kept by account manager](regulation/29.md)
-- [reg. 30 Information to be given to account investor by account manager](regulation/30.md)
+- [reg. 30 Information to be given to account investor by account manager in relation to an account that is not a junior ISA account](regulation/30.md)
 - [reg. 31 Returns of information by account manager](regulation/31.md)
-- [reg. 32 Information to be provided to the Board](regulation/32.md)
-- [reg. 33 Inspection of records by officer of the Board](regulation/33.md)
 - [reg. 34 Capital gains tax—adaptation of enactments](regulation/34.md)
 - [reg. 35 Administration of tax in relation to accounts—supplementary](regulation/35.md)
 - [reg. 36 Application of the provisions of Chapter II of Part XIII of the Taxes Act and of Chapter 9 of Part 4 of ITTOIA 2005 to policies where an investor ceases to be or was not entitled to relief from tax](regulation/36.md)
+- [reg. 12A Conditions for application to open an account that is a junior ISA account](regulation/12A.md)
 - [reg. 21A Further requirements relating to transfers between cash accounts](regulation/21A.md)
-- [reg. 4A Repair of certain incompatible accounts and excess subscriptions](regulation/4A.md)
-- [reg. 4B Closure of cash account prior to the opening of the same type of account to be disregarded once](regulation/4B.md)
+- [reg. 21B Transfers relating to junior ISA accounts](regulation/21B.md)
+- [reg. 21C Repair of invalid junior ISA accounts](regulation/21C.md)
+- [reg. 2A Meaning of account investor](regulation/2A.md)
+- [reg. 2B Meaning of junior ISA account](regulation/2B.md)
+- [reg. 2C Meaning of “registered contact” etc.](regulation/2C.md)
+- [reg. 2D Regulations that do not apply to junior ISA accounts](regulation/2D.md)
+- [reg. 2E Contracts entered into by or on behalf of a child who is 16 or over](regulation/2E.md)
+- [reg. 4A Repair of certain incompatible account and excess subscriptions - accounts other than junior ISA accounts](regulation/4A.md)
+- [reg. 4B Closure of cash account that is not a junior ISA account prior to the opening of the same type of account to be disregarded once](regulation/4B.md)
 - [reg. 4C Removal of insurance components at 6th April 2005](regulation/4C.md)
 - [reg. 4D Removal of maxi-accounts, mini-accounts and TESSA only accounts at 6th April 2008](regulation/4D.md)
-- [reg. 5A Treatment of sums held in accounts managed by Icesave Bank](regulation/5A.md)
+- [reg. 4ZA Subscriptions to an account other than a junior ISA account](regulation/4ZA.md)
+- [reg. 4ZB Subscriptions to a junior ISA account](regulation/4ZB.md)
+- [reg. 4ZC Inalienability of a junior ISA account](regulation/4ZC.md)
+- [reg. 4ZD Permitted withdrawals from a junior ISA account](regulation/4ZD.md)
+- [reg. 4ZE Permitted withdrawals from a junior ISA account where the named child is terminally ill](regulation/4ZE.md)
 - [reg. 5B Treatment of certain sums held in accounts managed by Keydata Investment Services Limited](regulation/5B.md)
 - [reg. 5C Treatment of certain sums held in dormant accounts](regulation/5C.md)
