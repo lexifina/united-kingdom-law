@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2011-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2011-12-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2011-04-06
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2011-12-06
 
 ## Contents
 
@@ -161,6 +161,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2011-04-06
 - [reg. 148A Conditions of payment of Class 3 contributions: transfers to the Communities’ pension scheme](regulation/148A.md)
 - [reg. 155A Decisions taken by officers of the Inland Revenue in respect of contributions which are prescribed for the purposes of section 8(1)(m) of the Transfer Act](regulation/155A.md)
 - [reg. 22A Amounts to be treated as earnings in connection with the use of qualifying vehicles other than cycles](regulation/22A.md)
+- [reg. 22B Amounts to be treated as earnings: Part 7A of ITEPA 2003](regulation/22B.md)
 - [reg. 49A Conditions relating to Class 3 contributions: transfers to the Communities’ pension scheme](regulation/49A.md)
 - [reg. 50A Class 3 contributions: tax years 1996-97 to 2001-02](regulation/50A.md)
 - [reg. 50B Class 3 contributions: tax years 1993-94 to 2007-08](regulation/50B.md)
@@ -217,8 +218,9 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2011-04-06
 - [Sch. 3, para. 22 Fees relating to the Protection of Vulnerable Groups (Scotland) Scheme](schedule/3/paragraph/22.md)
 - [Sch. 3, para. 12B HM Forces’ Council Tax Relief](schedule/3/paragraph/12B.md)
 - [Sch. 3, para. 15A Experts seconded to a body of the European Union](schedule/3/paragraph/15A.md)
+- [Sch. 3, para. 2A Payments connected to amounts within regulation 22B](schedule/3/paragraph/2A.md)
 - [Sch. 3, para. 6B Interpretation – qualifying childcare vouchers](schedule/3/paragraph/6B.md)
-- [Sch. 3, para. 7A Qualifying childcare vouchers for employees who join a scheme on or after 6th April 2011](schedule/3/paragraph/7A.md)
+- [Sch. 3, para. 7A Qualifying childcare vouchers for employees who joined a scheme on or after 6th April 2011, or before 6th April 2011 where there has been a break in employment or a 52 week break in receiving vouchers recommencing on or after 6th April 2011](schedule/3/paragraph/7A.md)
 - [Sch. 3, para. 7E Van fuel](schedule/3/paragraph/7E.md)
 - [Sch. 3, para. 1](schedule/3/part/I/paragraph/1.md)
 - [Sch. 3, para. 2 Interpretation](schedule/3/part/I/paragraph/2.md)
@@ -257,7 +259,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2011-04-06
 - [Sch. 3, para. 3 Migrant member relief and corresponding relief etc.](schedule/3/part/VI/paragraph/3.md)
 - [Sch. 3, para. 4 Funded unapproved retirement benefit schemes.](schedule/3/part/VI/paragraph/4.md)
 - [Sch. 3, para. 5 Payments to pension previously taken into account in calculating earnings](schedule/3/part/VI/paragraph/5.md)
-- [Sch. 3, para. 7 Payments to pension schemes exempt from UK taxation under double taxation agreements](schedule/3/part/VI/paragraph/7.md)
+- [Sch. 3, para. 7 Payments to and benefits from pension schemes exempt from UK taxation under double taxation agreements](schedule/3/part/VI/paragraph/7.md)
 - [Sch. 3, para. 8 Contributions to, and benefits from, employer-financed retirement benefits schemes](schedule/3/part/VI/paragraph/8.md)
 - [Sch. 3, para. 9 Contributions to, and pension payments from, employer-financed pension only schemes](schedule/3/part/VI/paragraph/9.md)
 - [Sch. 3, para. 10 Payments from employer-financed retirement benefits schemes and employer-financed pension only schemes](schedule/3/part/VI/paragraph/10.md)
