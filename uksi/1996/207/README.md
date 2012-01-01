@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2011-10-31, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2012-01-01, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2011-10-31
+Source: https://www.legislation.gov.uk/uksi/1996/207/2012-01-01
 
 ## Contents
 
@@ -200,6 +200,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2011-10-31
 - [reg. 3E Entitlement of a member of a joint-claim couple to a jobseeker’s allowance without a claim being made jointly by the couple](regulation/3E.md)
 - [reg. 3G Supply of information](regulation/3G.md)
 - [reg. 45A The contribution-based conditions and relevant earnings](regulation/45A.md)
+- [reg. 45B Relaxation of the first set of conditions](regulation/45B.md)
 - [reg. 47A Jobseeking periods: periods of interruption of employment](regulation/47A.md)
 - [reg. 55A Periods of sickness and persons receiving treatment outside Great Britain](regulation/55A.md)
 - [reg. 65A Attendance, information and evidence](regulation/65A.md)
