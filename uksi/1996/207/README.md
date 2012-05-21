@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2012-05-16, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2012-05-21, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2012-05-16
+Source: https://www.legislation.gov.uk/uksi/1996/207/2012-05-21
 
 ## Contents
 
@@ -186,8 +186,10 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2012-05-16
 - [reg. 148A](regulation/148A.md)
 - [reg. 14A Circumstances in which a person is to be treated as available](regulation/14A.md)
 - [reg. 17A Further circumstances in which a person is to be treated as available: full-time students participating in a qualifying course](regulation/17A.md)
+- [reg. 17B Further circumstances in which a person is to be treated as available: lone parents with children aged 5 not in full-time education](regulation/17B.md)
 - [reg. 18A Actively seeking employment in the period at the beginning of a claim](regulation/18A.md)
 - [reg. 21A Further circumstances in which a qualifying person is to be treated as actively seeking employment: full-time students participating in a qualifying course](regulation/21A.md)
+- [reg. 21B Further circumstances in which a person is to be treated as actively seeking employment: lone parents with children aged 5 not in full-time education](regulation/21B.md)
 - [reg. 23A Attendance by members of a joint-claim couple](regulation/23A.md)
 - [reg. 24A Alternative means of notifying changes of circumstances](regulation/24A.md)
 - [reg. 24B Information given electronically](regulation/24B.md)
