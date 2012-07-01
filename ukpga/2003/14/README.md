@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2012-04-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2012-07-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2012-04-01
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2012-07-01
 
 ## Contents
 
@@ -118,7 +118,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2012-04-01
     - [s. 72A Alternative property finance in Scotland: land sold to financial institution and person in common](section/72A.md)
     - [s. 73 Alternative property finance: land sold to financial institution and re-sold to person](section/73.md)
     - [s. 73A Sections 71A to 73: relationship with Schedule 7](section/73A.md)
-    - [s. 73AB Sections 71A to 72A: arrangements to transfer control of financial institution](section/73AB.md)
+    - [s. 73AB Section 71A: arrangements to transfer control of financial institution](section/73AB.md)
     - [s. 73B Exempt interests](section/73B.md)
     - [s. 73BA Meaning of “financial institution”](section/73BA.md)
     - [s. 73C Alternative finance investment bonds](section/73C.md)
