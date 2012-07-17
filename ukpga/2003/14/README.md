@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2012-07-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2012-07-17, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2012-07-01
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2012-07-17
 
 ## Contents
 
@@ -91,6 +91,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2012-07-01
     - [s. 54 Exceptions from deemed market value rule](section/54.md)
   - Amount of tax chargeable
     - [s. 55 Amount of tax chargeable: general](section/55.md)
+    - [s. 55A Amount of tax chargeable: higher rate for certain transactions](section/55A.md)
     - [s. 56 Amount of tax chargeable: rent](section/56.md)
   - Reliefs
     - [s. 57 Disadvantaged areas relief](section/57.md)
@@ -109,6 +110,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2012-07-01
     - [s. 65 Incorporation of limited liability partnership](section/65.md)
     - [s. 66 Transfers involving public bodies](section/66.md)
     - [s. 67 Transfer in consequence of reorganisation of parliamentary constituencies](section/67.md)
+    - [s. 67A Acquisitions by certain health service bodies](section/67A.md)
     - [s. 68 Charities relief](section/68.md)
     - [s. 69 Acquisition by bodies established for national purposes](section/69.md)
     - [s. 70 Right to buy transactions, shared ownership leases etc](section/70.md)
@@ -377,6 +379,24 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2012-07-01
     - [Sch. 4 para. 16C](schedule/4/paragraph/16C.md)
   - Arrangements involving public or educational bodies
     - [Sch. 4 para. 17](schedule/4/paragraph/17.md)
+- SCHEDULE 4A Stamp duty land tax: higher rate for certain transactions
+  - Meaning of “higher threshold interest”
+    - [Sch. 4A para. 1](schedule/4A/paragraph/1.md)
+  - Transactions involving a higher threshold interest
+    - [Sch. 4A para. 2](schedule/4A/paragraph/2.md)
+  - Amount of tax chargeable: higher rate for certain transactions
+    - [Sch. 4A para. 3](schedule/4A/paragraph/3.md)
+  - Acquisitions of interests in the same dwelling through different transactions
+    - [Sch. 4A para. 4](schedule/4A/paragraph/4.md)
+  - Property developers
+    - [Sch. 4A para. 5](schedule/4A/paragraph/5.md)
+  - Partnerships: application of paragraph 2 to certain transactions
+    - [Sch. 4A para. 6](schedule/4A/paragraph/6.md)
+  - Meaning of “dwelling”
+    - [Sch. 4A para. 7](schedule/4A/paragraph/7.md)
+    - [Sch. 4A para. 8](schedule/4A/paragraph/8.md)
+  - Interpretation
+    - [Sch. 4A para. 9](schedule/4A/paragraph/9.md)
 - SCHEDULE 5 Stamp duty land tax: amount of tax chargeable: rent
   - Introduction
     - [Sch. 5 para. 1](schedule/5/paragraph/1.md)
@@ -447,7 +467,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2012-07-01
   - [Sch. 6a para. 9 Meaning of “refurbishment” and “the permitted amount”](schedule/6a/paragraph/9.md)
   - [Sch. 6a para. 10 Connected companies etc](schedule/6a/paragraph/10.md)
   - [Sch. 6a para. 11 Withdrawal of relief under this Schedule](schedule/6a/paragraph/11.md)
-- SCHEDULE 6B Transfers involving multiple dwellings
+- Schedule 6B Transfers involving multiple dwellings
   - Introduction
     - [Sch. 6B para. 1](schedule/6B/paragraph/1.md)
   - Transactions to which this Schedule applies
