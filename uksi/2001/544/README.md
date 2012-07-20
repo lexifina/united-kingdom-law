@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2012-01-08, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2012-07-20, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2012-01-08
+Source: https://www.legislation.gov.uk/uksi/2001/544/2012-07-20
 
 ## Contents
 
@@ -107,6 +107,8 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2012-01-08
 - [art. 97 Disapplication of section 49(2) of the Act](article/97.md)
 - [art. 12A Information society services](article/12A.md)
 - [art. 18A Dealing by a company in its own shares](article/18A.md)
+- [art. 24A Bidding in emissions auctions](article/24A.md)
+- [art. 24B Miscellaneous exclusions](article/24B.md)
 - [art. 25A Arranging regulated mortgage contracts](article/25A.md)
 - [art. 25B Arranging regulated home reversion plans](article/25B.md)
 - [art. 25C Arranging regulated home purchase plans](article/25C.md)
@@ -150,6 +152,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2012-01-08
 - [art. 72F Interpretation](article/72F.md)
 - [art. 74A Electronic money](article/74A.md)
 - [art. 77A Alternative finance investment bonds](article/77A.md)
+- [art. 82A Greenhouse gas emissions allowances](article/82A.md)
 - [art. 88A Regulated home reversion plans](article/88A.md)
 - [art. 88B Regulated home purchase plans](article/88B.md)
 - [art. 88C Regulated sale and rent back agreements](article/88C.md)
