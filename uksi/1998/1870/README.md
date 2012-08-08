@@ -2,9 +2,9 @@
 
 S.I. 1998/1870. Made 1998-07-31.
 
-The files here are the text legislation.gov.uk publishes as in force from 2012-04-06, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2012-08-08, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1998/1870/2012-04-06
+Source: https://www.legislation.gov.uk/uksi/1998/1870/2012-08-08
 
 ## Contents
 
@@ -24,7 +24,7 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2012-04-06
 - [reg. 16 Account manager—appointment of tax representative](regulation/16.md)
 - [reg. 17 Account manager—withdrawal by Board of approval](regulation/17.md)
 - [reg. 18 Account manager—appeal against withdrawal of Board’s approval](regulation/18.md)
-- [reg. 19 Account manager ceasing to act](regulation/19.md)
+- [reg. 19 Account manager’s intention to make a bulk transfer of accounts or to cease to act as an account manager](regulation/19.md)
 - [reg. 20 Account manager ceasing to qualify](regulation/20.md)
 - [reg. 21 Transfers relating accounts other than junior ISA accounts](regulation/21.md)
 - [reg. 22 Exemption from tax of account income and gains](regulation/22.md)
@@ -49,6 +49,7 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2012-04-06
 - [reg. 2C Meaning of “registered contact” etc.](regulation/2C.md)
 - [reg. 2D Regulations that do not apply to junior ISA accounts](regulation/2D.md)
 - [reg. 2E Contracts entered into by or on behalf of a child who is 16 or over](regulation/2E.md)
+- [reg. 2F Special provision in respect of Looked After Children](regulation/2F.md)
 - [reg. 4A Repair of certain incompatible account and excess subscriptions - accounts other than junior ISA accounts](regulation/4A.md)
 - [reg. 4B Closure of cash account that is not a junior ISA account prior to the opening of the same type of account to be disregarded once](regulation/4B.md)
 - [reg. 4C Removal of insurance components at 6th April 2005](regulation/4C.md)
@@ -58,5 +59,18 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2012-04-06
 - [reg. 4ZC Inalienability of a junior ISA account](regulation/4ZC.md)
 - [reg. 4ZD Permitted withdrawals from a junior ISA account](regulation/4ZD.md)
 - [reg. 4ZE Permitted withdrawals from a junior ISA account where the named child is terminally ill](regulation/4ZE.md)
-- [reg. 5B Treatment of certain sums held in accounts managed by Keydata Investment Services Limited](regulation/5B.md)
 - [reg. 5C Treatment of certain sums held in dormant accounts](regulation/5C.md)
+- [reg. 5D Subscriptions disregarded for the purposes of the subscription limits in regulations 4ZA and 4ZB](regulation/5D.md)
+- [reg. 5DA Defaulted cash account subscription](regulation/5DA.md)
+- [reg. 5DB Defaulted investment subscription](regulation/5DB.md)
+- [reg. 5DC Default event in respect of cash account](regulation/5DC.md)
+- [reg. 5DD Defaulted investment payment](regulation/5DD.md)
+- [reg. 5DE Additional permitted subscription to a junior ISA account](regulation/5DE.md)
+- [reg. 5DF Information required by regulation 5D](regulation/5DF.md)
+- [reg. 5DG Single regulation 5D subscription](regulation/5DG.md)
+- [reg. 5DH Default event or default investment payment occurring in the period beginning on 6th April 2011 and ending on 7th August 2012](regulation/5DH.md)
+- [reg. 5DI Special provision in respect of Lehman Brothers investments and Keydata investments](regulation/5DI.md)
+- [reg. 5DJ Special application of regulations 5DB, 5DD, 5DF and 5DH in respect of a Lehman Brothers investment](regulation/5DJ.md)
+- [reg. 5DK Deemed defaulted investment payment in respect of a Lehman Brothers investment](regulation/5DK.md)
+- [reg. 5DL Specified amount for the purposes of a defaulted investment subscription in respect of a Lehman Brothers investment](regulation/5DL.md)
+- [reg. 5DM Special application of regulations 5DJ to 5DL in respect of a Keydata investment](regulation/5DM.md)
