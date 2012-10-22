@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2012-08-01, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2012-10-22, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2012-08-01
+Source: https://www.legislation.gov.uk/uksi/1996/207/2012-10-22
 
 ## Contents
 
@@ -35,9 +35,6 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2012-08-01
 - [reg. 25 Entitlement ceasing on a failure to comply](regulation/25.md)
 - [reg. 26 Time at which entitlement is to cease](regulation/26.md)
 - [reg. 27 Where entitlement is not to cease under regulation 25(1)(c)](regulation/27.md)
-- [reg. 28 Matters to be taken into account in determining whether a claimant has good cause for failing to comply with a notice under regulation 23](regulation/28.md)
-- [reg. 29 Matters to be taken into account in determining whether a claimant has good cause for failing to provide a signed declaration](regulation/29.md)
-- [reg. 30 Circumstances in which a claimant is to be regarded as having good cause for failing to comply with a notification under regulation 23 or 23A](regulation/30.md)
 - [reg. 31 Contents of Jobseeker’s Agreement](regulation/31.md)
 - [reg. 32 Back-dating of a Jobseeker’s Agreement ...](regulation/32.md)
 - [reg. 33 Notification of Determinations and Directions under Section 9](regulation/33.md)
@@ -71,11 +68,10 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2012-08-01
 - [reg. 66 The jobseeker’s agreement](regulation/66.md)
 - [reg. 67 Sanctions](regulation/67.md)
 - [reg. 68 Reduced amount of allowance](regulation/68.md)
-- [reg. 69 Prescribed period for purposes of section 19(2)](regulation/69.md)
-- [reg. 70 Sanctions of discretionary length](regulation/70.md)
+- [reg. 69 The period of a reduction under section 19: higher-level sanctions](regulation/69.md)
+- [reg. 70 The amount of a reduction under section 19 and 19A and regulation 69B](regulation/70.md)
 - [reg. 71 Voluntary Redundancy](regulation/71.md)
-- [reg. 72 Good Cause for the purposes of section 19(5)(a) and (6)(c) and (d)](regulation/72.md)
-- [reg. 73 Good Cause for the purposes of section 19(5)(b)](regulation/73.md)
+- [reg. 72 Good reason for the purpose of section 19(2)(c) and (d) and 19A(2)(c)](regulation/72.md)
 - [reg. 74 Person of prescribed description for the purpose of section 20(3)](regulation/74.md)
 - [reg. 75 Interpretation](regulation/75.md)
 - [reg. 76 Persons of a prescribed description](regulation/76.md)
@@ -174,9 +170,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2012-08-01
 - [reg. 136B Treatment of fee loans](regulation/136B.md)
 - [reg. 137a Further disregard of student’s income](regulation/137a.md)
 - [reg. 13A Additional restrictions on availability for lone parents](regulation/13A.md)
-- [reg. 140A Period when a person is not a person in hardship](regulation/140A.md)
 - [reg. 146A Meaning of “couple in hardship”](regulation/146A.md)
-- [reg. 146B Period when a joint-claim couple is not in hardship](regulation/146B.md)
 - [reg. 146C Circumstances in which a joint-claim jobseeker’s allowance is payable where a joint-claim couple is a couple in hardship](regulation/146C.md)
 - [reg. 146D Further circumstances in which a joint-claim jobseeker’s allowance is payable to a couple in hardship](regulation/146D.md)
 - [reg. 146E Conditions for hardship payments to a joint-claim couple](regulation/146E.md)
@@ -193,8 +187,6 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2012-08-01
 - [reg. 23A Attendance by members of a joint-claim couple](regulation/23A.md)
 - [reg. 24A Alternative means of notifying changes of circumstances](regulation/24A.md)
 - [reg. 24B Information given electronically](regulation/24B.md)
-- [reg. 27A Circumstances in which an allowance is not to be payable](regulation/27A.md)
-- [reg. 27B Prescribed period for the purposes of regulation 27A](regulation/27B.md)
 - [reg. 2A Disapplication of section 1(1A) of the Administration Act](regulation/2A.md)
 - [reg. 3A Prescribed description of a joint-claim couple for the purposes of section 1(4)](regulation/3A.md)
 - [reg. 3B Entitlement of a former joint-claim couple to a jobseeker’s allowance](regulation/3B.md)
@@ -207,9 +199,12 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2012-08-01
 - [reg. 47A Jobseeking periods: periods of interruption of employment](regulation/47A.md)
 - [reg. 55A Periods of sickness and persons receiving treatment outside Great Britain](regulation/55A.md)
 - [reg. 65A Attendance, information and evidence](regulation/65A.md)
-- [reg. 73A Just cause for the purpose of sections 19(6)(b) and 20A(2)(e)](regulation/73A.md)
+- [reg. 69A The period of a reduction under section 19A: Other sanctions](regulation/69A.md)
+- [reg. 69B The period of a reduction under section 19B: Claimants ceasing to be available for employment etc.](regulation/69B.md)
+- [reg. 70A Cases in which no reduction is to be made under section 19 or 19A](regulation/70A.md)
+- [reg. 70B Sanctionable failures under section 19: schemes under section 17A(1)](regulation/70B.md)
+- [reg. 70C Application of a reduction to a new award](regulation/70C.md)
 - [reg. 74A Person in receipt of a training allowance](regulation/74A.md)
-- [reg. 74B Reduced allowance where one member of a joint-claim couple is subject to a sanction](regulation/74B.md)
 - [reg. 85A Special cases: supplemental – persons from abroad](regulation/85A.md)
 - [reg. 86A Applicable amounts for joint-claim couples](regulation/86A.md)
 - [reg. 86B Applicable amounts for joint-claim couples: polygamous marriages](regulation/86B.md)
