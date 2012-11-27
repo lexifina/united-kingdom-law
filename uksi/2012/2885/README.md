@@ -2,9 +2,9 @@
 
 S.I. 2012/2885. Made 2012-11-16.
 
-The files here are the instrument as made. This is the oldest version in this history; later versions follow it.
+The files here are the text legislation.gov.uk publishes as in force from 2012-11-27, one file per provision. Earlier versions, from 2012-11-16, are in the history before it: `git log -- uksi/2012/2885` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2012/2885/made
+Source: https://www.legislation.gov.uk/uksi/2012/2885/2012-11-27
 
 ## Contents
 
@@ -153,12 +153,12 @@ Source: https://www.legislation.gov.uk/uksi/2012/2885/made
 - [Sch. 6, para. 32](schedule/6/paragraph/32.md)
 - [Sch. 6, para. 33](schedule/6/paragraph/33.md)
 - [Sch. 7, para. 1 Procedure by which a person may apply for a reduction under an authority’s scheme](schedule/7/paragraph/1.md)
-- [Sch. 7, para. 2 Procedure by which a person may apply for a reduction under an authority’s scheme](schedule/7/paragraph/2.md)
-- [Sch. 7, para. 3 Procedure by which a person may apply for a reduction under an authority’s scheme](schedule/7/paragraph/3.md)
-- [Sch. 7, para. 4 Procedure by which a person may apply for a reduction under an authority’s scheme](schedule/7/paragraph/4.md)
-- [Sch. 7, para. 5 Procedure by which a person may apply for a reduction under an authority’s scheme](schedule/7/paragraph/5.md)
-- [Sch. 7, para. 6 Procedure by which a person may apply for a reduction under an authority’s scheme](schedule/7/paragraph/6.md)
-- [Sch. 7, para. 7 Procedure by which a person may apply for a reduction under an authority’s scheme](schedule/7/paragraph/7.md)
+- [Sch. 7, para. 2](schedule/7/paragraph/2.md)
+- [Sch. 7, para. 3](schedule/7/paragraph/3.md)
+- [Sch. 7, para. 4](schedule/7/paragraph/4.md)
+- [Sch. 7, para. 5](schedule/7/paragraph/5.md)
+- [Sch. 7, para. 6](schedule/7/paragraph/6.md)
+- [Sch. 7, para. 7](schedule/7/paragraph/7.md)
 - [Sch. 7, para. 8 Procedure by which a person may appeal against certain decisions of the authority](schedule/7/paragraph/8.md)
 - [Sch. 7, para. 9 Procedure for an application to the authority for a reduction under section 13A(1)(c) of the 1992 Act](schedule/7/paragraph/9.md)
 - [Sch. 7, para. 10 Interpretation](schedule/7/paragraph/10.md)
