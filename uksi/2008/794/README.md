@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2012-11-08, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2012-12-03, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2012-11-08
+Source: https://www.legislation.gov.uk/uksi/2008/794/2012-12-03
 
 ## Contents
 
@@ -162,6 +162,10 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2012-11-08
 - [reg. 2A Disapplication of section 1(1A) of the Social Security Administration Act 1992](regulation/2A.md)
 - [reg. 32A Claimants to be treated as not having limited capability for work at the end of the period covered by medical evidence](regulation/32A.md)
 - [reg. 35A Relevant linked cases – limited capability for work-related activity](regulation/35A.md)
+- [reg. 64A Hardship payments](regulation/64A.md)
+- [reg. 64B Circumstances in which a claimant is to be treated as being in hardship](regulation/64B.md)
+- [reg. 64C Matters to be taken into account in determining hardship](regulation/64C.md)
+- [reg. 64D The amount of a hardship payment](regulation/64D.md)
 - [reg. 72A Financial Assistance Scheme](regulation/72A.md)
 - [reg. 7A Conditions relating to national insurance and relevant earnings](regulation/7A.md)
 - [Sch. 1, para. 1](schedule/1/paragraph/1.md)
