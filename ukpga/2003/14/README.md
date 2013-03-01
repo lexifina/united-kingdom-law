@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2013-01-31, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2013-03-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2013-01-31
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2013-03-01
 
 ## Contents
 
@@ -488,6 +488,10 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2013-01-31
       - [Sch. 7 para. 1](schedule/7/paragraph/1.md)
     - Restrictions on availability of group relief
       - [Sch. 7 para. 2](schedule/7/paragraph/2.md)
+    - Certain arrangements not within paragraph 2
+      - [Sch. 7 para. 2n1](schedule/7/paragraph/2n1.md)
+    - Certain mortgage arrangements not within paragraph 2
+      - [Sch. 7 para. 2n2](schedule/7/paragraph/2n2.md)
     - Withdrawal of group relief
       - [Sch. 7 para. 3](schedule/7/paragraph/3.md)
     - Cases in which group relief not withdrawn
