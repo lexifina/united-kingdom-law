@@ -2,9 +2,9 @@
 
 S.S.I. 2012/303. Made 2012-11-07.
 
-The files here are the text legislation.gov.uk publishes as in force from 2013-01-28, one file per provision. Earlier versions, from 2012-11-07, are in the history before it: `git log -- ssi/2012/303` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2013-03-18, one file per provision. Earlier versions, from 2012-11-07, are in the history before it: `git log -- ssi/2012/303` lists them.
 
-Source: https://www.legislation.gov.uk/ssi/2012/303/2013-01-28
+Source: https://www.legislation.gov.uk/ssi/2012/303/2013-03-18
 
 ## Contents
 
@@ -131,6 +131,7 @@ Source: https://www.legislation.gov.uk/ssi/2012/303/2013-01-28
 - [Sch. 1, para. 27](schedule/1/paragraph/27.md)
 - [Sch. 1, para. 28 Amount of transitional addition](schedule/1/paragraph/28.md)
 - [Sch. 1, para. 29](schedule/1/paragraph/29.md)
+- [Sch. 1, para. 30 Interpretation of Part 6](schedule/1/paragraph/30.md)
 - [Sch. 2, para. 1](schedule/2/paragraph/1.md)
 - [Sch. 2, para. 2](schedule/2/paragraph/2.md)
 - [Sch. 2, para. 3](schedule/2/paragraph/3.md)
