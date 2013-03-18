@@ -2,9 +2,9 @@
 
 S.S.I. 2012/319. Made 2012-11-21.
 
-The files here are the text legislation.gov.uk publishes as in force from 2013-01-28, one file per provision. Earlier versions, from 2012-11-21, are in the history before it: `git log -- ssi/2012/319` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2013-03-18, one file per provision. Earlier versions, from 2012-11-21, are in the history before it: `git log -- ssi/2012/319` lists them.
 
-Source: https://www.legislation.gov.uk/ssi/2012/319/2013-01-28
+Source: https://www.legislation.gov.uk/ssi/2012/319/2013-03-18
 
 ## Contents
 
@@ -79,6 +79,7 @@ Source: https://www.legislation.gov.uk/ssi/2012/319/2013-01-28
 - [reg. 69 Duty to notify changes of circumstances](regulation/69.md)
 - [reg. 70 Alternative means of notifying changes of circumstances](regulation/70.md)
 - [reg. 71 Electronic communication](regulation/71.md)
+- [reg. 72 Transitional provision](regulation/72.md)
 - [Sch. 1, para. 1](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2](schedule/1/paragraph/2.md)
 - [Sch. 1, para. 3](schedule/1/paragraph/3.md)
