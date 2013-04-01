@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2012-07-20, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2013-04-01, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2012-07-20
+Source: https://www.legislation.gov.uk/uksi/2001/544/2013-04-01
 
 ## Contents
 
@@ -103,7 +103,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2012-07-20
 - [art. 93 Duty to maintain a record of unauthorised persons carrying on insurance mediation activities](article/93.md)
 - [art. 94 Members of designated professional bodies](article/94.md)
 - [art. 95 Exclusion from record where not fit and proper to carry on insurance mediation activities](article/95.md)
-- [art. 96 Exclusion from the record where Authority has exercised its powers under Part XX of the Act](article/96.md)
+- [art. 96 Exclusion from the record where FCA has exercised its powers under Part XX of the Act](article/96.md)
 - [art. 97 Disapplication of section 49(2) of the Act](article/97.md)
 - [art. 12A Information society services](article/12A.md)
 - [art. 18A Dealing by a company in its own shares](article/18A.md)
@@ -117,6 +117,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2012-07-20
 - [art. 28A Arranging contracts, plans or agreements to which the arranger is a party](article/28A.md)
 - [art. 29A Arrangements made in the course of administration by authorised person](article/29A.md)
 - [art. 33A Introducing to authorised persons etc.](article/33A.md)
+- [art. 35A Trade repositories](article/35A.md)
 - [art. 39A Assisting in the administration and performance of a contract of insurance](article/39A.md)
 - [art. 39B Claims management on behalf of an insurer etc.](article/39B.md)
 - [art. 39C Other exclusions](article/39C.md)
@@ -163,7 +164,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2012-07-20
 - [art. 9BA](article/9BA.md)
 - [art. 9C Persons certified as small issuers etc.](article/9C.md)
 - [art. 9D Applications for certificates](article/9D.md)
-- [art. 9E Revocation of certificate on Authority’s own initiative](article/9E.md)
+- [art. 9E Revocation of certificate on FCA’s own initiative](article/9E.md)
 - [art. 9F Revocation of certificate on request](article/9F.md)
 - [art. 9G Obtaining information from certified persons etc.](article/9G.md)
 - [art. 9H Rules prohibiting the issue of electronic money at a discount](article/9H.md)
