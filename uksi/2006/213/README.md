@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2013-02-12, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2013-04-01, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2013-02-12
+Source: https://www.legislation.gov.uk/uksi/2006/213/2013-04-01
 
 ## Contents
 
@@ -129,6 +129,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2013-02-12
 - [reg. 114A Information to be provided to rent officers](regulation/114A.md)
 - [reg. 121A Supply of benefit administration information between authorities](regulation/121A.md)
 - [reg. 12B Eligible rent](regulation/12B.md)
+- [reg. 12BA Eligible rent and maximum rent (social sector)](regulation/12BA.md)
 - [reg. 12C Eligible rent and maximum rent](regulation/12C.md)
 - [reg. 12D Eligible rent and maximum rent (LHA)](regulation/12D.md)
 - [reg. 12M Transitional protection – reduction in LHA](regulation/12M.md)
@@ -151,6 +152,8 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2013-02-12
 - [reg. 88A Notice of changes of circumstances given electronically](regulation/88A.md)
 - [reg. 88ZA Alternative means of notifying changes of circumstances](regulation/88ZA.md)
 - [reg. 91A Cases in which payments to a housing authority are to take the form of a rent allowance](regulation/91A.md)
+- [reg. A13 When a maximum rent (social sector) is to be determined](regulation/A13.md)
+- [reg. B13 Determination of a maximum rent (social sector)](regulation/B13.md)
 - [Sch. 1, para. 1 Ineligible service charges](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2 Amount ineligible for meals](schedule/1/paragraph/2.md)
 - [Sch. 1, para. 3 Amount of ineligible charges](schedule/1/paragraph/3.md)
@@ -276,7 +279,6 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2013-02-12
 - [Sch. 5, para. 47](schedule/5/paragraph/47.md)
 - [Sch. 5, para. 49](schedule/5/paragraph/49.md)
 - [Sch. 5, para. 50](schedule/5/paragraph/50.md)
-- [Sch. 5, para. 51](schedule/5/paragraph/51.md)
 - [Sch. 5, para. 52](schedule/5/paragraph/52.md)
 - [Sch. 5, para. 53](schedule/5/paragraph/53.md)
 - [Sch. 5, para. 54](schedule/5/paragraph/54.md)
