@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2013-04-01, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2013-04-02, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2013-04-01
+Source: https://www.legislation.gov.uk/uksi/1996/207/2013-04-02
 
 ## Contents
 
@@ -352,6 +352,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2013-04-01
 - [Sch. 7, para. 26A](schedule/7/paragraph/26A.md)
 - [Sch. 7, para. 2A](schedule/7/paragraph/2A.md)
 - [Sch. 7, para. 31A](schedule/7/paragraph/31A.md)
+- [Sch. 7, para. 33A](schedule/7/paragraph/33A.md)
 - [Sch. 7, para. 6A](schedule/7/paragraph/6A.md)
 - [Sch. 7, para. 6B](schedule/7/paragraph/6B.md)
 - [Sch. 7, para. 6C](schedule/7/paragraph/6C.md)
@@ -415,6 +416,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2013-04-01
 - [Sch. 8, para. 60](schedule/8/paragraph/60.md)
 - [Sch. 8, para. 61](schedule/8/paragraph/61.md)
 - [Sch. 8, para. 17A](schedule/8/paragraph/17A.md)
+- [Sch. 8, para. 23A](schedule/8/paragraph/23A.md)
 - [Sch. 8, para. 37A](schedule/8/paragraph/37A.md)
 - [Sch. 8, para. 52n1](schedule/8/paragraph/52n1.md)
 - [Sch. 8, para. 61A](schedule/8/paragraph/61A.md)
