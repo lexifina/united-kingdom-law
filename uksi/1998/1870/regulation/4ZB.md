@@ -2,14 +2,14 @@
 title: Individual Savings Account Regulations 1998, reg. 4ZB
 heading: Subscriptions to a junior ISA account
 status: In force
-extent:
-version: 2011-11-01
-source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/4ZB/2011-11-01
+extent: E+W+S+N.I.
+version: 2013-04-06
+source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/4ZB/2013-04-06
 ---
 
 # 4ZB Subscriptions to a junior ISA account
 
-(1) Any person may subscribe to a junior ISA account provided the overall amount subscribed by that person and any other person for any year in respect of the same named child does not exceed £3,600.
+(1) Any person may subscribe to a junior ISA account provided the overall amount subscribed by that person and any other person for any year in respect of the same named child does not exceed £3,720.
 
 (2) An amount paid to a junior ISA account in excess of the amount mentioned in paragraph (1) is not an amount subscribed to a junior ISA account and must not be held in that account.
 
