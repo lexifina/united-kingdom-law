@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2012-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2013-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2012-04-06
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2013-04-06
 
 ## Contents
 
@@ -164,9 +164,12 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2012-04-06
 - [reg. 49A Conditions relating to Class 3 contributions: transfers to the Communities’ pension scheme](regulation/49A.md)
 - [reg. 50A Class 3 contributions: tax years 1996-97 to 2001-02](regulation/50A.md)
 - [reg. 50B Class 3 contributions: tax years 1993-94 to 2007-08](regulation/50B.md)
+- [reg. 50C Class 3 contributions: tax years 2006-07 to 2015-16: unavailability of pension statements 2013-14 to 2016-17](regulation/50C.md)
 - [reg. 52A Return of contributions paid in excess of maxima prescribed in regulation 21](regulation/52A.md)
 - [reg. 55A Repayment of Class 1A contributions: certain earnings no longer treated as earnings for income tax purposes](regulation/55A.md)
 - [reg. 61A Voluntary Class 2 contributions: tax years 1993-94 to 2007-08](regulation/61A.md)
+- [reg. 61B Voluntary Class 2 contributions: tax years 2006-07 to 2015-16: unavailability of pension statements 2013-14 to 2016-17](regulation/61B.md)
+- [reg. 63A Collection of unpaid Class 2 contributions through PAYE code](regulation/63A.md)
 - [reg. 65A Amount of Class 3 contributions payable by virtue of regulation 50A](regulation/65A.md)
 - [reg. 65B Amount of Class 3 contributions payable after issue of a full gender recognition certificate](regulation/65B.md)
 - [reg. 65C Late payment of voluntary Class 2 and 3 contributions for tax year 2005-06](regulation/65C.md)
@@ -216,6 +219,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2012-04-06
 - [Sch. 3, para. 20 Up-Front Childcare Fund payments](schedule/3/paragraph/20.md)
 - [Sch. 3, para. 21 Better off in Work Credit payments](schedule/3/paragraph/21.md)
 - [Sch. 3, para. 22 Fees relating to the Protection of Vulnerable Groups (Scotland) Scheme](schedule/3/paragraph/22.md)
+- [Sch. 3, para. 10A Armed forces early departure scheme payments](schedule/3/paragraph/10A.md)
 - [Sch. 3, para. 12B HM Forces’ Council Tax Relief](schedule/3/paragraph/12B.md)
 - [Sch. 3, para. 12C HM Forces’ Continuity of Education Allowance](schedule/3/paragraph/12C.md)
 - [Sch. 3, para. 15A Experts seconded to a body of the European Union](schedule/3/paragraph/15A.md)
@@ -254,7 +258,6 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2012-04-06
 - [Sch. 3, para. 8](schedule/3/part/V/paragraph/8.md)
 - [Sch. 3, para. 5A](schedule/3/part/V/paragraph/5A.md)
 - [Sch. 3, para. 5B](schedule/3/part/V/paragraph/5B.md)
-- [Sch. 3, para. 6A Meal vouchers](schedule/3/part/V/paragraph/6A.md)
 - [Sch. 3, para. 1 Pension payments and pension contributions disregarded](schedule/3/part/VI/paragraph/1.md)
 - [Sch. 3, para. 2 Contributions to, and benefits from, registered pension schemes](schedule/3/part/VI/paragraph/2.md)
 - [Sch. 3, para. 3 Migrant member relief and corresponding relief etc.](schedule/3/part/VI/paragraph/3.md)
@@ -350,13 +353,23 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2012-04-06
 - [Sch. 4, para. 30 Provisions for direct payment](schedule/4/paragraph/30.md)
 - [Sch. 4, para. 31 Direct collection involving deductions working sheets](schedule/4/paragraph/31.md)
 - [Sch. 4, para. 11A Payments of earnings-related contributions in respect of retrospective earnings](schedule/4/paragraph/11A.md)
-- [Sch. 4, para. 11ZA Payments to and recoveries from HMRC for each tax period by Real Time Information employers: returns under paragraph 21E(6)](schedule/4/paragraph/11ZA.md)
+- [Sch. 4, para. 11ZA Payments to and recoveries from HMRC for each tax period by Real Time Information employers: returns under paragraph 21E(6) or 21EA(3)](schedule/4/paragraph/11ZA.md)
+- [Sch. 4, para. 12A Information about payments to the employee, etc](schedule/4/paragraph/12A.md)
+- [Sch. 4, para. 12B Information about payments to the employee, etc](schedule/4/paragraph/12B.md)
+- [Sch. 4, para. 12C Information about payments to the employee, etc](schedule/4/paragraph/12C.md)
+- [Sch. 4, para. 12D Information about payments to the employee, etc](schedule/4/paragraph/12D.md)
 - [Sch. 4, para. 17A Application of paragraphs 16 and 17 in cases of wilful failure to pay](schedule/4/paragraph/17A.md)
 - [Sch. 4, para. 21A Real time returns of information about payments of general earnings](schedule/4/paragraph/21A.md)
+- [Sch. 4, para. 21AA Employees in respect of whom employer is not required to maintain a deductions worksheet](schedule/4/paragraph/21AA.md)
+- [Sch. 4, para. 21AB Employees paid in specified circumstances](schedule/4/paragraph/21AB.md)
+- [Sch. 4, para. 21AC Paragraphs 21AA and 21AB: supplementary](schedule/4/paragraph/21AC.md)
+- [Sch. 4, para. 21AD Benefits and expenses – returns under regulations 85 to 87 of the PAYE Regulations](schedule/4/paragraph/21AD.md)
 - [Sch. 4, para. 21B Modification of the requirements of paragraph 21A: notional payments](schedule/4/paragraph/21B.md)
 - [Sch. 4, para. 21C Relationship between paragraph 21A and aggregation of earnings](schedule/4/paragraph/21C.md)
+- [Sch. 4, para. 21CA Notifications of payments of general earnings to and by providers of certain electronic payment methods](schedule/4/paragraph/21CA.md)
 - [Sch. 4, para. 21D Exceptions to paragraph 21A](schedule/4/paragraph/21D.md)
 - [Sch. 4, para. 21E Returns under paragraphs 21A and 21D: amendments](schedule/4/paragraph/21E.md)
+- [Sch. 4, para. 21EA Failure to make a return under paragraph 21A or 21D](schedule/4/paragraph/21EA.md)
 - [Sch. 4, para. 21F Additional information about payments](schedule/4/paragraph/21F.md)
 - [Sch. 4, para. 26A Certificate of employer’s liability to pay contributions after inspection of documents](schedule/4/paragraph/26A.md)
 - [Sch. 4, para. 29A Interpretation of this Part](schedule/4/paragraph/29A.md)
@@ -382,6 +395,8 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2012-04-06
 - [Sch. 4, para. 29V Appeals](schedule/4/paragraph/29V.md)
 - [Sch. 4, para. 29W Appeals: further provision for cases which fall within paragraph 29R(2)](schedule/4/paragraph/29W.md)
 - [Sch. 4, para. 29X Offence](schedule/4/paragraph/29X.md)
+- [Sch. 4, para. 30A Application of paragraphs 31 and 31A](schedule/4/paragraph/30A.md)
+- [Sch. 4, para. 31A Direct collection involving deductions working sheets on and after 6th April 2014](schedule/4/paragraph/31A.md)
 - [Sch. 4, para. 4A Intermediaries](schedule/4/paragraph/4A.md)
 - [Sch. 5, para. 1](schedule/5/paragraph/1.md)
 - [Sch. 5, para. 2](schedule/5/paragraph/2.md)
@@ -415,6 +430,8 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2012-04-06
 - [Sch. 4A, para. 16 Information about additional statutory paternity pay](schedule/4A/paragraph/16.md)
 - [Sch. 4A, para. 17 Information about additional statutory paternity pay](schedule/4A/paragraph/17.md)
 - [Sch. 4A, para. 18 Information about statutory adoption pay](schedule/4A/paragraph/18.md)
+- [Sch. 4A, para. 2A](schedule/4A/paragraph/2A.md)
+- [Sch. 4A, para. 3A Information about payments to the employee, etc](schedule/4A/paragraph/3A.md)
 - [Sch. 4B, para. 1](schedule/4B/paragraph/1.md)
 - [Sch. 4B, para. 2 Deductions in respect of statutory payments](schedule/4B/paragraph/2.md)
 - [Sch. 4B, para. 3 Deductions in respect of statutory payments](schedule/4B/paragraph/3.md)
