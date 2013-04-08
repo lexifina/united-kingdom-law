@@ -2,9 +2,9 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2013-04-01, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2013-04-08, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/1994/22/2013-04-01
+Source: https://www.legislation.gov.uk/ukpga/1994/22/2013-04-08
 
 ## Contents
 
@@ -44,7 +44,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2013-04-01
   - Registration
     - [s. 21 Registration of vehicles.](section/21.md)
     - [s. 22 Registration regulations.](section/22.md)
-    - [s. 22ZA Nil licences for vehicles for disabled persons: information](section/22ZA.md)
+    - [s. 22ZA ... Licences for vehicles for disabled persons: information](section/22ZA.md)
     - [s. 22A Vehicle identity checks](section/22A.md)
   - Registration marks
     - [s. 23 Registration marks.](section/23.md)
@@ -131,6 +131,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2013-04-01
 - SCHEDULE 1 Annual rates of duty
   - Part I General
     - [Sch. 1 para. 1](schedule/1/paragraph/1.md)
+    - [Sch. 1 para. 1ZA](schedule/1/paragraph/1ZA.md)
   - Part IA Light passenger vehicles: graduated rates of duty
     - Vehicles to which this Part applies
       - [Sch. 1 para. 1A](schedule/1/paragraph/1A.md)
