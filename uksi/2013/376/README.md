@@ -2,9 +2,9 @@
 
 S.I. 2013/376. Made 2013-02-25.
 
-The files here are the instrument as made. This is the oldest version in this history; later versions follow it.
+The files here are the text legislation.gov.uk publishes as in force from 2013-04-29, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/376/made
+Source: https://www.legislation.gov.uk/uksi/2013/376/2013-04-29
 
 ## Contents
 
@@ -127,6 +127,7 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/made
 - [reg. 117 The period of hardship payments](regulation/117.md)
 - [reg. 118 The amount of hardship payments](regulation/118.md)
 - [reg. 119 Recoverability of hardship payments](regulation/119.md)
+- [reg. 4A Responsibility for children looked after by a local authority](regulation/4A.md)
 - [Sch. 1, para. 1 Interpretation](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2 Rent payments](schedule/1/paragraph/2.md)
 - [Sch. 1, para. 3 Payments excluded from being rent payments](schedule/1/paragraph/3.md)
@@ -165,7 +166,7 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/made
 - [Sch. 4, para. 9 Extended benefit unit of a renter for purposes of this Schedule](schedule/4/paragraph/9.md)
 - [Sch. 4, para. 10 Number of bedrooms to which a renter is entitled](schedule/4/paragraph/10.md)
 - [Sch. 4, para. 11 Temporary absence of member of renter’s extended benefit unit](schedule/4/paragraph/11.md)
-- [Sch. 4, para. 12 Additional room where renter requires overnight care](schedule/4/paragraph/12.md)
+- [Sch. 4, para. 12 Additional room...](schedule/4/paragraph/12.md)
 - [Sch. 4, para. 13 Housing cost contributions](schedule/4/paragraph/13.md)
 - [Sch. 4, para. 14 Amount of housing cost contributions](schedule/4/paragraph/14.md)
 - [Sch. 4, para. 15 Exempt renters](schedule/4/paragraph/15.md)
