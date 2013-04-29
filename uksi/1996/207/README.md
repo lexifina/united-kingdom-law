@@ -2,13 +2,13 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2013-04-08, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2013-04-29, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2013-04-08
+Source: https://www.legislation.gov.uk/uksi/1996/207/2013-04-29
 
 ## Contents
 
-- [reg. 1 Citation, commencement and interpretation](regulation/1.md)
+- [reg. 1 Citation, commencement, interpretation and application](regulation/1.md)
 - [reg. 2 Definition of non-dependant](regulation/2.md)
 - [reg. 3 Meanings of certain expressions used in the Jobseekers Act 1995](regulation/3.md)
 - [reg. 4 Interpretation of Parts II, IV and V](regulation/4.md)
