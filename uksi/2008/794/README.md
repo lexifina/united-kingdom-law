@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2013-04-29, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2013-06-20, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2013-04-29
+Source: https://www.legislation.gov.uk/uksi/2008/794/2013-06-20
 
 ## Contents
 
@@ -132,7 +132,7 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2013-04-29
 - [reg. 138 Treatment of payments from access funds](regulation/138.md)
 - [reg. 139 Treatment of fee loans](regulation/139.md)
 - [reg. 140 Disregard of contribution](regulation/140.md)
-- [reg. 141](regulation/141.md)
+- [reg. 141 Further disregard of student’s income](regulation/141.md)
 - [reg. 142 Income treated as capital](regulation/142.md)
 - [reg. 143 Disregard of changes occurring during summer vacation](regulation/143.md)
 - [reg. 144 Waiting days](regulation/144.md)
