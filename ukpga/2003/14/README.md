@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2013-04-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2013-07-17, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2013-04-01
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2013-07-17
 
 ## Contents
 
@@ -77,7 +77,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2013-04-01
     - [s. 43 Land transactions](section/43.md)
     - [s. 44 Contract and conveyance](section/44.md)
     - [s. 44A Contract providing for conveyance to third party](section/44A.md)
-    - [s. 45 Contract and conveyance: effect of transfer of rights](section/45.md)
+    - [s. 45 Transactions entered into before completion of contract](section/45.md)
     - [s. 45A Contract providing for conveyance to third party: effect of transfer of rights](section/45A.md)
     - [s. 46 Options and rights of pre-emption](section/46.md)
     - [s. 47 Exchanges](section/47.md)
@@ -139,6 +139,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2013-04-01
     - [s. 79 Registration of land transactions etc](section/79.md)
     - [s. 80 Adjustment where contingency ceases or consideration is ascertained](section/80.md)
     - [s. 81 Further return where relief withdrawn](section/81.md)
+    - [s. 81ZA Alternative finance arrangements: return where relief withdrawn](section/81ZA.md)
     - [s. 81A Return or further return in consequence of later linked transaction](section/81A.md)
     - [s. 81B Declaration by person authorised to act on behalf of individual](section/81B.md)
     - [s. 82 Loss or destruction of, or damage to, return etc](section/82.md)
@@ -321,6 +322,49 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2013-04-01
     - [Sch. 2 para. 3](schedule/2/paragraph/3.md)
   - The special accounting scheme
     - [Sch. 2 para. 4](schedule/2/paragraph/4.md)
+- SCHEDULE 2A Transactions entered into before completion of contract
+  - Pre-completion transactions
+    - [Sch. 2A para. 1](schedule/2A/paragraph/1.md)
+  - Other key expressions
+    - [Sch. 2A para. 2](schedule/2A/paragraph/2.md)
+  - Tax not charged on transferee by reason of the pre-completion transaction
+    - [Sch. 2A para. 3](schedule/2A/paragraph/3.md)
+  - Assignments of rights: application of rules about completion and consideration
+    - [Sch. 2A para. 4](schedule/2A/paragraph/4.md)
+  - Assignment of rights: transferor treated as making separate acquisition
+    - [Sch. 2A para. 5](schedule/2A/paragraph/5.md)
+  - Paragraph 5: effect of rescission etc following substantial performance
+    - [Sch. 2A para. 6](schedule/2A/paragraph/6.md)
+  - Assignment of rights relating to part only of subject-matter of original contract
+    - [Sch. 2A para. 7](schedule/2A/paragraph/7.md)
+  - Assignment of rights: references to “the vendor”
+    - [Sch. 2A para. 8](schedule/2A/paragraph/8.md)
+  - Free-standing transfers: consideration and substantial performance
+    - [Sch. 2A para. 9](schedule/2A/paragraph/9.md)
+  - Meaning of “the vendor”: cases involving free-standing transfers
+    - [Sch. 2A para. 10](schedule/2A/paragraph/10.md)
+  - Paragraph 10: “the first appropriate transaction” and “the original contract”
+    - [Sch. 2A para. 11](schedule/2A/paragraph/11.md)
+  - Minimum consideration rule
+    - [Sch. 2A para. 12](schedule/2A/paragraph/12.md)
+  - The first minimum amount
+    - [Sch. 2A para. 13](schedule/2A/paragraph/13.md)
+  - The second minimum amount
+    - [Sch. 2A para. 14](schedule/2A/paragraph/14.md)
+  - Relief for transferor: assignment of rights
+    - [Sch. 2A para. 15](schedule/2A/paragraph/15.md)
+  - Relief for original purchaser: qualifying subsales
+    - [Sch. 2A para. 16](schedule/2A/paragraph/16.md)
+  - Application of paragraph 16 to successive subsales
+    - [Sch. 2A para. 17](schedule/2A/paragraph/17.md)
+  - Tax avoidance arrangements
+    - [Sch. 2A para. 18](schedule/2A/paragraph/18.md)
+  - Exclusion of transactions from duty to make returns etc
+    - [Sch. 2A para. 19](schedule/2A/paragraph/19.md)
+  - Connected persons
+    - [Sch. 2A para. 20](schedule/2A/paragraph/20.md)
+  - Interpretation of Schedule
+    - [Sch. 2A para. 21](schedule/2A/paragraph/21.md)
 - SCHEDULE 3 Stamp duty land tax: transactions exempt from charge
   - No chargeable consideration
     - [Sch. 3 para. 1](schedule/3/paragraph/1.md)
@@ -388,10 +432,39 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2013-04-01
     - [Sch. 4A para. 3](schedule/4A/paragraph/3.md)
   - Acquisitions of interests in the same dwelling through different transactions
     - [Sch. 4A para. 4](schedule/4A/paragraph/4.md)
-  - Property developers
+  - Businesses of letting, trading in or redeveloping properties
     - [Sch. 4A para. 5](schedule/4A/paragraph/5.md)
+  - Meaning of “non-qualifying individual”
+    - [Sch. 4A para. 5A](schedule/4A/paragraph/5A.md)
+  - Trades involving making a dwelling available to the public
+    - [Sch. 4A para. 5B](schedule/4A/paragraph/5B.md)
+  - Financial institutions acquiring dwellings in the course of lending
+    - [Sch. 4A para. 5C](schedule/4A/paragraph/5C.md)
+  - Dwellings for occupation by certain employees etc
+    - [Sch. 4A para. 5D](schedule/4A/paragraph/5D.md)
+  - More about the condition in paragraph 5D(2)(a)
+    - [Sch. 4A para. 5E](schedule/4A/paragraph/5E.md)
+  - Farmhouses
+    - [Sch. 4A para. 5F](schedule/4A/paragraph/5F.md)
+  - Withdrawal of relief
+    - [Sch. 4A para. 5G](schedule/4A/paragraph/5G.md)
+    - [Sch. 4A para. 5H](schedule/4A/paragraph/5H.md)
+    - [Sch. 4A para. 5I](schedule/4A/paragraph/5I.md)
+    - [Sch. 4A para. 5J](schedule/4A/paragraph/5J.md)
+    - [Sch. 4A para. 5K](schedule/4A/paragraph/5K.md)
   - Partnerships: application of paragraph 2 to certain transactions
     - [Sch. 4A para. 6](schedule/4A/paragraph/6.md)
+  - Modifications for cases involving alternative finance arrangements
+    - [Sch. 4A para. 6A](schedule/4A/paragraph/6A.md)
+    - [Sch. 4A para. 6B](schedule/4A/paragraph/6B.md)
+  - Paragraphs 6A and 6B: application where transaction is split under paragraph 2(3)
+    - [Sch. 4A para. 6C](schedule/4A/paragraph/6C.md)
+  - Alternative finance arrangements: withdrawal of relief
+    - [Sch. 4A para. 6D](schedule/4A/paragraph/6D.md)
+    - [Sch. 4A para. 6E](schedule/4A/paragraph/6E.md)
+    - [Sch. 4A para. 6F](schedule/4A/paragraph/6F.md)
+    - [Sch. 4A para. 6G](schedule/4A/paragraph/6G.md)
+    - [Sch. 4A para. 6H](schedule/4A/paragraph/6H.md)
   - Meaning of “dwelling”
     - [Sch. 4A para. 7](schedule/4A/paragraph/7.md)
     - [Sch. 4A para. 8](schedule/4A/paragraph/8.md)
@@ -1023,6 +1096,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2013-04-01
     - [Sch. 17A para. 2](schedule/17A/paragraph/2.md)
   - Leases that continue after a fixed term
     - [Sch. 17A para. 3](schedule/17A/paragraph/3.md)
+    - [Sch. 17A para. 3A](schedule/17A/paragraph/3A.md)
   - Treatment of leases for indefinite term
     - [Sch. 17A para. 4](schedule/17A/paragraph/4.md)
   - Treatment of successive linked leases
