@@ -2,9 +2,9 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2013-04-08, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2013-07-17, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/1994/22/2013-04-08
+Source: https://www.legislation.gov.uk/ukpga/1994/22/2013-07-17
 
 ## Contents
 
@@ -72,6 +72,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2013-04-08
     - [s. 32A Immobilisation, removal and disposal of vehicles.](section/32A.md)
   - Other offences relating to licences
     - [s. 33 Not exhibiting licence.](section/33.md)
+    - [s. 33A Not exhibiting licence: period of grace](section/33A.md)
     - [s. 34 Trade licences: penalties.](section/34.md)
     - [s. 35 Failure to return licence.](section/35.md)
     - [s. 35A Dishonoured cheques.](section/35A.md)
