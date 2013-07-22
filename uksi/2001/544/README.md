@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2013-06-06, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2013-07-22, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2013-06-06
+Source: https://www.legislation.gov.uk/uksi/2001/544/2013-07-22
 
 ## Contents
 
@@ -58,7 +58,6 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2013-06-06
 - [art. 48 Instructions in connection with takeover offers](article/48.md)
 - [art. 49 Instructions in the course of providing a network](article/49.md)
 - [art. 50 Other exclusions](article/50.md)
-- [art. 51 Establishing etc. a collective investment scheme](article/51.md)
 - [art. 52 Establishing etc. a pension scheme](article/52.md)
 - [art. 53 Advising on investments](article/53.md)
 - [art. 54 Advice given in newspapers etc.](article/54.md)
@@ -105,7 +104,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2013-06-06
 - [art. 95 Exclusion from record where not fit and proper to carry on insurance mediation activities](article/95.md)
 - [art. 96 Exclusion from the record where FCA has exercised its powers under Part XX of the Act](article/96.md)
 - [art. 97 Disapplication of section 49(2) of the Act](article/97.md)
-- [art. 12A Information society services](article/12A.md)
+- [art. 12A Information society services and managers of UCITS and AIFs](article/12A.md)
 - [art. 18A Dealing by a company in its own shares](article/18A.md)
 - [art. 24A Bidding in emissions auctions](article/24A.md)
 - [art. 24B Miscellaneous exclusions](article/24B.md)
@@ -121,16 +120,24 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2013-06-06
 - [art. 39A Assisting in the administration and performance of a contract of insurance](article/39A.md)
 - [art. 39B Claims management on behalf of an insurer etc.](article/39B.md)
 - [art. 39C Other exclusions](article/39C.md)
-- [art. 51A Information society services](article/51A.md)
-- [art. 52A Information society services](article/52A.md)
+- [art. 42A Depositaries of UCITS and AIFs](article/42A.md)
+- [art. 51A Information society services and managers of UCITS and AIFs](article/51A.md)
+- [art. 51ZA Managing a UCITS](article/51ZA.md)
+- [art. 51ZB Acting as trustee or depositary of a UCITS](article/51ZB.md)
+- [art. 51ZC Managing an AIF](article/51ZC.md)
+- [art. 51ZD Acting as trustee or depositary of an AIF](article/51ZD.md)
+- [art. 51ZE Establishing etc. a collective investment scheme](article/51ZE.md)
+- [art. 51ZF Persons excluded from managing an AIF](article/51ZF.md)
+- [art. 51ZG Operating a collective investment scheme in relation to a UCITS or an AIF](article/51ZG.md)
+- [art. 52A Information society services and managers of UCITS and AIFs](article/52A.md)
 - [art. 52B Providing basic advice on stakeholder products](article/52B.md)
 - [art. 53A Advising on regulated mortgage contracts](article/53A.md)
 - [art. 53B Advising on regulated home reversion plans](article/53B.md)
 - [art. 53C Advising on regulated home purchase plans](article/53C.md)
 - [art. 53D Advising on regulated sale and rent back agreements](article/53D.md)
 - [art. 54A Advice given in the course of administration by authorised person](article/54A.md)
-- [art. 58A Information society services](article/58A.md)
-- [art. 60A Information society services](article/60A.md)
+- [art. 58A Information society services and managers of UCITS and AIFs](article/58A.md)
+- [art. 60A Information society services and managers of UCITS and AIFs](article/60A.md)
 - [art. 63A Other exclusions](article/63A.md)
 - [art. 63B Entering into and administering regulated home reversion plans](article/63B.md)
 - [art. 63C Arranging administration by authorised person](article/63C.md)
@@ -150,6 +157,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2013-06-06
 - [art. 63Q Administration of a specified benchmark by the FCA](article/63Q.md)
 - [art. 63R Schedule](article/63R.md)
 - [art. 72A Information society services](article/72A.md)
+- [art. 72AA Managers of UCITS and AIFs](article/72AA.md)
 - [art. 72B Activities carried on by a provider of relevant goods or services](article/72B.md)
 - [art. 72C Provision of information on an incidental basis](article/72C.md)
 - [art. 72D Large risks contracts where risk situated outside the EEA](article/72D.md)
@@ -162,7 +170,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2013-06-06
 - [art. 88B Regulated home purchase plans](article/88B.md)
 - [art. 88C Regulated sale and rent back agreements](article/88C.md)
 - [art. 9A Sums received in exchange for electronic money](article/9A.md)
-- [art. 9AA Information society services](article/9AA.md)
+- [art. 9AA Information society services and managers of UCITS and AIFs](article/9AA.md)
 - [art. 9AB Funds received for payment services](article/9AB.md)
 - [art. 9B Issuing electronic money](article/9B.md)
 - [art. 9BA](article/9BA.md)
@@ -224,3 +232,17 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2013-06-06
 - [Sch. 3, para. 2](schedule/3/paragraph/2.md)
 - [Sch. 3, para. 3](schedule/3/paragraph/3.md)
 - [Sch. 5, para. 1](schedule/5/paragraph/1.md)
+- [Sch. 6, para. 1](schedule/6/paragraph/1.md)
+- [Sch. 6, para. 2](schedule/6/paragraph/2.md)
+- [Sch. 6, para. 3](schedule/6/paragraph/3.md)
+- [Sch. 8, para. 1 Interpretation of this Schedule](schedule/8/paragraph/1.md)
+- [Sch. 8, para. 2 Persons excluded](schedule/8/paragraph/2.md)
+- [Sch. 8, para. 3](schedule/8/paragraph/3.md)
+- [Sch. 8, para. 4](schedule/8/paragraph/4.md)
+- [Sch. 8, para. 5](schedule/8/paragraph/5.md)
+- [Sch. 8, para. 6](schedule/8/paragraph/6.md)
+- [Sch. 8, para. 7](schedule/8/paragraph/7.md)
+- [Sch. 8, para. 8](schedule/8/paragraph/8.md)
+- [Sch. 8, para. 9](schedule/8/paragraph/9.md)
+- [Sch. 8, para. 10](schedule/8/paragraph/10.md)
+- [Sch. 8, para. 11](schedule/8/paragraph/11.md)
