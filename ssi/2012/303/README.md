@@ -2,9 +2,9 @@
 
 S.S.I. 2012/303. Made 2012-11-07.
 
-The files here are the text legislation.gov.uk publishes as in force from 2013-06-11, one file per provision. Earlier versions, from 2012-11-07, are in the history before it: `git log -- ssi/2012/303` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2013-10-01, one file per provision. Earlier versions, from 2012-11-07, are in the history before it: `git log -- ssi/2012/303` lists them.
 
-Source: https://www.legislation.gov.uk/ssi/2012/303/2013-06-11
+Source: https://www.legislation.gov.uk/ssi/2012/303/2013-10-01
 
 ## Contents
 
@@ -102,6 +102,10 @@ Source: https://www.legislation.gov.uk/ssi/2012/303/2013-06-11
 - [reg. 92 Transitional provision](regulation/92.md)
 - [reg. 93 Savings provision](regulation/93.md)
 - [reg. 94 Consequential amendments](regulation/94.md)
+- [reg. 90A Review of determination on an application](regulation/90A.md)
+- [reg. 90B Request for further review](regulation/90B.md)
+- [reg. 90C Panel to conduct further reviews](regulation/90C.md)
+- [reg. 90D Conduct of further reviews](regulation/90D.md)
 - [Sch. 1, para. 1](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2](schedule/1/paragraph/2.md)
 - [Sch. 1, para. 3](schedule/1/paragraph/3.md)
