@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2013-09-01, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2013-10-29, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2013-09-01
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2013-10-29
 
 ## Contents
 
@@ -71,7 +71,6 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2013-09-01
 - [reg. 77 Modification of section 23(5) of the Act](regulation/77.md)
 - [reg. 21AA Special cases: supplemental – persons from abroad](regulation/21AA.md)
 - [reg. 22A Reduction in applicable amount where the claimant is appealing against a decision which embodies a determination that he is not incapable of work](regulation/22A.md)
-- [reg. 22B Period for which applicable amount is to be calculated where person not excluded from income support under section 115 of the Immigration and Asylum Act 1999](regulation/22B.md)
 - [reg. 23A Income of participants in the self-employment route...](regulation/23A.md)
 - [reg. 2A Disapplication of section 1(1A) of the Administration Act](regulation/2A.md)
 - [reg. 39A Interpretation](regulation/39A.md)
