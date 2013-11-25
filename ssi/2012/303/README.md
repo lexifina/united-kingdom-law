@@ -2,9 +2,9 @@
 
 S.S.I. 2012/303. Made 2012-11-07.
 
-The files here are the text legislation.gov.uk publishes as in force from 2013-10-01, one file per provision. Earlier versions, from 2012-11-07, are in the history before it: `git log -- ssi/2012/303` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2013-11-25, one file per provision. Earlier versions, from 2012-11-07, are in the history before it: `git log -- ssi/2012/303` lists them.
 
-Source: https://www.legislation.gov.uk/ssi/2012/303/2013-10-01
+Source: https://www.legislation.gov.uk/ssi/2012/303/2013-11-25
 
 ## Contents
 
@@ -39,7 +39,7 @@ Source: https://www.legislation.gov.uk/ssi/2012/303/2013-10-01
 - [reg. 29 Average weekly earnings of employed earners](regulation/29.md)
 - [reg. 30 Average weekly earnings of self-employed earners](regulation/30.md)
 - [reg. 31 Average weekly income other than earnings](regulation/31.md)
-- [reg. 32 Calculation of average weekly income from working tax credits](regulation/32.md)
+- [reg. 32 Calculation of average weekly income from ... tax credits](regulation/32.md)
 - [reg. 33 Calculation of weekly income](regulation/33.md)
 - [reg. 34 Earnings of employed earners](regulation/34.md)
 - [reg. 35 Calculation of net earnings of employed earners](regulation/35.md)
