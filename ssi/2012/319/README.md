@@ -2,9 +2,9 @@
 
 S.S.I. 2012/319. Made 2012-11-21.
 
-The files here are the text legislation.gov.uk publishes as in force from 2013-10-01, one file per provision. Earlier versions, from 2012-11-21, are in the history before it: `git log -- ssi/2012/319` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2013-11-25, one file per provision. Earlier versions, from 2012-11-21, are in the history before it: `git log -- ssi/2012/319` lists them.
 
-Source: https://www.legislation.gov.uk/ssi/2012/319/2013-10-01
+Source: https://www.legislation.gov.uk/ssi/2012/319/2013-11-25
 
 ## Contents
 
@@ -37,7 +37,7 @@ Source: https://www.legislation.gov.uk/ssi/2012/319/2013-10-01
 - [reg. 27 Meaning of “income”](regulation/27.md)
 - [reg. 28 Calculation of income on a weekly basis](regulation/28.md)
 - [reg. 29 Treatment of child care charges](regulation/29.md)
-- [reg. 30 Calculation of average weekly income from working tax credits](regulation/30.md)
+- [reg. 30 Calculation of average weekly income from ... tax credits](regulation/30.md)
 - [reg. 31 Calculation of weekly income](regulation/31.md)
 - [reg. 32 Earnings of employed earners](regulation/32.md)
 - [reg. 33 Calculation of net earnings of employed earners](regulation/33.md)
