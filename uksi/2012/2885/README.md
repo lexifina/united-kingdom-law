@@ -2,9 +2,9 @@
 
 S.I. 2012/2885. Made 2012-11-16.
 
-The files here are the text legislation.gov.uk publishes as in force from 2013-01-10, one file per provision. Earlier versions, from 2012-11-16, are in the history before it: `git log -- uksi/2012/2885` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2014-01-13, one file per provision. Earlier versions, from 2012-11-16, are in the history before it: `git log -- uksi/2012/2885` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2012/2885/2013-01-10
+Source: https://www.legislation.gov.uk/uksi/2012/2885/2014-01-13
 
 ## Contents
 
@@ -24,7 +24,7 @@ Source: https://www.legislation.gov.uk/uksi/2012/2885/2013-01-10
 - [reg. 14 Provision for pensioners](regulation/14.md)
 - [reg. 15 Provision for all applicants](regulation/15.md)
 - [Sch. 1, para. 1 Classes of persons entitled to a reduction under an authority’s scheme](schedule/1/paragraph/1.md)
-- [Sch. 1, para. 2 Class A: pensioners whose income is less than the applicable amount](schedule/1/paragraph/2.md)
+- [Sch. 1, para. 2 Class A: pensioners whose income is no greater than the applicable amount](schedule/1/paragraph/2.md)
 - [Sch. 1, para. 3 Class B: pensioners whose income is greater than the applicable amount](schedule/1/paragraph/3.md)
 - [Sch. 1, para. 4 Class C: alternative maximum council tax reduction](schedule/1/paragraph/4.md)
 - [Sch. 1, para. 5 Periods of absence from a dwelling](schedule/1/paragraph/5.md)
@@ -152,6 +152,7 @@ Source: https://www.legislation.gov.uk/uksi/2012/2885/2013-01-10
 - [Sch. 6, para. 31](schedule/6/paragraph/31.md)
 - [Sch. 6, para. 32](schedule/6/paragraph/32.md)
 - [Sch. 6, para. 33](schedule/6/paragraph/33.md)
+- [Sch. 6, para. 29A](schedule/6/paragraph/29A.md)
 - [Sch. 7, para. 1 Procedure by which a person may apply for a reduction under an authority’s scheme](schedule/7/paragraph/1.md)
 - [Sch. 7, para. 2](schedule/7/paragraph/2.md)
 - [Sch. 7, para. 3](schedule/7/paragraph/3.md)
