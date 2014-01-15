@@ -2,9 +2,9 @@
 
 wsi/2013/3029. Made 2013-11-27.
 
-The files here are the text legislation.gov.uk publishes as in force from 2013-11-28, one file per provision. Earlier versions, from 2013-11-27, are in the history before it: `git log -- uksi/2013/3029` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2014-01-15, one file per provision. Earlier versions, from 2013-11-27, are in the history before it: `git log -- uksi/2013/3029` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/3029/2013-11-28
+Source: https://www.legislation.gov.uk/uksi/2013/3029/2014-01-15
 
 ## Contents
 
@@ -167,6 +167,7 @@ Source: https://www.legislation.gov.uk/uksi/2013/3029/2013-11-28
 - [Sch. 5, para. 30](schedule/5/paragraph/30.md)
 - [Sch. 5, para. 31](schedule/5/paragraph/31.md)
 - [Sch. 5, para. 32](schedule/5/paragraph/32.md)
+- [Sch. 5, para. 33](schedule/5/paragraph/33.md)
 - [Sch. 6, para. 1 Applicable amounts: persons who are not pensioners](schedule/6/paragraph/1.md)
 - [Sch. 6, para. 2 Polygamous marriages: persons who are not pensioners](schedule/6/paragraph/2.md)
 - [Sch. 6, para. 3 Applicable amount: persons who are not pensioners who have an award of universal credit](schedule/6/paragraph/3.md)
@@ -388,6 +389,8 @@ Source: https://www.legislation.gov.uk/uksi/2013/3029/2013-11-28
 - [Sch. 10, para. 60](schedule/10/paragraph/60.md)
 - [Sch. 10, para. 61](schedule/10/paragraph/61.md)
 - [Sch. 10, para. 62](schedule/10/paragraph/62.md)
+- [Sch. 10, para. 63](schedule/10/paragraph/63.md)
+- [Sch. 10, para. 2A](schedule/10/paragraph/2A.md)
 - [Sch. 11, para. 1 Interpretation](schedule/11/paragraph/1.md)
 - [Sch. 11, para. 2 Treatment of Students](schedule/11/paragraph/2.md)
 - [Sch. 11, para. 3 Students who are excluded from entitlement to a council tax reduction under an authority’s scheme](schedule/11/paragraph/3.md)
