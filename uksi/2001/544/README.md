@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2014-01-01, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2014-02-14, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2014-01-01
+Source: https://www.legislation.gov.uk/uksi/2001/544/2014-02-14
 
 ## Contents
 
@@ -123,9 +123,10 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2014-01-01
 - [art. 36D Transaction to which the broker is a party](article/36D.md)
 - [art. 36E Activities in relation to certain agreements relating to land](article/36E.md)
 - [art. 36F Activities carried on by members of the legal profession etc.](article/36F.md)
-- [art. 36G Information society services](article/36G.md)
+- [art. 36G Other exclusions](article/36G.md)
 - [art. 36H Operating an electronic system in relation to lending](article/36H.md)
 - [art. 36I Information society services](article/36I.md)
+- [art. 36IA Activities in relation to debentures and bonds](article/36IA.md)
 - [art. 36J Meaning of “consumer”](article/36J.md)
 - [art. 39A Assisting in the administration and performance of a contract of insurance](article/39A.md)
 - [art. 39B Claims management on behalf of an insurer etc.](article/39B.md)
@@ -138,10 +139,10 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2014-01-01
 - [art. 39I Activities carried on by certain energy suppliers](article/39I.md)
 - [art. 39J Activities carried on in relation to a relevant agreement in relation to land](article/39J.md)
 - [art. 39K Activities carried on by members of the legal profession etc.](article/39K.md)
-- [art. 39L Information society services](article/39L.md)
+- [art. 39L Other exclusions](article/39L.md)
 - [art. 39M Meaning of “consumer” etc.](article/39M.md)
 - [art. 42A Depositaries of UCITS and AIFs](article/42A.md)
-- [art. 51A Information society services and managers of UCITS and AIFs](article/51A.md)
+- [art. 51A Other exclusions](article/51A.md)
 - [art. 51ZA Managing a UCITS](article/51ZA.md)
 - [art. 51ZB Acting as trustee or depositary of a UCITS](article/51ZB.md)
 - [art. 51ZC Managing an AIF](article/51ZC.md)
@@ -149,7 +150,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2014-01-01
 - [art. 51ZE Establishing etc. a collective investment scheme](article/51ZE.md)
 - [art. 51ZF Persons excluded from managing an AIF](article/51ZF.md)
 - [art. 51ZG Operating a collective investment scheme in relation to a UCITS or an AIF](article/51ZG.md)
-- [art. 52A Information society services and managers of UCITS and AIFs](article/52A.md)
+- [art. 52A Other exclusions](article/52A.md)
 - [art. 52B Providing basic advice on stakeholder products](article/52B.md)
 - [art. 53A Advising on regulated mortgage contracts](article/53A.md)
 - [art. 53B Advising on regulated home reversion plans](article/53B.md)
@@ -167,14 +168,18 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2014-01-01
 - [art. 60H Exempt agreements: exemptions relating to the nature of the borrower](article/60H.md)
 - [art. 60I Arranging administration by authorised person](article/60I.md)
 - [art. 60J Administration pursuant to agreement with authorised person](article/60J.md)
-- [art. 60K Information society services](article/60K.md)
+- [art. 60JA Payment institutions](article/60JA.md)
+- [art. 60JB Electronic money institutions](article/60JB.md)
+- [art. 60K Other exclusions](article/60K.md)
 - [art. 60L Interpretation of Chapter 14A etc.](article/60L.md)
+- [art. 60LA Meaning of consumer etc.](article/60LA.md)
 - [art. 60M Total charge for credit](article/60M.md)
 - [art. 60N Regulated consumer hire agreements](article/60N.md)
 - [art. 60O Exempt agreements: exemptions relating to nature of agreement](article/60O.md)
 - [art. 60P Exempt agreements: exemptions relating to supply of essential services](article/60P.md)
 - [art. 60Q Exempt agreements: exemptions relating to the nature of the hirer](article/60Q.md)
-- [art. 60R Information society services](article/60R.md)
+- [art. 60R Other exclusions](article/60R.md)
+- [art. 60S Meaning of consumer etc.](article/60S.md)
 - [art. 63A Other exclusions](article/63A.md)
 - [art. 63B Entering into and administering regulated home reversion plans](article/63B.md)
 - [art. 63C Arranging administration by authorised person](article/63C.md)
@@ -200,6 +205,8 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2014-01-01
 - [art. 72D Large risks contracts where risk situated outside the EEA](article/72D.md)
 - [art. 72E Business Angel-led Enterprise Capital Funds](article/72E.md)
 - [art. 72F Interpretation](article/72F.md)
+- [art. 72G Local authorities](article/72G.md)
+- [art. 72H Insolvency practitioners](article/72H.md)
 - [art. 74A Electronic money](article/74A.md)
 - [art. 77A Alternative finance investment bonds](article/77A.md)
 - [art. 82A Greenhouse gas emissions allowances](article/82A.md)
@@ -211,11 +218,12 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2014-01-01
 - [art. 89A Providing credit information services](article/89A.md)
 - [art. 89B Providing credit references](article/89B.md)
 - [art. 89C Activities carried on by members of the legal profession etc.](article/89C.md)
-- [art. 89D Information society services](article/89D.md)
+- [art. 89D Other exclusions](article/89D.md)
 - [art. 89E Meaning of “consumer” etc.](article/89E.md)
 - [art. 9A Sums received in exchange for electronic money](article/9A.md)
 - [art. 9AA Information society services and managers of UCITS and AIFs](article/9AA.md)
 - [art. 9AB Funds received for payment services](article/9AB.md)
+- [art. 9AC Local authorities](article/9AC.md)
 - [art. 9B Issuing electronic money](article/9B.md)
 - [art. 9BA](article/9BA.md)
 - [art. 9C Persons certified as small issuers etc.](article/9C.md)
