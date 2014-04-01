@@ -2,9 +2,9 @@
 
 S.I. 2004/1483. Made 2004-06-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2013-07-26, one file per provision. Earlier versions, from 2004-06-05, are in the history before it: `git log -- uksi/2004/1483` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2014-04-01, one file per provision. Earlier versions, from 2004-06-05, are in the history before it: `git log -- uksi/2004/1483` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2004/1483/2013-07-26
+Source: https://www.legislation.gov.uk/uksi/2004/1483/2014-04-01
 
 ## Contents
 
