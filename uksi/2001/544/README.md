@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2014-02-14, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2014-04-01, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2014-02-14
+Source: https://www.legislation.gov.uk/uksi/2001/544/2014-04-01
 
 ## Contents
 
@@ -96,8 +96,6 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2014-02-14
 - [art. 87 Funeral plan contracts](article/87.md)
 - [art. 88 Regulated mortgage contracts](article/88.md)
 - [art. 89 Rights to or interests in investments](article/89.md)
-- [art. 90](article/90.md)
-- [art. 91](article/91.md)
 - [art. 92 Interpretation](article/92.md)
 - [art. 93 Duty to maintain a record of unauthorised persons carrying on insurance mediation activities](article/93.md)
 - [art. 94 Members of designated professional bodies](article/94.md)
