@@ -3,8 +3,8 @@ title: Individual Savings Account Regulations 1998, reg. 4ZE
 heading: Permitted withdrawals from a junior ISA account where the named child is terminally ill
 status: In force
 extent: E+W+S+N.I.
-version: 2011-11-01
-source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/4ZE/2011-11-01
+version: 2014-04-06
+source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/4ZE/2014-04-06
 ---
 
 # 4ZE Permitted withdrawals from a junior ISA account where the named child is terminally ill
@@ -15,13 +15,16 @@ source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/4ZE/2011-11-01
 
 - (a) made in a manner prescribed by the Board, which shall include the giving of any consent necessary for the verification or consideration of the claim, and
 - (b) accepted in either of the following cases:
-  Case 1The named child holding the account has been, or is, accepted by the Department for Work and Pensions as falling within section 72(5) of the Social Security Contributions and Benefits Act 1992 (special rules for terminally ill person’s entitlement to care component of disability living allowance).
+  Case 1The named child holding the account:in England and Wales or Scotland, falls within either section 72(5) of the Social Security Contributions and Benefits Act 1992 (special rules for terminally ill person’s entitlement to care component of disability living allowance) or section 82(4) of the Welfare Reform Act 2012 (terminal illness); orin Northern Ireland, falls within section 72(5) of the Social Security Contributions and Benefits (Northern Ireland) Act 1992 (the care component).
   Case 2Evidence that the named child holding the account is terminally ill has been supplied to the satisfaction of the Board.
 
-(3) The Board shall issue a letter to the registered contact authorising withdrawals from the account under this regulation, and shall also notify the account manager.
+(3) The Board shall issue a letter to the registered contact authorising withdrawals from the account under this regulation....
 
 (4) Once a claim has been accepted, withdrawals of any amount (including the proceeds from a policy of life insurance and an amount sufficient to close the account) may be made by the registered contact at any time (but this does not include the transfer of a policy of life insurance otherwise than in accordance with regulation 21B).
 
 (5) Where account investments are withdrawn in a form other than sterling currency, the named child shall be treated as having sold the account investments in question, and as having reacquired them in his personal capacity, for a consideration equal to their market value at the time of their withdrawal.
 
-(6) In this regulation, “terminally ill” has the meaning in section 66(2)(a) of the Social Security Contributions and Benefits Act 1992.
+(6) In this regulation, “terminally ill” has the meaning—
+
+- (a) for England and Wales and Scotland in section 66(2)(a) of the Social Security Contributions and Benefits Act 1992 or section 82(4) of the Welfare Reform Act 2012 (terminal illness); or
+- (b) for Northern Ireland, section 72(5) of the Social Security Contributions and Benefits (Northern Ireland) Act 1992 (the care component).
