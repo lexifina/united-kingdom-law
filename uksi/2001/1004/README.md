@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2014-03-13, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2014-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2014-03-13
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2014-04-06
 
 ## Contents
 
@@ -157,6 +157,10 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2014-03-13
 - [reg. 155 Treatment of contribution week falling in two years](regulation/155.md)
 - [reg. 156 Northern Ireland](regulation/156.md)
 - [reg. 157 Revocations](regulation/157.md)
+- [reg. 114A Application for certificate](regulation/114A.md)
+- [reg. 114B UKCS continental shelf workers certificate holder: obligations and responsibilities](regulation/114B.md)
+- [reg. 114C UKCS oil field licensee certificate](regulation/114C.md)
+- [reg. 114D Interpretation of regulations 114 to 114C](regulation/114D.md)
 - [reg. 148A Conditions of payment of Class 3 contributions: transfers to the Communities’ pension scheme](regulation/148A.md)
 - [reg. 155A Decisions taken by officers of the Inland Revenue in respect of contributions which are prescribed for the purposes of section 8(1)(m) of the Transfer Act](regulation/155A.md)
 - [reg. 22A Amounts to be treated as earnings in connection with the use of qualifying vehicles other than cycles](regulation/22A.md)
@@ -226,6 +230,9 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2014-03-13
 - [Sch. 3, para. 12C HM Forces’ Continuity of Education Allowance](schedule/3/paragraph/12C.md)
 - [Sch. 3, para. 15A Experts seconded to a body of the European Union](schedule/3/paragraph/15A.md)
 - [Sch. 3, para. 2A Payments connected to amounts within regulation 22B](schedule/3/paragraph/2A.md)
+- [Sch. 3, para. 3A Travel by unpaid directors of not-for-profit companies](schedule/3/paragraph/3A.md)
+- [Sch. 3, para. 3B Travel where directorship held as part of a trade or profession](schedule/3/paragraph/3B.md)
+- [Sch. 3, para. 3C Travel between linked employments](schedule/3/paragraph/3C.md)
 - [Sch. 3, para. 6B Interpretation – qualifying childcare vouchers](schedule/3/paragraph/6B.md)
 - [Sch. 3, para. 7A Qualifying childcare vouchers for employees who joined a scheme on or after 6th April 2011, or before 6th April 2011 where there has been a break in employment or a 52 week break in receiving vouchers recommencing on or after 6th April 2011](schedule/3/paragraph/7A.md)
 - [Sch. 3, para. 7E Van fuel](schedule/3/paragraph/7E.md)
