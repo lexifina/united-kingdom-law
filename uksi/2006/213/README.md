@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2014-04-07, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2014-04-10, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2014-04-07
+Source: https://www.legislation.gov.uk/uksi/2006/213/2014-04-10
 
 ## Contents
 
@@ -158,6 +158,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2014-04-07
 - [reg. 75E Exception to the benefit cap: current or recent work](regulation/75E.md)
 - [reg. 75F Exception to the benefit cap: receipt of specified benefit](regulation/75F.md)
 - [reg. 75G Interpretation](regulation/75G.md)
+- [reg. 75H Specified accommodation](regulation/75H.md)
 - [reg. 83A Electronic claims for benefit](regulation/83A.md)
 - [reg. 88A Notice of changes of circumstances given electronically](regulation/88A.md)
 - [reg. 88ZA Alternative means of notifying changes of circumstances](regulation/88ZA.md)
