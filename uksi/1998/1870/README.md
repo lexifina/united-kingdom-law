@@ -2,9 +2,9 @@
 
 S.I. 1998/1870. Made 1998-07-31.
 
-The files here are the text legislation.gov.uk publishes as in force from 2014-04-06, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2014-07-01, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1998/1870/2014-04-06
+Source: https://www.legislation.gov.uk/uksi/1998/1870/2014-07-01
 
 ## Contents
 
@@ -28,7 +28,6 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2014-04-06
 - [reg. 20 Account manager ceasing to qualify](regulation/20.md)
 - [reg. 21 Transfers relating accounts other than junior ISA accounts](regulation/21.md)
 - [reg. 22 Exemption from tax of account income and gains](regulation/22.md)
-- [reg. 23 Interest on cash deposits held under a stocks and shares component of an account that is not a junior ISA account](regulation/23.md)
 - [reg. 24 Tax liabilities and reliefs—account manager to act on behalf of account investor](regulation/24.md)
 - [reg. 25 Repayments in respect of tax to account manager—interim claims](regulation/25.md)
 - [reg. 26 Repayments in respect of tax to account manager—annual returns and annual claims](regulation/26.md)
@@ -52,8 +51,6 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2014-04-06
 - [reg. 2F Special provision in respect of Looked After Children](regulation/2F.md)
 - [reg. 4A Repair of certain incompatible account and excess subscriptions - accounts other than junior ISA accounts](regulation/4A.md)
 - [reg. 4B Closure of cash account that is not a junior ISA account prior to the opening of the same type of account to be disregarded once](regulation/4B.md)
-- [reg. 4C Removal of insurance components at 6th April 2005](regulation/4C.md)
-- [reg. 4D Removal of maxi-accounts, mini-accounts and TESSA only accounts at 6th April 2008](regulation/4D.md)
 - [reg. 4ZA Subscriptions to an account other than a junior ISA account](regulation/4ZA.md)
 - [reg. 4ZB Subscriptions to a junior ISA account](regulation/4ZB.md)
 - [reg. 4ZC Inalienability of a junior ISA account](regulation/4ZC.md)
