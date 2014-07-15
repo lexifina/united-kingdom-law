@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2014-06-27, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2014-07-15, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2014-06-27
+Source: https://www.legislation.gov.uk/uksi/2001/544/2014-07-15
 
 ## Contents
 
@@ -171,6 +171,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2014-06-27
 - [art. 60K Other exclusions](article/60K.md)
 - [art. 60L Interpretation of Chapter 14A etc.](article/60L.md)
 - [art. 60LA Meaning of consumer etc.](article/60LA.md)
+- [art. 60LB Green deal plans](article/60LB.md)
 - [art. 60M Total charge for credit](article/60M.md)
 - [art. 60N Regulated consumer hire agreements](article/60N.md)
 - [art. 60O Exempt agreements: exemptions relating to nature of agreement](article/60O.md)
