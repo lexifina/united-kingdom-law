@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2014-06-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2014-07-17, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2014-06-01
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2014-07-17
 
 ## Contents
 
@@ -599,6 +599,12 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2014-06-01
     - [Sch. 8 para. 2](schedule/8/paragraph/2.md)
   - Cases where first condition not fully met
     - [Sch. 8 para. 3](schedule/8/paragraph/3.md)
+  - Joint purchasers: partial relief
+    - [Sch. 8 para. 3A](schedule/8/paragraph/3A.md)
+  - Withdrawal of relief given under paragraph 3A
+    - [Sch. 8 para. 3B](schedule/8/paragraph/3B.md)
+  - Partial relief: charity not fully meeting the “qualifying charity” condition
+    - [Sch. 8 para. 3C](schedule/8/paragraph/3C.md)
   - Charitable trusts
     - [Sch. 8 para. 4](schedule/8/paragraph/4.md)
 - SCHEDULE 9 Stamp duty land tax: right to buy, shared ownership leases etc
