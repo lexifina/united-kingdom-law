@@ -2,9 +2,9 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2014-04-22, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2014-07-17, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/1994/22/2014-04-22
+Source: https://www.legislation.gov.uk/ukpga/1994/22/2014-07-17
 
 ## Contents
 
@@ -181,7 +181,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2014-04-22
   - Part VIII Goods vehicles
     - Basic rate
       - [Sch. 1 para. 8](schedule/1/paragraph/8.md)
-    - Rigid goods vehicles exceeding 7,500 kilograms plated gross weight or relevant maximum weight
+    - Rigid goods vehicles exceeding 3,500 kgs revenue weight
       - [Sch. 1 para. 9](schedule/1/paragraph/9.md)
       - [Sch. 1 para. 9A](schedule/1/paragraph/9A.md)
       - [Sch. 1 para. 9B](schedule/1/paragraph/9B.md)
@@ -191,7 +191,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2014-04-22
       - [Sch. 1 para. 11A](schedule/1/paragraph/11A.md)
       - [Sch. 1 para. 11B](schedule/1/paragraph/11B.md)
       - [Sch. 1 para. 11C](schedule/1/paragraph/11C.md)
-    - Certain vehicles without road-friendly suspension
+    - ................................
       - [Sch. 1 para. 11D](schedule/1/paragraph/11D.md)
     - Farmers’ goods vehicles and showmen’s goods vehicles
       - [Sch. 1 para. 12](schedule/1/paragraph/12.md)
