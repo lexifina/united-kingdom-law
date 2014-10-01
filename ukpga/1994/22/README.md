@@ -2,9 +2,9 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2014-07-17, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2014-10-01, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/1994/22/2014-07-17
+Source: https://www.legislation.gov.uk/ukpga/1994/22/2014-10-01
 
 ## Contents
 
@@ -75,8 +75,8 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2014-07-17
     - [s. 33A Not exhibiting licence: period of grace](section/33A.md)
     - [s. 34 Trade licences: penalties.](section/34.md)
     - [s. 35 Failure to return licence.](section/35.md)
-    - [s. 35A Dishonoured cheques.](section/35A.md)
-    - [s. 36 Dishonoured cheques: additional liability.](section/36.md)
+    - [s. 35A Failed payments.](section/35A.md)
+    - [s. 36 Failed payments: additional liability.](section/36.md)
   - Offence of not paying duty chargeable at higher rate
     - [s. 37 Penalty for not paying duty chargeable at higher rate.](section/37.md)
     - [s. 38 Additional liability for keeper of vehicle chargeable at higher rate.](section/38.md)
