@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2014-05-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2014-10-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2014-05-06
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2014-10-06
 
 ## Contents
 
@@ -354,7 +354,6 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2014-05-06
 - [Sch. 4, para. 22 Return by employer at end of year](schedule/4/paragraph/22.md)
 - [Sch. 4, para. 23 Additional return by employer at end of year where liability transferred to employed earner: elections under paragraph 3B(1) of Schedule 1 to the Act.](schedule/4/paragraph/23.md)
 - [Sch. 4, para. 24 Special return by employer at end of voyage period](schedule/4/paragraph/24.md)
-- [Sch. 4, para. 25 Return by employer of recovery under the Statutory Sick Pay Percentage Threshold Order](schedule/4/paragraph/25.md)
 - [Sch. 4, para. 26 Retention by employer of contribution and election records](schedule/4/paragraph/26.md)
 - [Sch. 4, para. 27 Death of an employer](schedule/4/paragraph/27.md)
 - [Sch. 4, para. 28 Succession to a business, etc](schedule/4/paragraph/28.md)
@@ -380,6 +379,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2014-05-06
 - [Sch. 4, para. 21E Returns under paragraphs 21A and 21D: amendments](schedule/4/paragraph/21E.md)
 - [Sch. 4, para. 21EA Failure to make a return under paragraph 21A or 21D](schedule/4/paragraph/21EA.md)
 - [Sch. 4, para. 21F Additional information about payments](schedule/4/paragraph/21F.md)
+- [Sch. 4, para. 21G Penalty: failure to comply with paragraph 21A or 21D](schedule/4/paragraph/21G.md)
 - [Sch. 4, para. 26A Certificate of employer’s liability to pay contributions after inspection of documents](schedule/4/paragraph/26A.md)
 - [Sch. 4, para. 29A Interpretation of this Part](schedule/4/paragraph/29A.md)
 - [Sch. 4, para. 29B Relevant contributions debts of managed service companies](schedule/4/paragraph/29B.md)
@@ -433,7 +433,6 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2014-05-06
 - [Sch. 4A, para. 10 Information about payments to the employee, etc](schedule/4A/paragraph/10.md)
 - [Sch. 4A, para. 11 Information about payments to the employee, etc](schedule/4A/paragraph/11.md)
 - [Sch. 4A, para. 12 Information about payments to the employee, etc](schedule/4A/paragraph/12.md)
-- [Sch. 4A, para. 13 Information about statutory sick pay](schedule/4A/paragraph/13.md)
 - [Sch. 4A, para. 14 Information about statutory maternity pay](schedule/4A/paragraph/14.md)
 - [Sch. 4A, para. 15 Information about ordinary statutory paternity pay](schedule/4A/paragraph/15.md)
 - [Sch. 4A, para. 16 Information about additional statutory paternity pay](schedule/4A/paragraph/16.md)
@@ -446,5 +445,4 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2014-05-06
 - [Sch. 4B, para. 3 Deductions in respect of statutory payments](schedule/4B/paragraph/3.md)
 - [Sch. 4B, para. 4 Deductions in respect of statutory payments](schedule/4B/paragraph/4.md)
 - [Sch. 4B, para. 5 Deductions in respect of statutory payments](schedule/4B/paragraph/5.md)
-- [Sch. 4B, para. 6 Deductions in respect of statutory payments](schedule/4B/paragraph/6.md)
 - [Sch. 4B, para. 7 Regional secondary contributions holiday for new businesses](schedule/4B/paragraph/7.md)
