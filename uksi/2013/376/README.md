@@ -2,9 +2,9 @@
 
 S.I. 2013/376. Made 2013-02-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2014-10-13, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2014-11-03, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/376/2014-10-13
+Source: https://www.legislation.gov.uk/uksi/2013/376/2014-11-03
 
 ## Contents
 
@@ -137,6 +137,7 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2014-10-13
 - [Sch. 1, para. 6 Meaning of “alternative finance payments”](schedule/1/paragraph/6.md)
 - [Sch. 1, para. 7 Service charge payments](schedule/1/paragraph/7.md)
 - [Sch. 1, para. 8 Additional conditions: social rented sector renters and owner-occupiers](schedule/1/paragraph/8.md)
+- [Sch. 1, para. 3A Specified accommodation](schedule/1/paragraph/3A.md)
 - [Sch. 2, para. 1 Certain other persons liable to make payments](schedule/2/paragraph/1.md)
 - [Sch. 2, para. 2 Failure to pay by the person who is liable](schedule/2/paragraph/2.md)
 - [Sch. 2, para. 3 Payments waived in return for repair work](schedule/2/paragraph/3.md)
