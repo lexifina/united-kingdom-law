@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2014-10-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2014-12-03, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2014-10-06
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2014-12-03
 
 ## Contents
 
@@ -205,6 +205,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2014-10-06
 - [reg. 90Q Appeals: supplementary provisions](regulation/90Q.md)
 - [reg. 90R Interpretation](regulation/90R.md)
 - [reg. 94A Exception from Class 4 liability in respect of certain amounts chargeable to income tax under Schedule D](regulation/94A.md)
+- [reg. 94B Liability of a partner in an AIFM firm for Class 4 contributions](regulation/94B.md)
 - [Sch. 2, para. 1 Calculation of earnings](schedule/2/paragraph/1.md)
 - [Sch. 2, para. 2 Calculation of earnings in respect of beneficial interest in assets within Part IV of Schedule 3](schedule/2/paragraph/2.md)
 - [Sch. 2, para. 3 Valuation of beneficial interest in units in a unit trust scheme](schedule/2/paragraph/3.md)
