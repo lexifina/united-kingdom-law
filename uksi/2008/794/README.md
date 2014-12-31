@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2014-12-16, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2014-12-31, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2014-12-16
+Source: https://www.legislation.gov.uk/uksi/2008/794/2014-12-31
 
 ## Contents
 
@@ -168,6 +168,7 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2014-12-16
 - [reg. 64D The amount of a hardship payment](regulation/64D.md)
 - [reg. 72A Financial Assistance Scheme](regulation/72A.md)
 - [reg. 7A Conditions relating to national insurance and relevant earnings](regulation/7A.md)
+- [reg. 82A Effect of statutory shared parental pay on a contributory allowance](regulation/82A.md)
 - [Sch. 1, para. 1](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2](schedule/1/paragraph/2.md)
 - [Sch. 1, para. 3](schedule/1/paragraph/3.md)
@@ -281,7 +282,6 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2014-12-16
 - [Sch. 8, para. 53](schedule/8/paragraph/53.md)
 - [Sch. 8, para. 54](schedule/8/paragraph/54.md)
 - [Sch. 8, para. 55](schedule/8/paragraph/55.md)
-- [Sch. 8, para. 56](schedule/8/paragraph/56.md)
 - [Sch. 8, para. 57](schedule/8/paragraph/57.md)
 - [Sch. 8, para. 58](schedule/8/paragraph/58.md)
 - [Sch. 8, para. 59](schedule/8/paragraph/59.md)
