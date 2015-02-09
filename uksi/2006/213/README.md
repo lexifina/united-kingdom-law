@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2014-12-31, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2015-02-09, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2014-12-31
+Source: https://www.legislation.gov.uk/uksi/2006/213/2015-02-09
 
 ## Contents
 
@@ -140,6 +140,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2014-12-31
 - [reg. 13ZA Protection on death and 13 week protection](regulation/13ZA.md)
 - [reg. 13ZB Change in reckonable rent](regulation/13ZB.md)
 - [reg. 18A Amended determinations](regulation/18A.md)
+- [reg. 29A Date on which income consisting of earnings from employment as an employed earner are taken into account](regulation/29A.md)
 - [reg. 64A Treatment of fee loans](regulation/64A.md)
 - [reg. 72A Duration of extended payment period](regulation/72A.md)
 - [reg. 72B Amount of extended payment](regulation/72B.md)
