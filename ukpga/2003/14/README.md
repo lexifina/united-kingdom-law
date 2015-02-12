@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2014-07-17, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2015-02-12, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2014-07-17
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2015-02-12
 
 ## Contents
 
@@ -549,7 +549,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2014-07-17
     - [Sch. 6B para. 3](schedule/6B/paragraph/3.md)
   - The relief
     - [Sch. 6B para. 4](schedule/6B/paragraph/4.md)
-  - The percentages
+  - The amount of tax chargeable
     - [Sch. 6B para. 5](schedule/6B/paragraph/5.md)
   - Adjustment for change of circumstances
     - [Sch. 6B para. 6](schedule/6B/paragraph/6.md)
