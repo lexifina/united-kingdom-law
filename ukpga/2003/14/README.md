@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2015-02-13, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2015-02-17, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2015-02-13
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2015-02-17
 
 ## Contents
 
@@ -83,6 +83,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2015-02-13
     - [s. 47 Exchanges](section/47.md)
   - Chargeable interests, chargeable transactions and chargeable consideration
     - [s. 48 Chargeable interests](section/48.md)
+    - [s. 48A Interests, transactions and consideration where land in England and Wales](section/48A.md)
     - [s. 49 Chargeable transactions](section/49.md)
     - [s. 50 Chargeable consideration](section/50.md)
     - [s. 51 Contingent, uncertain or unascertained consideration](section/51.md)
