@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2015-03-18, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2015-03-24, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2015-03-18
+Source: https://www.legislation.gov.uk/uksi/2001/544/2015-03-24
 
 ## Contents
 
@@ -120,7 +120,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2015-03-18
 - [art. 36C Activities for which no fee is paid](article/36C.md)
 - [art. 36D Transaction to which the broker is a party](article/36D.md)
 - [art. 36E Activities in relation to certain agreements relating to land](article/36E.md)
-- [art. 36F Activities carried on by members of the legal profession etc.](article/36F.md)
+- [art. 36F Activities carried on by members of the legal profession etc](article/36F.md)
 - [art. 36G Other exclusions](article/36G.md)
 - [art. 36H Operating an electronic system in relation to lending](article/36H.md)
 - [art. 36I Information society services](article/36I.md)
@@ -136,7 +136,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2015-03-18
 - [art. 39H Activities where person has a connection to the agreement](article/39H.md)
 - [art. 39I Activities carried on by certain energy suppliers](article/39I.md)
 - [art. 39J Activities carried on in relation to a relevant agreement in relation to land](article/39J.md)
-- [art. 39K Activities carried on by members of the legal profession etc.](article/39K.md)
+- [art. 39K Activities carried on by members of the legal profession etc](article/39K.md)
 - [art. 39L Other exclusions](article/39L.md)
 - [art. 39M Meaning of “consumer” etc.](article/39M.md)
 - [art. 42A Depositaries of UCITS and AIFs](article/42A.md)
@@ -216,7 +216,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2015-03-18
 - [art. 88E Consumer hire agreement](article/88E.md)
 - [art. 89A Providing credit information services](article/89A.md)
 - [art. 89B Providing credit references](article/89B.md)
-- [art. 89C Activities carried on by members of the legal profession etc.](article/89C.md)
+- [art. 89C Activities carried on by members of the legal profession, etc](article/89C.md)
 - [art. 89D Other exclusions](article/89D.md)
 - [art. 89E Meaning of “consumer” etc.](article/89E.md)
 - [art. 9A Sums received in exchange for electronic money](article/9A.md)
