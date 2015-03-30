@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2015-03-27, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2015-03-30, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2015-03-27
+Source: https://www.legislation.gov.uk/uksi/1996/207/2015-03-30
 
 ## Contents
 
@@ -198,6 +198,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2015-03-27
 - [reg. 45B Relaxation of the first set of conditions](regulation/45B.md)
 - [reg. 47A Jobseeking periods: periods of interruption of employment](regulation/47A.md)
 - [reg. 55A Periods of sickness and persons receiving treatment outside Great Britain](regulation/55A.md)
+- [reg. 55ZA Extended period of sickness](regulation/55ZA.md)
 - [reg. 65A Attendance, information and evidence](regulation/65A.md)
 - [reg. 69A The period of a reduction under section 19A: Other sanctions](regulation/69A.md)
 - [reg. 69B The period of a reduction under section 19B: Claimants ceasing to be available for employment etc.](regulation/69B.md)
