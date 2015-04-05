@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2015-04-01, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2015-04-05, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2015-04-01
+Source: https://www.legislation.gov.uk/uksi/2008/794/2015-04-05
 
 ## Contents
 
@@ -79,7 +79,6 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2015-04-01
 - [reg. 79 Calculation of payment made other than weekly](regulation/79.md)
 - [reg. 80 Effect of statutory maternity pay on a contributory allowance](regulation/80.md)
 - [reg. 81 Effect of statutory adoption pay on a contributory allowance](regulation/81.md)
-- [reg. 82 Effect of additional statutory paternity pay on a contributory allowance](regulation/82.md)
 - [reg. 83 Calculation of income and capital of members of claimant’s family and of a polygamous marriage](regulation/83.md)
 - [reg. 84 Income of participants in the self-employment route](regulation/84.md)
 - [reg. 85 ... liable relative payments](regulation/85.md)
