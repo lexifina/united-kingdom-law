@@ -3,13 +3,13 @@ title: Individual Savings Account Regulations 1998, reg. 4ZA
 heading: Subscriptions to an account other than a junior ISA account
 status: In force
 extent: E+W+S+N.I.
-version: 2014-07-01
-source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/4ZA/2014-07-01
+version: 2015-04-06
+source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/4ZA/2015-04-06
 ---
 
 # 4ZA Subscriptions to an account other than a junior ISA account
 
-(1) The overall subscription limit for any qualifying individual for any year (that is the aggregate of the qualifying individual’s subscriptions to all accounts that are not junior ISA accounts in that year) is £15,000.
+(1) The overall subscription limit for any qualifying individual for any year (that is the aggregate of the qualifying individual’s subscriptions to all accounts that are not junior ISA accounts in that year) is £15,240.
 
 - (a) ................................
 - (b) ................................
