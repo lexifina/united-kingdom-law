@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2015-04-01, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2015-04-06, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2015-04-01
+Source: https://www.legislation.gov.uk/uksi/2001/544/2015-04-06
 
 ## Contents
 
@@ -157,6 +157,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2015-04-01
 - [art. 53B Advising on regulated home reversion plans](article/53B.md)
 - [art. 53C Advising on regulated home purchase plans](article/53C.md)
 - [art. 53D Advising on regulated sale and rent back agreements](article/53D.md)
+- [art. 53E Advising on conversion or transfer of pension benefits](article/53E.md)
 - [art. 54A Advice given in the course of administration by authorised person](article/54A.md)
 - [art. 54B Advice given by reason of providing pensions guidance under Part 20A of the Act](article/54B.md)
 - [art. 58A Information society services and managers of UCITS and AIFs](article/58A.md)
