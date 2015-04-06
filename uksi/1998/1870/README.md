@@ -2,9 +2,9 @@
 
 S.I. 1998/1870. Made 1998-07-31.
 
-The files here are the text legislation.gov.uk publishes as in force from 2014-07-01, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2015-04-06, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1998/1870/2014-07-01
+Source: https://www.legislation.gov.uk/uksi/1998/1870/2015-04-06
 
 ## Contents
 
@@ -62,8 +62,13 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2014-07-01
 - [reg. 5DB Defaulted investment subscription](regulation/5DB.md)
 - [reg. 5DC Default event in respect of cash account](regulation/5DC.md)
 - [reg. 5DD Defaulted investment payment](regulation/5DD.md)
+- [reg. 5DDA Additional permitted subscription to an account other than a junior ISA account](regulation/5DDA.md)
 - [reg. 5DE Additional permitted subscription to a junior ISA account](regulation/5DE.md)
 - [reg. 5DF Information required by regulation 5D](regulation/5DF.md)
+- [reg. 5DFA Declarations required by regulation 5D](regulation/5DFA.md)
+- [reg. 5DFB Notices required by regulation 5D](regulation/5DFB.md)
+- [reg. 5DFC Notices required by regulation 5D](regulation/5DFC.md)
+- [reg. 5DFD Notices required by regulation 5D](regulation/5DFD.md)
 - [reg. 5DG Single regulation 5D subscription](regulation/5DG.md)
 - [reg. 5DH Default event or default investment payment occurring in the period beginning on 6th April 2011 and ending on 7th August 2012](regulation/5DH.md)
 - [reg. 5DI Special provision in respect of Lehman Brothers investments and Keydata investments](regulation/5DI.md)

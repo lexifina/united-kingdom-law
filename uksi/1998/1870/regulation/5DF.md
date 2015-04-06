@@ -2,9 +2,9 @@
 title: Individual Savings Account Regulations 1998, reg. 5DF
 heading: Information required by regulation 5D
 status: In force
-extent:
-version: 2012-08-08
-source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DF/2012-08-08
+extent: E+W+S+N.I.
+version: 2015-04-06
+source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DF/2015-04-06
 ---
 
 # 5DF Information required by regulation 5D
@@ -19,7 +19,16 @@ source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DF/2012-08-08
   - (i) evidence of the amount of the defaulted investment payment to which the subscription relates and the date it was paid;
   - (ii) details of the defaulted investment in respect of which the defaulted investment payment was made;
   - (iii) the full name and address (including postcode) of the account manager of the stocks and shares account in which the defaulted investment was held;
-  - (iv) the full name and address (including postcode) of the maker of the defaulted investment payment.
+  - (iv) the full name and address (including postcode) of the maker of the defaulted investment payment;
+- (c) in relation to a subscription permitted by regulation 5DDA—
+  - (i) the deceased’s full name;
+  - (ii) the full address of the deceased’s permanent residence at the date of death;
+  - (iii) the deceased’s National Insurance number, if known;
+  - (iv) the deceased’s date of birth and date of death; and
+  - (v) the date of S’s marriage or civil partnership to the deceased;
+- (d) in relation to a subscription permitted by regulation 5DDA and made with an account manager other than the deceased’s account manager, the name and address of the deceased’s account manager.
+
+(1A) The requirements in sub-paragraph (1)(c) are met where the information is provided on the first instance a subscription permitted by regulation 5DDA is made to an account.
 
 (2) In this regulation—
 
