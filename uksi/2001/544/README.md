@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2015-04-06, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2015-04-20, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2015-04-06
+Source: https://www.legislation.gov.uk/uksi/2001/544/2015-04-20
 
 ## Contents
 
@@ -157,6 +157,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2015-04-06
 - [art. 53B Advising on regulated home reversion plans](article/53B.md)
 - [art. 53C Advising on regulated home purchase plans](article/53C.md)
 - [art. 53D Advising on regulated sale and rent back agreements](article/53D.md)
+- [art. 53DA Advising on regulated credit agreements for the acquisition of land](article/53DA.md)
 - [art. 53E Advising on conversion or transfer of pension benefits](article/53E.md)
 - [art. 54A Advice given in the course of administration by authorised person](article/54A.md)
 - [art. 54B Advice given by reason of providing pensions guidance under Part 20A of the Act](article/54B.md)
@@ -169,6 +170,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2015-04-06
 - [art. 60F Exempt agreements: exemptions relating to number of repayments to be made](article/60F.md)
 - [art. 60G Exempt agreements: exemptions relating to the total charge for credit](article/60G.md)
 - [art. 60H Exempt agreements: exemptions relating to the nature of the borrower](article/60H.md)
+- [art. 60HA Exempt agreements: exemptions not permitted under the mortgages directive](article/60HA.md)
 - [art. 60I Arranging administration by authorised person](article/60I.md)
 - [art. 60J Administration pursuant to agreement with authorised person](article/60J.md)
 - [art. 60JA Payment institutions](article/60JA.md)
@@ -184,6 +186,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2015-04-06
 - [art. 60Q Exempt agreements: exemptions relating to the nature of the hirer](article/60Q.md)
 - [art. 60R Other exclusions](article/60R.md)
 - [art. 60S Meaning of consumer etc.](article/60S.md)
+- [art. 61A Mortgage contracts which are not regulated mortgage contracts](article/61A.md)
 - [art. 63A Other exclusions](article/63A.md)
 - [art. 63B Entering into and administering regulated home reversion plans](article/63B.md)
 - [art. 63C Arranging administration by authorised person](article/63C.md)
@@ -211,6 +214,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2015-04-06
 - [art. 72F Interpretation](article/72F.md)
 - [art. 72G Local authorities](article/72G.md)
 - [art. 72H Insolvency practitioners](article/72H.md)
+- [art. 72I Registered consumer buy-to-let mortgage firms](article/72I.md)
 - [art. 74A Electronic money](article/74A.md)
 - [art. 77A Alternative finance investment bonds](article/77A.md)
 - [art. 82A Greenhouse gas emissions allowances](article/82A.md)
