@@ -2,9 +2,9 @@
 
 S.I. 2013/376. Made 2013-02-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2015-04-06, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2015-06-10, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/376/2015-04-06
+Source: https://www.legislation.gov.uk/uksi/2013/376/2015-06-10
 
 ## Contents
 
@@ -99,7 +99,6 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2015-04-06
 - [reg. 89 Claimants subject to no work-related requirements](regulation/89.md)
 - [reg. 90 Claimants subject to no work-related requirements - the earnings thresholds](regulation/90.md)
 - [reg. 91 Claimants subject to work-focused interview requirement only](regulation/91.md)
-- [reg. 92 Claimants subject to all work-related requirements - EEA jobseekers](regulation/92.md)
 - [reg. 93 Purposes of a work-focused interview](regulation/93.md)
 - [reg. 94 Work search requirement - interviews](regulation/94.md)
 - [reg. 95 Work search requirement - all reasonable action](regulation/95.md)
