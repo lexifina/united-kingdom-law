@@ -2,9 +2,9 @@
 
 S.I. 2013/376. Made 2013-02-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2015-06-10, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2015-08-03, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/376/2015-06-10
+Source: https://www.legislation.gov.uk/uksi/2013/376/2015-08-03
 
 ## Contents
 
@@ -126,6 +126,8 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2015-06-10
 - [reg. 117 The period of hardship payments](regulation/117.md)
 - [reg. 118 The amount of hardship payments](regulation/118.md)
 - [reg. 119 Recoverability of hardship payments](regulation/119.md)
+- [reg. 19A Waiting Days](regulation/19A.md)
+- [reg. 20A Awards](regulation/20A.md)
 - [reg. 22A Apportionment where re-claim delayed after loss of employment](regulation/22A.md)
 - [reg. 34A Charges attributable to an assessment period](regulation/34A.md)
 - [reg. 4A Responsibility for children looked after by a local authority](regulation/4A.md)
