@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2015-04-12, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2015-10-12, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2015-04-12
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2015-10-12
 
 ## Contents
 
@@ -169,6 +169,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2015-04-12
 - [reg. 50C Class 3 contributions: tax years 2006-07 to 2015-16: unavailability of pension statements 2013-14 to 2016-17](regulation/50C.md)
 - [reg. 52A Return of contributions paid in excess of maxima prescribed in regulation 21](regulation/52A.md)
 - [reg. 55A Repayment of Class 1A contributions: certain earnings no longer treated as earnings for income tax purposes](regulation/55A.md)
+- [reg. 56A Repayment of Class 3A contributions](regulation/56A.md)
 - [reg. 61B Voluntary Class 2 contributions: tax years 2006-07 to 2015-16: unavailability of pension statements 2013-14 to 2016-17](regulation/61B.md)
 - [reg. 63A Collection of unpaid Class 2 contributions through PAYE code](regulation/63A.md)
 - [reg. 65A Amount of Class 3 contributions payable by virtue of regulation 50A](regulation/65A.md)
