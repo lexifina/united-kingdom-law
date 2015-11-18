@@ -2,9 +2,9 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2015-04-13, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2015-11-18, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/1994/22/2015-04-13
+Source: https://www.legislation.gov.uk/ukpga/1994/22/2015-11-18
 
 ## Contents
 
@@ -133,7 +133,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2015-04-13
   - Part I General
     - [Sch. 1 para. 1](schedule/1/paragraph/1.md)
     - [Sch. 1 para. 1ZA](schedule/1/paragraph/1ZA.md)
-  - Part IA Light passenger vehicles: graduated rates of duty
+  - Part IA Light passenger vehicles registered before 1 April 2017: graduated rates of duty
     - Vehicles to which this Part applies
       - [Sch. 1 para. 1A](schedule/1/paragraph/1A.md)
     - Graduated rates of duty
@@ -148,6 +148,19 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2015-04-13
       - [Sch. 1 para. 1F](schedule/1/paragraph/1F.md)
     - Meaning of “EC certificate of conformity” and “UK approval certificate”
       - [Sch. 1 para. 1G](schedule/1/paragraph/1G.md)
+  - PART 1AA Light Passenger Vehicles Registered On or After 1 April 2017
+    - Vehicles to which this Part applies etc
+      - [Sch. 1 para. 1GA](schedule/1/paragraph/1GA.md)
+    - Exemption from paying duty on first vehicle licence for certain vehicles
+      - [Sch. 1 para. 1GB](schedule/1/paragraph/1GB.md)
+    - Graduated rates of duty payable on first vehicle licence
+      - [Sch. 1 para. 1GC](schedule/1/paragraph/1GC.md)
+    - Rates of duty payable on any other vehicle licence for vehicle
+      - [Sch. 1 para. 1GD](schedule/1/paragraph/1GD.md)
+    - Higher rates of duty: vehicles with a price exceeding £40,000
+      - [Sch. 1 para. 1GE](schedule/1/paragraph/1GE.md)
+    - Calculating the price of a vehicle
+      - [Sch. 1 para. 1GF](schedule/1/paragraph/1GF.md)
   - Part IB Light goods vehicles
     - Vehicles to which this Part applies
       - [Sch. 1 para. 1H](schedule/1/paragraph/1H.md)
