@@ -2,9 +2,9 @@
 
 wsi/2013/3029. Made 2013-11-27.
 
-The files here are the text legislation.gov.uk publishes as in force from 2015-05-26, one file per provision. Earlier versions, from 2013-11-27, are in the history before it: `git log -- uksi/2013/3029` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2016-01-20, one file per provision. Earlier versions, from 2013-11-27, are in the history before it: `git log -- uksi/2013/3029` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/3029/2015-05-26
+Source: https://www.legislation.gov.uk/uksi/2013/3029/2016-01-20
 
 ## Contents
 
@@ -168,6 +168,7 @@ Source: https://www.legislation.gov.uk/uksi/2013/3029/2015-05-26
 - [Sch. 5, para. 31](schedule/5/paragraph/31.md)
 - [Sch. 5, para. 32](schedule/5/paragraph/32.md)
 - [Sch. 5, para. 33](schedule/5/paragraph/33.md)
+- [Sch. 5, para. 27A](schedule/5/paragraph/27A.md)
 - [Sch. 5, para. 28A](schedule/5/paragraph/28A.md)
 - [Sch. 6, para. 1 Applicable amounts: persons who are not pensioners](schedule/6/paragraph/1.md)
 - [Sch. 6, para. 2 Polygamous marriages: persons who are not pensioners](schedule/6/paragraph/2.md)
