@@ -3,8 +3,8 @@ title: Individual Savings Account Regulations 1998, reg. 5DDA
 heading: Additional permitted subscription to an account other than a junior ISA account
 status: In force
 extent: E+W+S+N.I.
-version: 2015-04-06
-source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDA/2015-04-06
+version: 2016-02-01
+source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDA/2016-02-01
 ---
 
 # 5DDA Additional permitted subscription to an account other than a junior ISA account
@@ -51,25 +51,18 @@ whichever is the later.
 
 (7) The following regulations do not apply to a subscription permitted by this regulation—
 
-- (a) 4(1B)(a), (b) and (e);
-- (b) 4B;
+- (a) ................................
+- (b) ................................
 - (c) 6(3);
-- (d) 10(2)(b), (c) and (ca);
-- (e) 21A(3)(b)(ii) and (iii); and
-- (f) 31(3)(c)(ii) and (iii).
+- (d) ................................
+- (e) ................................
+- (f) ................................
 
-(8) The requirement in regulation 10(2)(d) is deemed as met where S makes a subscription permitted by this regulation.
+(8) ................................
 
-(9) Regulation 12(3) applies to a subscription permitted in accordance with this regulation with the following modifications—
+(9) ................................
 
-- (a) omit sub-paragraphs (d) and (e) where an account is opened in a year to which regulation 12(2) refers solely to receive subscriptions permitted by this regulation; and
-- (b) omit sub-paragraph (ea); and
-- (c) in sub-paragraph (f), omit the words after “or over”.
-
-(10) Regulation 21 applies to a subscription permitted in accordance with this regulation with the following modifications—
-
-- (a) in paragraph (1), as if that subscription was a previous years’ subscription; and
-- (b) in sub-paragraph (6), omit sub-paragraphs (b)(iii) and (iv).
+(10) ................................
 
 (11) In this regulation—
 
