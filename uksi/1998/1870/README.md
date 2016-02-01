@@ -2,9 +2,9 @@
 
 S.I. 1998/1870. Made 1998-07-31.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-01-01, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2016-02-01, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1998/1870/2016-01-01
+Source: https://www.legislation.gov.uk/uksi/1998/1870/2016-02-01
 
 ## Contents
 
@@ -63,6 +63,8 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2016-01-01
 - [reg. 5DC Default event in respect of cash account](regulation/5DC.md)
 - [reg. 5DD Defaulted investment payment](regulation/5DD.md)
 - [reg. 5DDA Additional permitted subscription to an account other than a junior ISA account](regulation/5DDA.md)
+- [reg. 5DDB Flexible account](regulation/5DDB.md)
+- [reg. 5DDC Additional permitted subscription of cash to an account other than a junior ISA on closure of Help to Buy ISA](regulation/5DDC.md)
 - [reg. 5DE Additional permitted subscription to a junior ISA account](regulation/5DE.md)
 - [reg. 5DF Information required by regulation 5D](regulation/5DF.md)
 - [reg. 5DFA Declarations required by regulation 5D](regulation/5DFA.md)

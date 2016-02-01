@@ -3,8 +3,8 @@ title: Individual Savings Account Regulations 1998, reg. 5DF
 heading: Information required by regulation 5D
 status: In force
 extent: E+W+S+N.I.
-version: 2015-04-06
-source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DF/2015-04-06
+version: 2016-02-01
+source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DF/2016-02-01
 ---
 
 # 5DF Information required by regulation 5D
@@ -12,7 +12,8 @@ source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DF/2015-04-06
 (1) The information specified by this regulation is—
 
 - (a) in relation to a defaulted cash account subscription—
-  - (i) the amount held in the defaulted cash account to which the subscription relates immediately before the default event occurred (including interest accrued but not paid at that time);
+  - (i) evidence of the amount held in the defaulted cash account to which the subscription relates immediately before the default event occurred (including interest accrued but not paid at that time);
+  - (ia) in the case of a flexible account, in the year in which the default event occurred and before such event, evidence of the amount (if any) of cash withdrawn from the account which was not replaced by a replacement subscription;
   - (ii) the current year’s subscription made to that account; and
   - (iii) the date on which the first subscription (if any) was made to that account, in the year in which the defaulted cash subscription is made;
 - (b) in relation to a defaulted investment subscription or a subscription permitted by regulation 5DE—
@@ -32,4 +33,4 @@ source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DF/2015-04-06
 
 (2) In this regulation—
 
-  “current year’s subscription” in relation to a defaulted cash account means—subscriptions made to the account in the year in which the defaulted cash account subscription is made, but before the default event; andsubscriptions made to any other account held by the account investor in the year in which the defaulted cash account subscription is made and transferred to the account before the subscription is made.
+  “current year’s subscription” in relation to a defaulted cash account means—subscriptions (other than a subscription to the account made in accordance with regulation 5D) made to the account in the year in which the defaulted cash account subscription is made, but before the default event; andsubscriptions made to any other account held by the account investor in the year in which the defaulted cash account subscription is made and transferred to the account before the subscription is made.
