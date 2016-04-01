@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-03-16, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2016-04-01, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2016-03-16
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2016-04-01
 
 ## Contents
 
@@ -110,12 +110,10 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2016-03-16
 - [Sch. 3, para. 3 Circumstances in which a person is to be treated as occupying a dwelling as his home](schedule/3/paragraph/3.md)
 - [Sch. 3, para. 4 Housing costs not met](schedule/3/paragraph/4.md)
 - [Sch. 3, para. 5 Apportionment of housing costs](schedule/3/paragraph/5.md)
-- [Sch. 3, para. 6 Existing housing costs](schedule/3/paragraph/6.md)
-- [Sch. 3, para. 7 Transitional Protection](schedule/3/paragraph/7.md)
-- [Sch. 3, para. 8 New housing costs](schedule/3/paragraph/8.md)
-- [Sch. 3, para. 9 General exclusions from paragraphs 6 and 8](schedule/3/paragraph/9.md)
+- [Sch. 3, para. 8 Housing costs](schedule/3/paragraph/8.md)
+- [Sch. 3, para. 9 General exclusions from paragraph 8](schedule/3/paragraph/9.md)
 - [Sch. 3, para. 10 The calculation for loans](schedule/3/paragraph/10.md)
-- [Sch. 3, para. 11 General provisions applying to new and existing housing costs](schedule/3/paragraph/11.md)
+- [Sch. 3, para. 11 General provisions applying to ... housing costs](schedule/3/paragraph/11.md)
 - [Sch. 3, para. 12 The standard rate](schedule/3/paragraph/12.md)
 - [Sch. 3, para. 13 Excessive Housing Costs](schedule/3/paragraph/13.md)
 - [Sch. 3, para. 14 Linking rule](schedule/3/paragraph/14.md)
