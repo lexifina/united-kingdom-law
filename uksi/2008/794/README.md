@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-03-16, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2016-04-01, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2016-03-16
+Source: https://www.legislation.gov.uk/uksi/2008/794/2016-04-01
 
 ## Contents
 
@@ -198,10 +198,10 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2016-03-16
 - [Sch. 6, para. 6 Housing costs not met](schedule/6/paragraph/6.md)
 - [Sch. 6, para. 7 Apportionment of housing costs](schedule/6/paragraph/7.md)
 - [Sch. 6, para. 8 Existing housing costs](schedule/6/paragraph/8.md)
-- [Sch. 6, para. 9 New housing costs](schedule/6/paragraph/9.md)
-- [Sch. 6, para. 10 General exclusions from paragraphs 8 and 9](schedule/6/paragraph/10.md)
+- [Sch. 6, para. 9](schedule/6/paragraph/9.md)
+- [Sch. 6, para. 10 General exclusions from paragraph 9](schedule/6/paragraph/10.md)
 - [Sch. 6, para. 11 The calculation for loans](schedule/6/paragraph/11.md)
-- [Sch. 6, para. 12 General provisions applying to new and existing housing costs](schedule/6/paragraph/12.md)
+- [Sch. 6, para. 12 General provisions applying to housing costs](schedule/6/paragraph/12.md)
 - [Sch. 6, para. 13 The standard rate](schedule/6/paragraph/13.md)
 - [Sch. 6, para. 14 Excessive Housing Costs](schedule/6/paragraph/14.md)
 - [Sch. 6, para. 15 Linking rule](schedule/6/paragraph/15.md)
