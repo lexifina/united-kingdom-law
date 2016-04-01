@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2015-11-03, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2016-04-01, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2015-11-03
+Source: https://www.legislation.gov.uk/uksi/1996/207/2016-04-01
 
 ## Contents
 
@@ -250,11 +250,10 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2015-11-03
 - [Sch. 2, para. 3 Circumstances in which a person is to be treated as occupying a dwelling as his home](schedule/2/paragraph/3.md)
 - [Sch. 2, para. 4 Housing costs not met](schedule/2/paragraph/4.md)
 - [Sch. 2, para. 5 Apportionment of housing costs](schedule/2/paragraph/5.md)
-- [Sch. 2, para. 6 Existing housing costs](schedule/2/paragraph/6.md)
-- [Sch. 2, para. 7 New housing costs](schedule/2/paragraph/7.md)
-- [Sch. 2, para. 8 General exclusions from paragraphs 6 and 7](schedule/2/paragraph/8.md)
+- [Sch. 2, para. 7 Housing costs](schedule/2/paragraph/7.md)
+- [Sch. 2, para. 8 General exclusions from Paragraph 7](schedule/2/paragraph/8.md)
 - [Sch. 2, para. 9 The calculation for loans](schedule/2/paragraph/9.md)
-- [Sch. 2, para. 10 General provisions applying to new and existing housing costs](schedule/2/paragraph/10.md)
+- [Sch. 2, para. 10 General provisions applying to ... housing costs](schedule/2/paragraph/10.md)
 - [Sch. 2, para. 11 The standard rate](schedule/2/paragraph/11.md)
 - [Sch. 2, para. 12 Excessive Housing Costs](schedule/2/paragraph/12.md)
 - [Sch. 2, para. 13 Linking rule](schedule/2/paragraph/13.md)
