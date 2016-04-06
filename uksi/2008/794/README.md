@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-04-01, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2016-04-06, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2016-04-01
+Source: https://www.legislation.gov.uk/uksi/2008/794/2016-04-06
 
 ## Contents
 
@@ -225,6 +225,7 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2016-04-01
 - [Sch. 7, para. 13](schedule/7/paragraph/13.md)
 - [Sch. 7, para. 14](schedule/7/paragraph/14.md)
 - [Sch. 7, para. 11A](schedule/7/paragraph/11A.md)
+- [Sch. 7, para. 3A](schedule/7/paragraph/3A.md)
 - [Sch. 7, para. 5A](schedule/7/paragraph/5A.md)
 - [Sch. 8, para. 1](schedule/8/paragraph/1.md)
 - [Sch. 8, para. 2](schedule/8/paragraph/2.md)
