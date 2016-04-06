@@ -2,9 +2,9 @@
 
 S.I. 1998/1870. Made 1998-07-31.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-02-01, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2016-04-06, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1998/1870/2016-02-01
+Source: https://www.legislation.gov.uk/uksi/1998/1870/2016-04-06
 
 ## Contents
 
@@ -79,3 +79,4 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2016-02-01
 - [reg. 5DL Specified amount for the purposes of a defaulted investment subscription in respect of a Lehman Brothers investment](regulation/5DL.md)
 - [reg. 5DM Special application of regulations 5DJ to 5DL in respect of a Keydata investment](regulation/5DM.md)
 - [reg. 5E Subscriptions made by account investors issued with certificates by Royal Bank of Scotland Group disregarded for the purposes of regulations 4ZA and 31(3)(c)(ii)](regulation/5E.md)
+- [reg. 8A Qualifying investments for an innovative finance component](regulation/8A.md)
