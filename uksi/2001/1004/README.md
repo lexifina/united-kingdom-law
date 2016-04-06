@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2015-10-12, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2016-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2015-10-12
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2016-04-06
 
 ## Contents
 
@@ -51,7 +51,6 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2015-10-12
 - [reg. 50 Class 3 contributions not paid within prescribed periods](regulation/50.md)
 - [reg. 51 Disposal of contributions not properly paid](regulation/51.md)
 - [reg. 52 Return of contributions paid in error](regulation/52.md)
-- [reg. 54 Return of Class 1 contributions paid at the non-contracted out rate instead of at the contracted-out rate](regulation/54.md)
 - [reg. 55 Repayment of Class 1A contributions](regulation/55.md)
 - [reg. 56 Return of precluded Class 3 contributions](regulation/56.md)
 - [reg. 57 Calculation of return of contributions](regulation/57.md)
@@ -160,6 +159,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2015-10-12
 - [reg. 148A Conditions of payment of Class 3 contributions: transfers to the Communities’ pension scheme](regulation/148A.md)
 - [reg. 148B Conditions of payment of Class 3 contributions: transfers to the Communities’ pension scheme](regulation/148B.md)
 - [reg. 148C Conditions of payment of Class 3 contributions: transfers to the Communities’ pension scheme](regulation/148C.md)
+- [reg. 154A](regulation/154A.md)
 - [reg. 155A Decisions taken by officers of the Inland Revenue in respect of contributions which are prescribed for the purposes of section 8(1)(m) of the Transfer Act](regulation/155A.md)
 - [reg. 22A Amounts to be treated as earnings in connection with the use of qualifying vehicles other than cycles](regulation/22A.md)
 - [reg. 22B Amounts to be treated as earnings: Part 7A of ITEPA 2003](regulation/22B.md)
@@ -212,6 +212,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2015-10-12
 - [Sch. 3, para. 9](schedule/3/paragraph/9.md)
 - [Sch. 3, para. 12 Independent advice in respect of conversions and transfers of pension scheme benefits](schedule/3/paragraph/12.md)
 - [Sch. 3, para. 16 Expenses of MPs and other representatives](schedule/3/paragraph/16.md)
+- [Sch. 3, para. 17 Travel expenses of members of local authorities etc](schedule/3/paragraph/17.md)
 - [Sch. 3, para. 18 Payments made to internationally mobile employees](schedule/3/paragraph/18.md)
 - [Sch. 3, para. 18 Payments made from the In-Work Emergency Discretion Fund](schedule/3/paragraph/18.md)
 - [Sch. 3, para. 19 Payments made from the In-Work Emergency Fund](schedule/3/paragraph/19.md)
@@ -226,13 +227,17 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2015-10-12
 - [Sch. 3, para. 12C HM Forces’ Continuity of Education Allowance](schedule/3/paragraph/12C.md)
 - [Sch. 3, para. 14A Recommended medical treatment](schedule/3/paragraph/14A.md)
 - [Sch. 3, para. 15A Experts seconded to a body of the European Union](schedule/3/paragraph/15A.md)
+- [Sch. 3, para. 1A](schedule/3/paragraph/1A.md)
 - [Sch. 3, para. 2A Payments connected to amounts within regulation 22B](schedule/3/paragraph/2A.md)
 - [Sch. 3, para. 3A Travel by unpaid directors of not-for-profit companies](schedule/3/paragraph/3A.md)
 - [Sch. 3, para. 3B Travel where directorship held as part of a trade or profession](schedule/3/paragraph/3B.md)
 - [Sch. 3, para. 3C Travel between linked employments](schedule/3/paragraph/3C.md)
+- [Sch. 3, para. 3ZA Meaning of “workplace” and “permanent workplace”](schedule/3/paragraph/3ZA.md)
+- [Sch. 3, para. 3ZB Travel for necessary attendance: employment intermediaries](schedule/3/paragraph/3ZB.md)
 - [Sch. 3, para. 6B Interpretation – qualifying childcare vouchers](schedule/3/paragraph/6B.md)
 - [Sch. 3, para. 7A Qualifying childcare vouchers for employees who joined a scheme on or after 6th April 2011, or before 6th April 2011 where there has been a break in employment or a 52 week break in receiving vouchers recommencing on or after 6th April 2011](schedule/3/paragraph/7A.md)
 - [Sch. 3, para. 7E Van fuel](schedule/3/paragraph/7E.md)
+- [Sch. 3, para. 8A Amounts exempted from income tax under section 289A of ITEPA 2003](schedule/3/paragraph/8A.md)
 - [Sch. 3, para. 1](schedule/3/part/I/paragraph/1.md)
 - [Sch. 3, para. 2 Interpretation](schedule/3/part/I/paragraph/2.md)
 - [Sch. 3, para. 1 Certain payments in kind to be disregarded](schedule/3/part/II/paragraph/1.md)
@@ -319,7 +324,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2015-10-12
 - [Sch. 3, para. 7 Sickness payments attributable to contributions made by employed earner](schedule/3/part/X/paragraph/7.md)
 - [Sch. 3, para. 8 Expenses and other payments not charged to income tax under miscellaneous exemptions](schedule/3/part/X/paragraph/8.md)
 - [Sch. 3, para. 9 VAT on the supply of goods and services by employed earner](schedule/3/part/X/paragraph/9.md)
-- [Sch. 3, para. 10 Employee’s indemnity insurance](schedule/3/part/X/paragraph/10.md)
+- [Sch. 3, para. 10 Employee’s liabilities and indemnity insurance](schedule/3/part/X/paragraph/10.md)
 - [Sch. 3, para. 11 Fees and subscriptions to professional bodies, learned societies etc](schedule/3/part/X/paragraph/11.md)
 - [Sch. 3, para. 12 Holiday pay](schedule/3/part/X/paragraph/12.md)
 - [Sch. 3, para. 13 Payments to ministers of religion](schedule/3/part/X/paragraph/13.md)
@@ -429,7 +434,6 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2015-10-12
 - [Sch. 4A, para. 9 Information about payments to the employee, etc](schedule/4A/paragraph/9.md)
 - [Sch. 4A, para. 10 Information about payments to the employee, etc](schedule/4A/paragraph/10.md)
 - [Sch. 4A, para. 11 Information about payments to the employee, etc](schedule/4A/paragraph/11.md)
-- [Sch. 4A, para. 12 Information about payments to the employee, etc](schedule/4A/paragraph/12.md)
 - [Sch. 4A, para. 14 Information about statutory maternity pay](schedule/4A/paragraph/14.md)
 - [Sch. 4A, para. 15 Information about ordinary statutory paternity pay](schedule/4A/paragraph/15.md)
 - [Sch. 4A, para. 18 Information about statutory adoption pay](schedule/4A/paragraph/18.md)
