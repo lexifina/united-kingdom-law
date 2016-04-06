@@ -3,15 +3,15 @@ title: Individual Savings Account Regulations 1998, reg. 5DDB
 heading: Flexible account
 status: In force
 extent: E+W+S+N.I.
-version: 2016-02-01
-source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDB/2016-02-01
+version: 2016-04-06
+source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDB/2016-04-06
 ---
 
 # 5DDB Flexible account
 
-(1) −The terms and conditions of an account (other than a junior ISA account) (“flexible account”) may provide for an account investor to be able to replace (in whole or part) a cash amount withdrawn by the account investor in any year by a replacement subscription of a cash amount (“replacement subscription”) made in that year.
+(1) −The terms and conditions of an account (other than a junior ISA account) (“flexible account”) may provide for an account investor to be able to replace (in whole or part) a cash amount withdrawn by the account investor in any year by a replacement subscription of a cash amount or qualifying investments for a stocks and shares component within regulation 7(2)(h) (“replacement subscription”) made in that year.
 
-(2) Subject to regulation 4(1B)(a) and (b), a replacement subscription in respect of a subscription counting towards the limit in regulation 4ZA(1) may be made into any account of the account investor.
+(2) Subject to regulation 4(1B)(a), (b) and (ba), a replacement subscription in respect of a subscription counting towards the limit in regulation 4ZA(1) may be made into any account of the account investor.
 
 (3) Any other replacement subscription may be made only to the account from which the withdrawal of a cash amount it is replacing was made.
 
