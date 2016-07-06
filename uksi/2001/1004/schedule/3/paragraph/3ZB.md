@@ -2,9 +2,9 @@
 title: Social Security (Contributions) Regulations 2001, Sch. 3, para. 3ZB
 heading: Travel for necessary attendance: employment intermediaries
 status: In force
-extent:
-version: 2016-04-06
-source: https://www.legislation.gov.uk/uksi/2001/1004/schedule/3/paragraph/3ZB/2016-04-06
+extent: E+W+S+N.I.
+version: 2016-07-06
+source: https://www.legislation.gov.uk/uksi/2001/1004/schedule/3/paragraph/3ZB/2016-07-06
 ---
 
 # Sch. 3 para. 3ZB Travel for necessary attendance: employment intermediaries
@@ -34,7 +34,9 @@ This is subject to the following provisions of this paragraph.
 
 (6) In determining for the purposes of sub-paragraphs (4) to (5) whether the conditions in section 51, 52 or 53 of ITEPA 2003 are or would be met in relation to the employment intermediary—
 
-- (a) in section 50(1)(b) of that Act, disregard the words “that is not employment income”, and
+- (a) in section 51(1) of that Act—
+  - (i) disregard “either” in the opening words, and
+  - (ii) disregard paragraph (b) (and the preceding “or”), and
 - (b) read references to the intermediary as references to the employment intermediary.
 
 (7) In determining whether this paragraph applies, no regard is to be had to any arrangements the main purpose, or one of the main purposes, of which is to secure that this paragraph does not to any extent apply.
