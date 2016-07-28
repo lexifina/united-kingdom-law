@@ -2,16 +2,15 @@
 
 S.I. 2002/1792. Made 2002-07-11.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-04-11, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2016-07-28, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2002/1792/2016-04-11
+Source: https://www.legislation.gov.uk/uksi/2002/1792/2016-07-28
 
 ## Contents
 
 - [reg. 1 Citation, commencement and interpretation](regulation/1.md)
 - [reg. 2 Persons not in Great Britain](regulation/2.md)
 - [reg. 3 Persons temporarily absent from Great Britain](regulation/3.md)
-- [reg. 4 Persons receiving treatment outside Great Britain](regulation/4.md)
 - [reg. 5 Persons treated as being or not being members of the same household](regulation/5.md)
 - [reg. 6 Amount of the guarantee credit](regulation/6.md)
 - [reg. 7 Savings Credit](regulation/7.md)
@@ -40,7 +39,7 @@ Source: https://www.legislation.gov.uk/uksi/2002/1792/2016-04-11
 - [reg. 17ZA Treatment of final payments of income](regulation/17ZA.md)
 - [reg. 1A Disapplication of section 1(1A) of the Social Security Administration Act](regulation/1A.md)
 - [reg. 24A Rounding of fractions](regulation/24A.md)
-- [reg. 3A Persons temporarily absent from Great Britain on 6th October 2008](regulation/3A.md)
+- [reg. 4A Meaning of “qualifying young person”](regulation/4A.md)
 - [reg. 7A Limitation of savings credit for certain mixed-age couples](regulation/7A.md)
 - [Sch. I, para. 1 Severe disablement](schedule/I/paragraph/1.md)
 - [Sch. I, para. 2 Persons residing with the claimant whose presence is ignored](schedule/I/paragraph/2.md)
