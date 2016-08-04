@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-07-25, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2016-08-04, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2016-07-25
+Source: https://www.legislation.gov.uk/uksi/2008/794/2016-08-04
 
 ## Contents
 
@@ -127,11 +127,11 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2016-07-25
 - [reg. 134 Calculation of covenant income where no grant income or no contribution is assessed](regulation/134.md)
 - [reg. 135 Relationships with amounts to be disregarded under Schedule 8](regulation/135.md)
 - [reg. 136 Other amounts to be disregarded](regulation/136.md)
-- [reg. 137 Treatment of student loans](regulation/137.md)
+- [reg. 137 Treatment of student loans and postgraduate master’s degree loans](regulation/137.md)
 - [reg. 138 Treatment of payments from access funds](regulation/138.md)
 - [reg. 139 Treatment of fee loans](regulation/139.md)
 - [reg. 140 Disregard of contribution](regulation/140.md)
-- [reg. 141](regulation/141.md)
+- [reg. 141 Further disregard of student’s income](regulation/141.md)
 - [reg. 142 Income treated as capital](regulation/142.md)
 - [reg. 143 Disregard of changes occurring during summer vacation](regulation/143.md)
 - [reg. 144 Waiting days](regulation/144.md)
@@ -157,6 +157,7 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2016-07-25
 - [reg. 167 Modification in the calculation of income](regulation/167.md)
 - [reg. 168 Reduction in certain cases](regulation/168.md)
 - [reg. 169 Payment of a contributory allowance for days of certain regular treatment](regulation/169.md)
+- [reg. 139A Treatment of special support loans](regulation/139A.md)
 - [reg. 147A Claimants appealing a decision](regulation/147A.md)
 - [reg. 2A Disapplication of section 1(1A) of the Social Security Administration Act 1992](regulation/2A.md)
 - [reg. 32A Claimants to be treated as not having limited capability for work at the end of the period covered by medical evidence](regulation/32A.md)
