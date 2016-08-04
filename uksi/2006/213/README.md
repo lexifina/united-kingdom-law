@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-07-28, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2016-08-04, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2016-07-28
+Source: https://www.legislation.gov.uk/uksi/2006/213/2016-08-04
 
 ## Contents
 
@@ -70,7 +70,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2016-07-28
 - [reg. 61 Covenant income where no grant income or no contribution is assessed](regulation/61.md)
 - [reg. 62 Relationship with amounts to be disregarded under Schedule 5](regulation/62.md)
 - [reg. 63 Other amounts to be disregarded](regulation/63.md)
-- [reg. 64 Treatment of student loans](regulation/64.md)
+- [reg. 64 Treatment of student loans and postgraduate master’s degree loans](regulation/64.md)
 - [reg. 65 Treatment of payments from access funds](regulation/65.md)
 - [reg. 66 Disregard of contribution and rent](regulation/66.md)
 - [reg. 67 Further disregard of student’s income](regulation/67.md)
@@ -142,6 +142,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2016-07-28
 - [reg. 18A Amended determinations](regulation/18A.md)
 - [reg. 29A Date on which income consisting of earnings from employment as an employed earner are taken into account](regulation/29A.md)
 - [reg. 64A Treatment of fee loans](regulation/64A.md)
+- [reg. 64B Treatment of special support loans](regulation/64B.md)
 - [reg. 72A Duration of extended payment period](regulation/72A.md)
 - [reg. 72B Amount of extended payment](regulation/72B.md)
 - [reg. 72C Extended payments – movers](regulation/72C.md)
