@@ -2,9 +2,9 @@
 
 S.I. 2013/376. Made 2013-02-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-07-25, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2016-08-04, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/376/2016-07-25
+Source: https://www.legislation.gov.uk/uksi/2013/376/2016-08-04
 
 ## Contents
 
@@ -76,7 +76,7 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2016-07-25
 - [reg. 66 What is included in unearned income?](regulation/66.md)
 - [reg. 67 Meaning of “retirement pension income”](regulation/67.md)
 - [reg. 68 Person treated as having student income](regulation/68.md)
-- [reg. 69 Calculation of student income - student loans](regulation/69.md)
+- [reg. 69 Calculation of student income - student loans and postgraduate master’s degree loans](regulation/69.md)
 - [reg. 70 Calculation of student income - grants](regulation/70.md)
 - [reg. 71 Calculation of student income - amount for an assessment period](regulation/71.md)
 - [reg. 72 Assumed yield from capital](regulation/72.md)
