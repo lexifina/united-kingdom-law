@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-07-25, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2016-08-04, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2016-07-25
+Source: https://www.legislation.gov.uk/uksi/1996/207/2016-08-04
 
 ## Contents
 
@@ -126,7 +126,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2016-07-25
 - [reg. 133 Covenant income where no grant income or no contribution is assessed](regulation/133.md)
 - [reg. 134 Relationship with amounts to be disregarded under Schedule 7](regulation/134.md)
 - [reg. 135 Other amounts to be disregarded](regulation/135.md)
-- [reg. 136 Treatment of student loans](regulation/136.md)
+- [reg. 136 Treatment of student loans and postgraduate master’s degree loans](regulation/136.md)
 - [reg. 137 Disregard of contribution](regulation/137.md)
 - [reg. 138 Income treated as capital](regulation/138.md)
 - [reg. 139 Disregard of changes occurring during summer vacation](regulation/139.md)
@@ -168,6 +168,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2016-07-25
 - [reg. 102D Deduction in respect of tax for participants in the self-employment route...](regulation/102D.md)
 - [reg. 136A Treatment of payments from access funds](regulation/136A.md)
 - [reg. 136B Treatment of fee loans](regulation/136B.md)
+- [reg. 136C Treatment of special support loans](regulation/136C.md)
 - [reg. 137a Further disregard of student’s income](regulation/137a.md)
 - [reg. 13A Additional restrictions on availability for lone parents](regulation/13A.md)
 - [reg. 146A Meaning of “couple in hardship”](regulation/146A.md)
