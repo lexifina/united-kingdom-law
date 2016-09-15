@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-01-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2016-09-15, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2016-01-01
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2016-09-15
 
 ## Contents
 
@@ -109,6 +109,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2016-01-01
     - [s. 64 Demutualisation of building society](section/64.md)
     - [s. 64A Initial transfer of assets to trustees of unit trust scheme](section/64A.md)
     - [s. 65 Incorporation of limited liability partnership](section/65.md)
+    - [s. 65A PAIF seeding relief and COACS seeding relief](section/65A.md)
     - [s. 66 Transfers involving public bodies](section/66.md)
     - [s. 67 Transfer in consequence of reorganisation of parliamentary constituencies](section/67.md)
     - [s. 67A Acquisitions by certain health service bodies](section/67A.md)
@@ -168,6 +169,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2016-01-01
     - [s. 100 Companies](section/100.md)
     - [s. 101 Unit trust schemes](section/101.md)
     - [s. 102 Open-ended investment companies](section/102.md)
+    - [s. 102A Co-ownership authorised contractual schemes](section/102A.md)
     - [s. 103 Joint purchasers](section/103.md)
     - [s. 104 Partnerships](section/104.md)
     - [s. 105 Trustees](section/105.md)
@@ -424,6 +426,41 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2016-01-01
     - [Sch. 4 para. 16C](schedule/4/paragraph/16C.md)
   - Arrangements involving public or educational bodies
     - [Sch. 4 para. 17](schedule/4/paragraph/17.md)
+- SCHEDULE 4ZA Stamp duty land tax: higher rates for additional dwellings and dwellings purchased by companies
+  - PART 1 Higher rates
+    - [Sch. 4ZA para. 1](schedule/4ZA/paragraph/1.md)
+  - PART 2 Meaning of “higher rates transaction”
+    - Meaning of “higher rates transaction” etc
+      - [Sch. 4ZA para. 2](schedule/4ZA/paragraph/2.md)
+    - Single dwelling transactions
+      - [Sch. 4ZA para. 3](schedule/4ZA/paragraph/3.md)
+      - [Sch. 4ZA para. 4](schedule/4ZA/paragraph/4.md)
+    - Multiple dwelling transactions
+      - [Sch. 4ZA para. 5](schedule/4ZA/paragraph/5.md)
+      - [Sch. 4ZA para. 6](schedule/4ZA/paragraph/6.md)
+      - [Sch. 4ZA para. 7](schedule/4ZA/paragraph/7.md)
+  - PART 3 Supplementary provisions
+    - Further provision in connection with paragraph 3(6) and (7)
+      - [Sch. 4ZA para. 8](schedule/4ZA/paragraph/8.md)
+    - Spouses and civil partners purchasing alone
+      - [Sch. 4ZA para. 9](schedule/4ZA/paragraph/9.md)
+    - Settlements and bare trusts
+      - [Sch. 4ZA para. 10](schedule/4ZA/paragraph/10.md)
+      - [Sch. 4ZA para. 11](schedule/4ZA/paragraph/11.md)
+      - [Sch. 4ZA para. 12](schedule/4ZA/paragraph/12.md)
+      - [Sch. 4ZA para. 13](schedule/4ZA/paragraph/13.md)
+    - Partnerships
+      - [Sch. 4ZA para. 14](schedule/4ZA/paragraph/14.md)
+    - Alternative finance arrangements
+      - [Sch. 4ZA para. 15](schedule/4ZA/paragraph/15.md)
+    - Major interests in dwellings inherited jointly
+      - [Sch. 4ZA para. 16](schedule/4ZA/paragraph/16.md)
+    - Dwellings outside England, Wales and Northern Ireland
+      - [Sch. 4ZA para. 17](schedule/4ZA/paragraph/17.md)
+    - What counts as a dwelling
+      - [Sch. 4ZA para. 18](schedule/4ZA/paragraph/18.md)
+    - Power to modify this Schedule
+      - [Sch. 4ZA para. 19](schedule/4ZA/paragraph/19.md)
 - SCHEDULE 4A Stamp duty land tax: higher rate for certain transactions
   - Meaning of “higher threshold interest”
     - [Sch. 4A para. 1](schedule/4A/paragraph/1.md)
@@ -441,17 +478,23 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2016-01-01
     - [Sch. 4A para. 5B](schedule/4A/paragraph/5B.md)
   - Financial institutions acquiring dwellings in the course of lending
     - [Sch. 4A para. 5C](schedule/4A/paragraph/5C.md)
-  - Dwellings for occupation by certain employees etc
+  - Acquisition under a regulated home reversion plan
+    - [Sch. 4A para. 5Cn1](schedule/4A/paragraph/5Cn1.md)
+  - Dwellings for occupation by certain employees etc of a relievable business
     - [Sch. 4A para. 5D](schedule/4A/paragraph/5D.md)
   - More about the condition in paragraph 5D(2)(a)
     - [Sch. 4A para. 5E](schedule/4A/paragraph/5E.md)
+  - Acquisition by management company of flat for occupation by caretaker
+    - [Sch. 4A para. 5En1](schedule/4A/paragraph/5En1.md)
   - Farmhouses
     - [Sch. 4A para. 5F](schedule/4A/paragraph/5F.md)
   - Withdrawal of relief
     - [Sch. 4A para. 5G](schedule/4A/paragraph/5G.md)
     - [Sch. 4A para. 5H](schedule/4A/paragraph/5H.md)
     - [Sch. 4A para. 5I](schedule/4A/paragraph/5I.md)
+    - [Sch. 4A para. 5IA](schedule/4A/paragraph/5IA.md)
     - [Sch. 4A para. 5J](schedule/4A/paragraph/5J.md)
+    - [Sch. 4A para. 5JA](schedule/4A/paragraph/5JA.md)
     - [Sch. 4A para. 5K](schedule/4A/paragraph/5K.md)
   - Partnerships: application of paragraph 2 to certain transactions
     - [Sch. 4A para. 6](schedule/4A/paragraph/6.md)
@@ -492,7 +535,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2016-01-01
     - [Sch. 5 para. 8](schedule/5/paragraph/8.md)
   - Tax chargeable in respect of consideration other than rent: general
     - [Sch. 5 para. 9](schedule/5/paragraph/9.md)
-  - Tax chargeable in respect of consideration other than rent: 0% band
+  - ................................
     - [Sch. 5 para. 9A](schedule/5/paragraph/9A.md)
   - Increase of rent treated as grant of new lease
     - [Sch. 5 para. 10](schedule/5/paragraph/10.md)
@@ -593,6 +636,50 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2016-01-01
       - [Sch. 7 para. 12](schedule/7/paragraph/12.md)
     - Recovery of reconstruction or acquisition relief: supplementary
       - [Sch. 7 para. 13](schedule/7/paragraph/13.md)
+- SCHEDULE 7A Paif seeding relief and coacs seeding relief
+  - PART 1 Property authorised investment funds
+    - PAIF seeding relief
+      - [Sch. 7A para. 1](schedule/7A/paragraph/1.md)
+    - Meaning of “property AIF”
+      - [Sch. 7A para. 2](schedule/7A/paragraph/2.md)
+    - Meaning of “seeding period”
+      - [Sch. 7A para. 3](schedule/7A/paragraph/3.md)
+    - Restrictions on availability of relief
+      - [Sch. 7A para. 4](schedule/7A/paragraph/4.md)
+    - Withdrawal of relief: ceasing to be property AIF
+      - [Sch. 7A para. 5](schedule/7A/paragraph/5.md)
+    - Withdrawal of relief: portfolio test not met
+      - [Sch. 7A para. 6](schedule/7A/paragraph/6.md)
+    - Withdrawal of relief: units disposed of
+      - [Sch. 7A para. 7](schedule/7A/paragraph/7.md)
+    - Withdrawal of relief: dwelling occupied by non-qualifying individual
+      - [Sch. 7A para. 8](schedule/7A/paragraph/8.md)
+      - [Sch. 7A para. 9](schedule/7A/paragraph/9.md)
+  - PART 2 Co-ownership authorised contractual schemes
+    - COACS seeding relief
+      - [Sch. 7A para. 10](schedule/7A/paragraph/10.md)
+    - Meaning of “seeding period”
+      - [Sch. 7A para. 11](schedule/7A/paragraph/11.md)
+    - Restrictions on availability of relief
+      - [Sch. 7A para. 12](schedule/7A/paragraph/12.md)
+    - Withdrawal of relief: ceasing to be co-ownership authorised contractual scheme
+      - [Sch. 7A para. 13](schedule/7A/paragraph/13.md)
+    - Withdrawal of relief: genuine diversity of ownership condition not met
+      - [Sch. 7A para. 14](schedule/7A/paragraph/14.md)
+    - Genuine diversity of ownership condition
+      - [Sch. 7A para. 15](schedule/7A/paragraph/15.md)
+    - Withdrawal of relief: portfolio test not met
+      - [Sch. 7A para. 16](schedule/7A/paragraph/16.md)
+    - Withdrawal of relief: units disposed of
+      - [Sch. 7A para. 17](schedule/7A/paragraph/17.md)
+    - Withdrawal of relief: dwelling occupied by non-qualifying individual
+      - [Sch. 7A para. 18](schedule/7A/paragraph/18.md)
+      - [Sch. 7A para. 19](schedule/7A/paragraph/19.md)
+  - PART 3 Interpretation
+    - “Feeder fund” and “units”
+      - [Sch. 7A para. 20](schedule/7A/paragraph/20.md)
+    - Interpretation of other terms
+      - [Sch. 7A para. 21](schedule/7A/paragraph/21.md)
 - SCHEDULE 8 Stamp duty land tax: charities relief
   - Charities relief
     - [Sch. 8 para. 1](schedule/8/paragraph/1.md)
