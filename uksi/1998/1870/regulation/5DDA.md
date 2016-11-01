@@ -3,8 +3,8 @@ title: Individual Savings Account Regulations 1998, reg. 5DDA
 heading: Additional permitted subscription to an account other than a junior ISA account
 status: In force
 extent: E+W+S+N.I.
-version: 2016-04-06
-source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDA/2016-04-06
+version: 2016-11-01
+source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDA/2016-11-01
 ---
 
 # 5DDA Additional permitted subscription to an account other than a junior ISA account
@@ -34,7 +34,7 @@ source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDA/2016-04-06
 
 but does not include any sums the deceased held in a junior ISA account.
 
-(3A) In respect of an innovative finance account, for the purposes of paragraph (3), the value of the account at the date of the deceased’s death is the combined value of the outstanding principal balance under those article 36H agreements in respect of which payments are due to be made to the account manager of the account investor and cash deposited by the account investor under regulations 6(4) to (6).
+(3A) In respect of an innovative finance account, for the purposes of paragraph (3), the value of the account at the date of the deceased’s death is the combined value of the outstanding principal balance under those qualifying investments for an innovative finance component in respect of which payments are due to be made to the account manager of the account investor and cash deposited by the account investor under regulations 6(4) to (6).
 
 (4) In this regulation, the permitted period means—
 
@@ -74,4 +74,5 @@ whichever is the later.
   - (i) those investments specified in regulation 7, other than those in paragraph (2)(j); and
   - (ii) those investments specified in regulation 8(2)(f), (h), (p) or (q); and
   - (iii) the right to exercise the rights of the lender in respect of the outstanding principal balance under an article 36H agreement; and
+  - (iv) those investments specified in regulation 8A(2)(ca); and
 - (c) the value of a subscription comprising non-cash assets made pursuant to paragraph (2) is the value of the assets at the date of the subscription.
