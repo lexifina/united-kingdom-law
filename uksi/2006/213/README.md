@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-08-05, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2016-11-07, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2016-08-05
+Source: https://www.legislation.gov.uk/uksi/2006/213/2016-11-07
 
 ## Contents
 
@@ -154,8 +154,9 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2016-08-05
 - [reg. 73D Relationship between extended payment (qualifying contributory benefits) and entitlement to housing benefit under the general conditions of entitlement](regulation/73D.md)
 - [reg. 73E Calculation of an extended payment (qualifying contributory benefits) where the benefit cap applies](regulation/73E.md)
 - [reg. 75A Circumstances in which a benefit cap will apply](regulation/75A.md)
-- [reg. 75B Determination of whether a benefit cap applies](regulation/75B.md)
+- [reg. 75B Determinations](regulation/75B.md)
 - [reg. 75C Manner of calculating the amount of welfare benefits](regulation/75C.md)
+- [reg. 75CA Determination of the relevant amount](regulation/75CA.md)
 - [reg. 75D Reduction of housing benefit](regulation/75D.md)
 - [reg. 75E Exception to the benefit cap: current or recent work](regulation/75E.md)
 - [reg. 75F Exception to the benefit cap: receipt of specified benefit](regulation/75F.md)
