@@ -2,9 +2,9 @@
 
 S.I. 2013/376. Made 2013-02-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-08-04, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2016-11-07, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/376/2016-08-04
+Source: https://www.legislation.gov.uk/uksi/2013/376/2016-11-07
 
 ## Contents
 
@@ -131,6 +131,7 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2016-08-04
 - [reg. 22A Apportionment where re-claim delayed after loss of employment](regulation/22A.md)
 - [reg. 34A Charges attributable to an assessment period](regulation/34A.md)
 - [reg. 4A Responsibility for children looked after by a local authority](regulation/4A.md)
+- [reg. 80A Relevant amount](regulation/80A.md)
 - [reg. 91A Claimants subject to work preparation requirement](regulation/91A.md)
 - [Sch. 1, para. 1 Interpretation](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2 Rent payments](schedule/1/paragraph/2.md)
