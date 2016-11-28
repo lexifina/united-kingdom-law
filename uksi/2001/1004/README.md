@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-07-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2016-11-28, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2016-07-06
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2016-11-28
 
 ## Contents
 
@@ -406,6 +406,13 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2016-07-06
 - [Sch. 4, para. 29V Appeals](schedule/4/paragraph/29V.md)
 - [Sch. 4, para. 29W Appeals: further provision for cases which fall within paragraph 29R(2)](schedule/4/paragraph/29W.md)
 - [Sch. 4, para. 29X Offence](schedule/4/paragraph/29X.md)
+- [Sch. 4, para. 29Y Interpretation of Part 3C: “relevant contributions debt” and “relevant date”](schedule/4/paragraph/29Y.md)
+- [Sch. 4, para. 29Z Interpretation of Part 3C: general](schedule/4/paragraph/29Z.md)
+- [Sch. 4, para. 29Z1 Liability of directors for relevant contributions debts](schedule/4/paragraph/29Z1.md)
+- [Sch. 4, para. 29Z2 Appeals in relation to personal liability notices](schedule/4/paragraph/29Z2.md)
+- [Sch. 4, para. 29Z3 Withdrawal of personal liability notices](schedule/4/paragraph/29Z3.md)
+- [Sch. 4, para. 29Z4 Recovery of sums due under personal liability notice: application of Part 6 of Taxes Management Act 1970](schedule/4/paragraph/29Z4.md)
+- [Sch. 4, para. 29Z5 Repayment of surplus amounts](schedule/4/paragraph/29Z5.md)
 - [Sch. 4, para. 30A Application of paragraphs 31 and 31A](schedule/4/paragraph/30A.md)
 - [Sch. 4, para. 31A Direct collection involving deductions working sheets on and after 6th April 2014](schedule/4/paragraph/31A.md)
 - [Sch. 4, para. 4A Intermediaries](schedule/4/paragraph/4A.md)
