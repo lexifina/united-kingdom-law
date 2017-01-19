@@ -2,9 +2,9 @@
 
 wsi/2013/3029. Made 2013-11-27.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-01-20, one file per provision. Earlier versions, from 2013-11-27, are in the history before it: `git log -- uksi/2013/3029` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2017-01-19, one file per provision. Earlier versions, from 2013-11-27, are in the history before it: `git log -- uksi/2013/3029` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/3029/2016-01-20
+Source: https://www.legislation.gov.uk/uksi/2013/3029/2017-01-19
 
 ## Contents
 
@@ -216,6 +216,7 @@ Source: https://www.legislation.gov.uk/uksi/2013/3029/2016-01-20
 - [Sch. 6, para. 44 Extended reductions: movers into the authority’s area: persons who are not pensioners](schedule/6/paragraph/44.md)
 - [Sch. 6, para. 45 Date on which entitlement begins: persons who are not pensioners](schedule/6/paragraph/45.md)
 - [Sch. 6, para. 46 Date on which change of circumstances is to take effect: persons who are not pensioners](schedule/6/paragraph/46.md)
+- [Sch. 6, para. 10A Date on which income consisting of earnings from employment as an employed earner are taken into account: persons who are not pensioners](schedule/6/paragraph/10A.md)
 - [Sch. 7, para. 1 Personal allowances](schedule/7/paragraph/1.md)
 - [Sch. 7, para. 6](schedule/7/paragraph/6.md)
 - [Sch. 7, para. 7](schedule/7/paragraph/7.md)
