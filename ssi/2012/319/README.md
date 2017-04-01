@@ -2,9 +2,9 @@
 
 S.S.I. 2012/319. Made 2012-11-21.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-05-01, one file per provision. Earlier versions, from 2012-11-21, are in the history before it: `git log -- ssi/2012/319` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2017-04-01, one file per provision. Earlier versions, from 2012-11-21, are in the history before it: `git log -- ssi/2012/319` lists them.
 
-Source: https://www.legislation.gov.uk/ssi/2012/319/2016-05-01
+Source: https://www.legislation.gov.uk/ssi/2012/319/2017-04-01
 
 ## Contents
 
@@ -80,6 +80,7 @@ Source: https://www.legislation.gov.uk/ssi/2012/319/2016-05-01
 - [reg. 70 Alternative means of notifying changes of circumstances](regulation/70.md)
 - [reg. 71 Electronic communication](regulation/71.md)
 - [reg. 72 Transitional provision](regulation/72.md)
+- [reg. 14A Conditions of entitlement to council tax reduction – dwellings in bands E to H](regulation/14A.md)
 - [reg. 70A Review of determination on an application](regulation/70A.md)
 - [reg. 70B Request for further review](regulation/70B.md)
 - [reg. 70C Conduct of further reviews](regulation/70C.md)
