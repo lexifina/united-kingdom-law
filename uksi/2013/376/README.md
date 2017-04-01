@@ -2,9 +2,9 @@
 
 S.I. 2013/376. Made 2013-02-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-11-07, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2017-04-01, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/376/2016-11-07
+Source: https://www.legislation.gov.uk/uksi/2013/376/2017-04-01
 
 ## Contents
 
@@ -172,7 +172,7 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2016-11-07
 - [Sch. 4, para. 9 Extended benefit unit of a renter for purposes of this Schedule](schedule/4/paragraph/9.md)
 - [Sch. 4, para. 10 Number of bedrooms to which a renter is entitled](schedule/4/paragraph/10.md)
 - [Sch. 4, para. 11 Temporary absence of member of renter’s extended benefit unit](schedule/4/paragraph/11.md)
-- [Sch. 4, para. 12 Additional room...](schedule/4/paragraph/12.md)
+- [Sch. 4, para. 12 Additional room](schedule/4/paragraph/12.md)
 - [Sch. 4, para. 13 Housing cost contributions](schedule/4/paragraph/13.md)
 - [Sch. 4, para. 14 Amount of housing cost contributions](schedule/4/paragraph/14.md)
 - [Sch. 4, para. 15 Exempt renters](schedule/4/paragraph/15.md)
@@ -197,6 +197,9 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2016-11-07
 - [Sch. 4, para. 34 Determining the amount from which HCC deductions are to be made](schedule/4/paragraph/34.md)
 - [Sch. 4, para. 35 Determining the amount from which HCC deductions are to be made: joint tenants](schedule/4/paragraph/35.md)
 - [Sch. 4, para. 36 Under-occupancy deduction](schedule/4/paragraph/36.md)
+- [Sch. 4, para. 4A No housing costs element for certain renters aged at least 18 but under 22](schedule/4/paragraph/4A.md)
+- [Sch. 4, para. 4B Persons to whom paragraph 4A does not apply – general](schedule/4/paragraph/4B.md)
+- [Sch. 4, para. 4C Persons to whom paragraph 4A does not apply – periods of work](schedule/4/paragraph/4C.md)
 - [Sch. 5, para. 1 Introduction](schedule/5/paragraph/1.md)
 - [Sch. 5, para. 2 Interpretation](schedule/5/paragraph/2.md)
 - [Sch. 5, para. 3 “Relevant payments” for purposes of this Schedule](schedule/5/paragraph/3.md)
