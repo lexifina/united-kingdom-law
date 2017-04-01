@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-07-13, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2017-04-01, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2016-07-13
+Source: https://www.legislation.gov.uk/uksi/2001/544/2017-04-01
 
 ## Contents
 
@@ -110,6 +110,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2016-07-13
 - [art. 25B Arranging regulated home reversion plans](article/25B.md)
 - [art. 25C Arranging regulated home purchase plans](article/25C.md)
 - [art. 25D Operating a multilateral trading facility](article/25D.md)
+- [art. 25DA Operating an organised trading facility](article/25DA.md)
 - [art. 25E Arranging regulated sale and rent back agreements](article/25E.md)
 - [art. 28A Arranging contracts, plans or agreements to which the arranger is a party](article/28A.md)
 - [art. 29A Arrangements made in the course of administration by authorised person](article/29A.md)
@@ -218,6 +219,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2016-07-13
 - [art. 74A Electronic money](article/74A.md)
 - [art. 77A Alternative finance investment bonds](article/77A.md)
 - [art. 82A Greenhouse gas emissions allowances](article/82A.md)
+- [art. 82B Emission allowances](article/82B.md)
 - [art. 88A Regulated home reversion plans](article/88A.md)
 - [art. 88B Regulated home purchase plans](article/88B.md)
 - [art. 88C Regulated sale and rent back agreements](article/88C.md)
@@ -280,6 +282,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2016-07-13
 - [Sch. 2, para. 8](schedule/2/paragraph/8.md)
 - [Sch. 2, para. 9](schedule/2/paragraph/9.md)
 - [Sch. 2, para. 10](schedule/2/paragraph/10.md)
+- [Sch. 2, para. 11](schedule/2/paragraph/11.md)
 - [Sch. 2, para. 1n1](schedule/2/paragraph/1n1.md)
 - [Sch. 2, para. 2n1](schedule/2/paragraph/2n1.md)
 - [Sch. 2, para. 3n1](schedule/2/paragraph/3n1.md)
@@ -288,9 +291,29 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2016-07-13
 - [Sch. 2, para. 6n1](schedule/2/paragraph/6n1.md)
 - [Sch. 2, para. 7n1](schedule/2/paragraph/7n1.md)
 - [Sch. 2, para. 8n1](schedule/2/paragraph/8n1.md)
+- [Sch. 2, para. 9n1](schedule/2/paragraph/9n1.md)
+- [Sch. 2, para. 1](schedule/2/part/2/paragraph/1.md)
+- [Sch. 2, para. 2](schedule/2/part/2/paragraph/2.md)
+- [Sch. 2, para. 3](schedule/2/part/2/paragraph/3.md)
+- [Sch. 2, para. 4](schedule/2/part/2/paragraph/4.md)
+- [Sch. 2, para. 5](schedule/2/part/2/paragraph/5.md)
+- [Sch. 2, para. 6](schedule/2/part/2/paragraph/6.md)
+- [Sch. 2, para. 7](schedule/2/part/2/paragraph/7.md)
+- [Sch. 2, para. 1n1](schedule/2/part/2/paragraph/1n1.md)
+- [Sch. 2, para. 1n2](schedule/2/part/2/paragraph/1n2.md)
+- [Sch. 2, para. 1n3](schedule/2/part/2/paragraph/1n3.md)
+- [Sch. 2, para. 2n1](schedule/2/part/2/paragraph/2n1.md)
+- [Sch. 2, para. 2n2](schedule/2/part/2/paragraph/2n2.md)
+- [Sch. 2, para. 2n3](schedule/2/part/2/paragraph/2n3.md)
+- [Sch. 2, para. 3n1](schedule/2/part/2/paragraph/3n1.md)
+- [Sch. 2, para. 3n2](schedule/2/part/2/paragraph/3n2.md)
+- [Sch. 2, para. 3n3](schedule/2/part/2/paragraph/3n3.md)
+- [Sch. 2, para. 4n1](schedule/2/part/2/paragraph/4n1.md)
+- [Sch. 2, para. 4n2](schedule/2/part/2/paragraph/4n2.md)
 - [Sch. 3, para. 1](schedule/3/paragraph/1.md)
 - [Sch. 3, para. 2](schedule/3/paragraph/2.md)
 - [Sch. 3, para. 3](schedule/3/paragraph/3.md)
+- [Sch. 3, para. 4](schedule/3/paragraph/4.md)
 - [Sch. 5, para. 1](schedule/5/paragraph/1.md)
 - [Sch. 5, para. 2](schedule/5/paragraph/2.md)
 - [Sch. 5, para. 3](schedule/5/paragraph/3.md)
