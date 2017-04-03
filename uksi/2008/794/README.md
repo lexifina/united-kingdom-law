@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2017-03-20, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2017-04-03, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2017-03-20
+Source: https://www.legislation.gov.uk/uksi/2008/794/2017-04-03
 
 ## Contents
 
@@ -13,7 +13,7 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2017-03-20
 - [reg. 3 Rounding of fractions](regulation/3.md)
 - [reg. 4 The end of the assessment phase](regulation/4.md)
 - [reg. 5 The assessment phase – previous claimants](regulation/5.md)
-- [reg. 7 Circumstances where the condition that the assessment phase has ended before entitlement to the support component or the work-related activity component arises does not apply](regulation/7.md)
+- [reg. 7 Circumstances where the condition that the assessment phase has ended before entitlement to the support component arises does not apply](regulation/7.md)
 - [reg. 8 Relaxation of the first contribution condition](regulation/8.md)
 - [reg. 9 Condition relating to youth – claimants aged 20 or over but under 25](regulation/9.md)
 - [reg. 10 Condition relating to youth – previous claimants](regulation/10.md)
