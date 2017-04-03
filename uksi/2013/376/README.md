@@ -2,9 +2,9 @@
 
 S.I. 2013/376. Made 2013-02-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2017-04-01, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2017-04-03, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/376/2017-04-01
+Source: https://www.legislation.gov.uk/uksi/2013/376/2017-04-03
 
 ## Contents
 
@@ -34,8 +34,8 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2017-04-01
 - [reg. 24 The child element](regulation/24.md)
 - [reg. 25 The housing costs element](regulation/25.md)
 - [reg. 26 Amount of the housing costs element – renters and owner-occupiers](regulation/26.md)
-- [reg. 27 Award to include LCW and LCWRA elements](regulation/27.md)
-- [reg. 28 Period for which the LCW or LCWRA element is not to be included](regulation/28.md)
+- [reg. 27 Award to include LCWRA element](regulation/27.md)
+- [reg. 28 Period for which the ... LCWRA element is not to be included](regulation/28.md)
 - [reg. 29 Award to include the carer element](regulation/29.md)
 - [reg. 30 Meaning of “regular and substantial caring responsibilities for a severely disabled person”](regulation/30.md)
 - [reg. 31 Award to include childcare costs element](regulation/31.md)
@@ -132,7 +132,6 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2017-04-01
 - [reg. 34A Charges attributable to an assessment period](regulation/34A.md)
 - [reg. 4A Responsibility for children looked after by a local authority](regulation/4A.md)
 - [reg. 80A Relevant amount](regulation/80A.md)
-- [reg. 91A Claimants subject to work preparation requirement](regulation/91A.md)
 - [Sch. 1, para. 1 Interpretation](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2 Rent payments](schedule/1/paragraph/2.md)
 - [Sch. 1, para. 3 Payments excluded from being rent payments](schedule/1/paragraph/3.md)
