@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2017-04-01, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2017-04-03, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2017-04-01
+Source: https://www.legislation.gov.uk/uksi/2006/213/2017-04-03
 
 ## Contents
 
@@ -212,9 +212,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2017-04-01
 - [Sch. 3, para. 19 Person in receipt of benefit](schedule/3/paragraph/19.md)
 - [Sch. 3, para. 21](schedule/3/paragraph/21.md)
 - [Sch. 3, para. 22](schedule/3/paragraph/22.md)
-- [Sch. 3, para. 23 The work-related activity component](schedule/3/paragraph/23.md)
 - [Sch. 3, para. 24 The support component](schedule/3/paragraph/24.md)
-- [Sch. 3, para. 25](schedule/3/paragraph/25.md)
 - [Sch. 3, para. 26](schedule/3/paragraph/26.md)
 - [Sch. 3, para. 27](schedule/3/paragraph/27.md)
 - [Sch. 3, para. 28](schedule/3/paragraph/28.md)
