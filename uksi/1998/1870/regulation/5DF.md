@@ -3,8 +3,8 @@ title: Individual Savings Account Regulations 1998, reg. 5DF
 heading: Information required by regulation 5D
 status: In force
 extent: E+W+S+N.I.
-version: 2016-04-06
-source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DF/2016-04-06
+version: 2017-04-06
+source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DF/2017-04-06
 ---
 
 # 5DF Information required by regulation 5D
@@ -16,10 +16,10 @@ source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DF/2016-04-06
   - (ia) in the case of a flexible account, in the year in which the default event occurred and before such event, evidence of the amount (if any) of cash withdrawn from the account which was not replaced by a replacement subscription;
   - (ii) the current year’s subscription made to that account; and
   - (iii) the date on which the first subscription (if any) was made to that account, in the year in which the defaulted cash subscription is made;
-- (b) in relation to a defaulted investment subscription or a subscription permitted by regulation 5DE—
+- (b) in relation to a defaulted investment subscription, defaulted Lifetime ISA subscription or a subscription permitted by regulation 5DE—
   - (i) evidence of the amount of the defaulted investment payment to which the subscription relates and the date it was paid;
   - (ii) details of the defaulted investment in respect of which the defaulted investment payment was made;
-  - (iii) the full name and address (including postcode) of the account manager of the stocks and shares account or innovative finance account in which the defaulted investment was held;
+  - (iii) the full name and address (including postcode) of the account manager of the stocks and shares account, innovative finance account or Lifetime ISA in which the defaulted investment was held;
   - (iv) the full name and address (including postcode) of the maker of the defaulted investment payment;
 - (c) in relation to a subscription permitted by regulation 5DDA—
   - (i) the deceased’s full name;

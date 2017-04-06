@@ -2,9 +2,9 @@
 
 S.I. 1998/1870. Made 1998-07-31.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-11-01, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2017-04-06, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1998/1870/2016-11-01
+Source: https://www.legislation.gov.uk/uksi/1998/1870/2017-04-06
 
 ## Contents
 
@@ -16,9 +16,9 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2016-11-01
 - [reg. 7 Qualifying investments for a stocks and shares component](regulation/7.md)
 - [reg. 8 Qualifying investments for a cash component](regulation/8.md)
 - [reg. 9 Insurance policies](regulation/9.md)
-- [reg. 10 Qualifying individuals who may invest under an account that is not a junior ISA account](regulation/10.md)
+- [reg. 10 Qualifying individuals who may invest under an account that is not a junior ISA account nor a Lifetime ISA](regulation/10.md)
 - [reg. 11 Account investor ceasing to qualify](regulation/11.md)
-- [reg. 12 Conditions for application to open an account that is not a junior ISA account](regulation/12.md)
+- [reg. 12 Conditions for application to open an account that is not a junior ISA account or a Lifetime ISA](regulation/12.md)
 - [reg. 14 Account manager—qualifications and Board’s approval](regulation/14.md)
 - [reg. 15 Special requirements relating to insurer-managers](regulation/15.md)
 - [reg. 16 Account manager—appointment of tax representative](regulation/16.md)
@@ -39,7 +39,10 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2016-11-01
 - [reg. 34 Capital gains tax—adaptation of enactments](regulation/34.md)
 - [reg. 35 Administration of tax in relation to accounts—supplementary](regulation/35.md)
 - [reg. 36 Application of the provisions of Chapter II of Part XIII of the Taxes Act and of Chapter 9 of Part 4 of ITTOIA 2005 to policies where an investor ceases to be or was not entitled to relief from tax](regulation/36.md)
+- [reg. 37](regulation/37.md)
+- [reg. 10A Lifetime ISA qualifying individuals who may invest under a Lifetime ISA](regulation/10A.md)
 - [reg. 12A Conditions for application to open an account that is a junior ISA account](regulation/12A.md)
+- [reg. 12B Conditions for application to open an account that is a Lifetime ISA](regulation/12B.md)
 - [reg. 21A Further requirements relating to transfers between cash accounts](regulation/21A.md)
 - [reg. 21B Transfers relating to junior ISA accounts](regulation/21B.md)
 - [reg. 21C Repair of invalid junior ISA accounts](regulation/21C.md)
@@ -50,6 +53,7 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2016-11-01
 - [reg. 2E Contracts entered into by or on behalf of a child who is 16 or over](regulation/2E.md)
 - [reg. 2F Special provision in respect of Looked After Children](regulation/2F.md)
 - [reg. 4A Repair of certain incompatible account and excess subscriptions - accounts other than junior ISA accounts](regulation/4A.md)
+- [reg. 4AA Application of the repair provisions to Lifetime ISAs](regulation/4AA.md)
 - [reg. 4B Closure of cash account that is not a junior ISA account prior to the opening of the same type of account to be disregarded once](regulation/4B.md)
 - [reg. 4ZA Subscriptions to an account other than a junior ISA account](regulation/4ZA.md)
 - [reg. 4ZB Subscriptions to a junior ISA account](regulation/4ZB.md)
@@ -57,8 +61,9 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2016-11-01
 - [reg. 4ZD Permitted withdrawals from a junior ISA account](regulation/4ZD.md)
 - [reg. 4ZE Permitted withdrawals from a junior ISA account where the named child is terminally ill](regulation/4ZE.md)
 - [reg. 5C Treatment of certain sums held in dormant accounts](regulation/5C.md)
-- [reg. 5D Subscriptions disregarded for the purposes of the subscription limits in regulations 4ZA and 4ZB](regulation/5D.md)
+- [reg. 5D Subscriptions disregarded for the purposes of the subscription limits in regulations 4ZA(1) and 4ZB](regulation/5D.md)
 - [reg. 5DA Defaulted cash account subscription](regulation/5DA.md)
+- [reg. 5DAA Defaulted Lifetime ISA subscription](regulation/5DAA.md)
 - [reg. 5DB Defaulted investment subscription](regulation/5DB.md)
 - [reg. 5DC Default event in respect of cash account](regulation/5DC.md)
 - [reg. 5DD Defaulted investment payment](regulation/5DD.md)
@@ -80,3 +85,22 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2016-11-01
 - [reg. 5DM Special application of regulations 5DJ to 5DL in respect of a Keydata investment](regulation/5DM.md)
 - [reg. 5E Subscriptions made by account investors issued with certificates by Royal Bank of Scotland Group disregarded for the purposes of regulations 4ZA and 31(3)(c)(ii)](regulation/5E.md)
 - [reg. 8A Qualifying investments for an innovative finance component](regulation/8A.md)
+- [reg. 8ZA Qualifying investments for a Lifetime ISA component](regulation/8ZA.md)
+- [Sch. paragraph, 1 Interpretation](schedule/paragraph/1.md)
+- [Sch. paragraph, 2 Government bonus claim](schedule/paragraph/2.md)
+- [Sch. paragraph, 3 Rejection of government bonus claim](schedule/paragraph/3.md)
+- [Sch. paragraph, 4 Specified age; terminal illness; transfer to another Lifetime ISA-no withdrawal charge](schedule/paragraph/4.md)
+- [Sch. paragraph, 5 Specified percentage for withdrawal charge](schedule/paragraph/5.md)
+- [Sch. paragraph, 6 First-time residential purchase](schedule/paragraph/6.md)
+- [Sch. paragraph, 7 Definitions for the purposes of paragraph 6](schedule/paragraph/7.md)
+- [Sch. paragraph, 8 Specified information for the purposes of paragraph 6](schedule/paragraph/8.md)
+- [Sch. paragraph, 9 Information from conveyancer](schedule/paragraph/9.md)
+- [Sch. paragraph, 10 Purchase failure](schedule/paragraph/10.md)
+- [Sch. paragraph, 11 Amounts not treated as withdrawals](schedule/paragraph/11.md)
+- [Sch. paragraph, 12 Recoupment of government bonus payment](schedule/paragraph/12.md)
+- [Sch. paragraph, 13 Withdrawals: information returns](schedule/paragraph/13.md)
+- [Sch. paragraph, 14 Payment to the Board of withdrawal charges](schedule/paragraph/14.md)
+- [Sch. paragraph, 15 Payments and Interest](schedule/paragraph/15.md)
+- [Sch. paragraph, 16 Appeals](schedule/paragraph/16.md)
+- [Sch. paragraph, 17 Information to be given by account manager to account investor](schedule/paragraph/17.md)
+- [Sch. paragraph, 18 Extensions](schedule/paragraph/18.md)
