@@ -3,8 +3,8 @@ title: Social Security (Contributions) Regulations 2001, Sch. 3, para. 3ZB
 heading: Travel for necessary attendance: employment intermediaries
 status: In force
 extent: E+W+S+N.I.
-version: 2016-11-28
-source: https://www.legislation.gov.uk/uksi/2001/1004/schedule/3/paragraph/3ZB/2016-11-28
+version: 2017-04-06
+source: https://www.legislation.gov.uk/uksi/2001/1004/schedule/3/paragraph/3ZB/2017-04-06
 ---
 
 # Sch. 3 para. 3ZB Travel for necessary attendance: employment intermediaries
@@ -56,6 +56,20 @@ This is subject to the following provisions of this paragraph.
 - (b) is party to a contract with the employment intermediary or a person connected with the employment intermediary under or in consequence of which—
   - (i) the services are provided, or
   - (ii) the employment intermediary, or a person connected with the employment intermediary makes payments in respect of the services.
+
+(6D) Sub-paragraph (3) does not apply in relation to an engagement if—
+
+- (a) regulations 14 to 18 of the Social Security Contributions (Intermediaries) Regulations 2000 apply in relation to the engagement,
+- (b) one of conditions A to C in regulation 14 of those Regulations is met in relation to the employment intermediary, and
+- (c) the employment intermediary is not a managed service company.
+
+(6E) This paragraph does not apply in relation to an engagement if—
+
+- (a) regulations 14 to 18 of the Social Security Contributions (Intermediaries) Regulations 2000 do not apply in relation to the engagement because the circumstances in regulation 13(1)(d) of those Regulations are not met,
+- (b) assuming those circumstances were met, one of conditions A to C in regulation 14 of those regulations would be met in relation to the employment intermediary, and
+- (c) the employment intermediary is not a managed service company.
+
+(6F) In determining for the purposes of sub-paragraph (6D) or (6E) whether one of conditions A to C in regulation 14 is or would be met in relation to the employment intermediary, read references to the intermediary as references to the employment intermediary.
 
 (7) In determining whether this paragraph applies, no regard is to be had to any arrangements the main purpose, or one of the main purposes, of which is to secure that this paragraph does not to any extent apply.
 

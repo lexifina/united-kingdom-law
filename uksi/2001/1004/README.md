@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-11-28, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2017-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2016-11-28
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2017-04-06
 
 ## Contents
 
@@ -164,6 +164,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2016-11-28
 - [reg. 22A Amounts to be treated as earnings in connection with the use of qualifying vehicles other than cycles](regulation/22A.md)
 - [reg. 22B Amounts to be treated as earnings: Part 7A of ITEPA 2003](regulation/22B.md)
 - [reg. 40A Exception from liability to pay Class 1A contributions in respect of an amount representing an amount on which Class 1 or Class 1A contributions have already been paid pursuant to the Social Security Contributions (Limited Liability Partnership) Regulations 2014](regulation/40A.md)
+- [reg. 40B Exception from liability to pay Class 1A contributions for tax year 2017-18 in respect of sporting testimonial payments](regulation/40B.md)
 - [reg. 49A Conditions relating to Class 3 contributions: transfers to the Communities’ pension scheme](regulation/49A.md)
 - [reg. 50A Class 3 contributions: tax years 1996-97 to 2001-02](regulation/50A.md)
 - [reg. 50C Class 3 contributions: tax years 2006-07 to 2015-16: unavailability of pension statements 2013-14 to 2016-17](regulation/50C.md)
@@ -211,6 +212,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2016-11-28
 - [Sch. 2, para. 11A Exercise, assignment or release of share option — market value of option or resulting shares increased by things done otherwise than for genuine commercial purposes](schedule/2/paragraph/11A.md)
 - [Sch. 3, para. 9](schedule/3/paragraph/9.md)
 - [Sch. 3, para. 12 Independent advice in respect of conversions and transfers of pension scheme benefits](schedule/3/paragraph/12.md)
+- [Sch. 3, para. 13 Payments and reimbursements of the cost of pensions advice](schedule/3/paragraph/13.md)
 - [Sch. 3, para. 16 Expenses of MPs and other representatives](schedule/3/paragraph/16.md)
 - [Sch. 3, para. 17 Travel expenses of members of local authorities etc](schedule/3/paragraph/17.md)
 - [Sch. 3, para. 18 Payments made to internationally mobile employees](schedule/3/paragraph/18.md)
