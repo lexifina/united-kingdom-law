@@ -2,9 +2,9 @@
 
 S.I. 2013/376. Made 2013-02-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2017-04-03, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2017-04-06, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/376/2017-04-03
+Source: https://www.legislation.gov.uk/uksi/2013/376/2017-04-06
 
 ## Contents
 
@@ -129,6 +129,8 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2017-04-03
 - [reg. 19A Waiting Days](regulation/19A.md)
 - [reg. 20A Awards](regulation/20A.md)
 - [reg. 22A Apportionment where re-claim delayed after loss of employment](regulation/22A.md)
+- [reg. 24A Availability of the child element where maximum exceeded](regulation/24A.md)
+- [reg. 24B Order of children and qualifying young persons](regulation/24B.md)
 - [reg. 34A Charges attributable to an assessment period](regulation/34A.md)
 - [reg. 4A Responsibility for children looked after by a local authority](regulation/4A.md)
 - [reg. 80A Relevant amount](regulation/80A.md)
@@ -242,6 +244,13 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2017-04-03
 - [Sch. 10, para. 17](schedule/10/paragraph/17.md)
 - [Sch. 10, para. 18](schedule/10/paragraph/18.md)
 - [Sch. 10, para. 19](schedule/10/paragraph/19.md)
+- [Sch. 10, para. 20](schedule/10/paragraph/20.md)
 - [Sch. 11, para. 1 Moving an ESA sanction to UC](schedule/11/paragraph/1.md)
 - [Sch. 11, para. 2 Moving a JSA sanction to UC](schedule/11/paragraph/2.md)
 - [Sch. 11, para. 3 Effect of ESA or JSA sanction on escalation of UC sanction](schedule/11/paragraph/3.md)
+- [Sch. 12, para. 1 Introduction](schedule/12/paragraph/1.md)
+- [Sch. 12, para. 2 Multiple births](schedule/12/paragraph/2.md)
+- [Sch. 12, para. 3 Adoptions](schedule/12/paragraph/3.md)
+- [Sch. 12, para. 4 Non-parental caring arrangements](schedule/12/paragraph/4.md)
+- [Sch. 12, para. 5 Non-consensual conception](schedule/12/paragraph/5.md)
+- [Sch. 12, para. 6 Continuation of existing exception in a subsequent award](schedule/12/paragraph/6.md)
