@@ -3,8 +3,8 @@ title: Individual Savings Account Regulations 1998, reg. 5DDA
 heading: Additional permitted subscription to an account other than a junior ISA account
 status: In force
 extent: E+W+S+N.I.
-version: 2016-11-01
-source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDA/2016-11-01
+version: 2017-04-06
+source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDA/2017-04-06
 ---
 
 # 5DDA Additional permitted subscription to an account other than a junior ISA account
@@ -35,6 +35,8 @@ source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDA/2016-11-01
 but does not include any sums the deceased held in a junior ISA account.
 
 (3A) In respect of an innovative finance account, for the purposes of paragraph (3), the value of the account at the date of the deceased’s death is the combined value of the outstanding principal balance under those qualifying investments for an innovative finance component in respect of which payments are due to be made to the account manager of the account investor and cash deposited by the account investor under regulations 6(4) to (6).
+
+(3B) For the purposes of paragraph (3) the value of a Lifetime ISA at the date of the deceased’s death includes any government bonus that has accrued to the date of death but has not been paid.
 
 (4) In this regulation, the permitted period means—
 
