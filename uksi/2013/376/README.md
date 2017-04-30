@@ -2,9 +2,9 @@
 
 S.I. 2013/376. Made 2013-02-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2017-04-10, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2017-04-30, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/376/2017-04-10
+Source: https://www.legislation.gov.uk/uksi/2013/376/2017-04-30
 
 ## Contents
 
@@ -39,7 +39,7 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2017-04-10
 - [reg. 29 Award to include the carer element](regulation/29.md)
 - [reg. 30 Meaning of “regular and substantial caring responsibilities for a severely disabled person”](regulation/30.md)
 - [reg. 31 Award to include childcare costs element](regulation/31.md)
-- [reg. 32](regulation/32.md)
+- [reg. 32 The work condition](regulation/32.md)
 - [reg. 33 The childcare costs condition](regulation/33.md)
 - [reg. 34 Amount of childcare costs element](regulation/34.md)
 - [reg. 35 Meaning of “relevant childcare”](regulation/35.md)
@@ -198,6 +198,7 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2017-04-10
 - [Sch. 4, para. 34 Determining the amount from which HCC deductions are to be made](schedule/4/paragraph/34.md)
 - [Sch. 4, para. 35 Determining the amount from which HCC deductions are to be made: joint tenants](schedule/4/paragraph/35.md)
 - [Sch. 4, para. 36 Under-occupancy deduction](schedule/4/paragraph/36.md)
+- [Sch. 4, para. 32A Reduction under tenant incentive scheme](schedule/4/paragraph/32A.md)
 - [Sch. 4, para. 4A No housing costs element for certain renters aged at least 18 but under 22](schedule/4/paragraph/4A.md)
 - [Sch. 4, para. 4B Persons to whom paragraph 4A does not apply – general](schedule/4/paragraph/4B.md)
 - [Sch. 4, para. 4C Persons to whom paragraph 4A does not apply – periods of work](schedule/4/paragraph/4C.md)
