@@ -2,9 +2,9 @@
 
 S.I. 2002/1792. Made 2002-07-11.
 
-The files here are the text legislation.gov.uk publishes as in force from 2017-06-23, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2017-10-23, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2002/1792/2017-06-23
+Source: https://www.legislation.gov.uk/uksi/2002/1792/2017-10-23
 
 ## Contents
 
@@ -118,6 +118,7 @@ Source: https://www.legislation.gov.uk/uksi/2002/1792/2017-06-23
 - [Sch. V, para. 23C](schedule/V/paragraph/23C.md)
 - [Sch. V, para. 23D](schedule/V/paragraph/23D.md)
 - [Sch. V, para. 23E](schedule/V/paragraph/23E.md)
+- [Sch. V, para. 23F](schedule/V/paragraph/23F.md)
 - [Sch. V, para. 9A](schedule/V/paragraph/9A.md)
 - [Sch. VI, para. 1](schedule/VI/paragraph/1.md)
 - [Sch. VI, para. 2](schedule/VI/paragraph/2.md)
