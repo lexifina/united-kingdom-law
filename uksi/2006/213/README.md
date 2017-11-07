@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2017-11-03, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2017-11-07, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2017-11-03
+Source: https://www.legislation.gov.uk/uksi/2006/213/2017-11-07
 
 ## Contents
 
@@ -140,6 +140,8 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2017-11-03
 - [reg. 13ZA Protection on death and 13 week protection](regulation/13ZA.md)
 - [reg. 13ZB Change in reckonable rent](regulation/13ZB.md)
 - [reg. 18A Amended determinations](regulation/18A.md)
+- [reg. 27A](regulation/27A.md)
+- [reg. 27An1](regulation/27An1.md)
 - [reg. 29A Date on which income consisting of earnings from employment as an employed earner are taken into account](regulation/29A.md)
 - [reg. 64A Treatment of fee loans](regulation/64A.md)
 - [reg. 64B Treatment of special support loans](regulation/64B.md)
@@ -307,6 +309,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2017-11-03
 - [Sch. 5, para. 65](schedule/5/paragraph/65.md)
 - [Sch. 5, para. 66](schedule/5/paragraph/66.md)
 - [Sch. 5, para. 67](schedule/5/paragraph/67.md)
+- [Sch. 5, para. 27A](schedule/5/paragraph/27A.md)
 - [Sch. 5, para. 28A](schedule/5/paragraph/28A.md)
 - [Sch. 5, para. 2A](schedule/5/paragraph/2A.md)
 - [Sch. 5, para. 31A](schedule/5/paragraph/31A.md)
@@ -376,6 +379,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2017-11-03
 - [Sch. 6, para. 61](schedule/6/paragraph/61.md)
 - [Sch. 6, para. 62](schedule/6/paragraph/62.md)
 - [Sch. 6, para. 63](schedule/6/paragraph/63.md)
+- [Sch. 6, para. 64](schedule/6/paragraph/64.md)
 - [Sch. 6, para. 14A](schedule/6/paragraph/14A.md)
 - [Sch. 6, para. 19A](schedule/6/paragraph/19A.md)
 - [Sch. 6, para. 20A](schedule/6/paragraph/20A.md)
