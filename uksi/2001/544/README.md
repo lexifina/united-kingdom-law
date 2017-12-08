@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2017-11-28, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2017-12-08, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2017-11-28
+Source: https://www.legislation.gov.uk/uksi/2001/544/2017-12-08
 
 ## Contents
 
@@ -103,7 +103,10 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2017-11-28
 - [art. 96 Exclusion from the record where FCA has exercised its powers under Part XX of the Act](article/96.md)
 - [art. 97 Disapplication of section 49(2) of the Act](article/97.md)
 - [art. 12A Information society services and managers of UCITS and AIFs](article/12A.md)
+- [art. 12B Transformer vehicles: insurance risk transformation](article/12B.md)
+- [art. 13A Transformer vehicles: insurance risk transformation](article/13A.md)
 - [art. 18A Dealing by a company in its own shares](article/18A.md)
+- [art. 19A Transformer vehicles: insurance risk transformation](article/19A.md)
 - [art. 24A Bidding in emissions auctions](article/24A.md)
 - [art. 24B Miscellaneous exclusions](article/24B.md)
 - [art. 25A Arranging regulated mortgage contracts](article/25A.md)
