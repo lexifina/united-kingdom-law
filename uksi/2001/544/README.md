@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2018-01-13, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2018-02-27, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2018-01-13
+Source: https://www.legislation.gov.uk/uksi/2001/544/2018-02-27
 
 ## Contents
 
@@ -209,6 +209,8 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2018-01-13
 - [art. 63P Publicly available factual data and subscription services](article/63P.md)
 - [art. 63Q Administration of a specified benchmark by the FCA](article/63Q.md)
 - [art. 63R Schedule](article/63R.md)
+- [art. 63S Administering a benchmark](article/63S.md)
+- [art. 63T Administration of a benchmark by the FCA](article/63T.md)
 - [art. 72A Information society services](article/72A.md)
 - [art. 72AA Managers of UCITS and AIFs](article/72AA.md)
 - [art. 72B Activities carried on by a provider of relevant goods or services](article/72B.md)
