@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2016-09-15, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2018-03-15, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2016-09-15
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2018-03-15
 
 ## Contents
 
@@ -98,6 +98,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2016-09-15
     - [s. 57 Disadvantaged areas relief](section/57.md)
     - [s. 57A Sale and leaseback arrangements](section/57A.md)
     - [s. 57AA First-time buyers](section/57AA.md)
+    - [s. 57B First-time buyers](section/57B.md)
     - [s. 58A Relief for certain acquisitions of residential property](section/58A.md)
     - [s. 58B Relief for new zero-carbon homes](section/58B.md)
     - [s. 58C Relief for new zero-carbon homes: supplemental](section/58C.md)
@@ -439,11 +440,17 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2016-09-15
       - [Sch. 4ZA para. 5](schedule/4ZA/paragraph/5.md)
       - [Sch. 4ZA para. 6](schedule/4ZA/paragraph/6.md)
       - [Sch. 4ZA para. 7](schedule/4ZA/paragraph/7.md)
+    - Exception where purchaser has prior interest in purchased dwelling
+      - [Sch. 4ZA para. 7A](schedule/4ZA/paragraph/7A.md)
   - PART 3 Supplementary provisions
     - Further provision in connection with paragraph 3(6) and (7)
       - [Sch. 4ZA para. 8](schedule/4ZA/paragraph/8.md)
     - Spouses and civil partners purchasing alone
       - [Sch. 4ZA para. 9](schedule/4ZA/paragraph/9.md)
+    - Spouses and civil partners purchasing from one another
+      - [Sch. 4ZA para. 9A](schedule/4ZA/paragraph/9A.md)
+    - Property adjustment on divorce, dissolution of civil partnership etc
+      - [Sch. 4ZA para. 9B](schedule/4ZA/paragraph/9B.md)
     - Settlements and bare trusts
       - [Sch. 4ZA para. 10](schedule/4ZA/paragraph/10.md)
       - [Sch. 4ZA para. 11](schedule/4ZA/paragraph/11.md)
@@ -455,7 +462,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2016-09-15
       - [Sch. 4ZA para. 15](schedule/4ZA/paragraph/15.md)
     - Major interests in dwellings inherited jointly
       - [Sch. 4ZA para. 16](schedule/4ZA/paragraph/16.md)
-    - Dwellings outside England, Wales and Northern Ireland
+    - Dwellings outside England, ... and Northern Ireland
       - [Sch. 4ZA para. 17](schedule/4ZA/paragraph/17.md)
     - What counts as a dwelling
       - [Sch. 4ZA para. 18](schedule/4ZA/paragraph/18.md)
@@ -572,6 +579,28 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2016-09-15
       - [Sch. 6 para. 12](schedule/6/paragraph/12.md)
     - Notification of transactions
       - [Sch. 6 para. 13](schedule/6/paragraph/13.md)
+- SCHEDULE 6ZA Relief for first-time buyers
+  - PART 1 Eligibility for relief
+    - Eligibility for relief
+      - [Sch. 6ZA para. 1](schedule/6ZA/paragraph/1.md)
+    - Eligibility for relief: linked transactions within paragraph 1(6)
+      - [Sch. 6ZA para. 2](schedule/6ZA/paragraph/2.md)
+    - Eligibility for relief: alternative finance arrangements
+      - [Sch. 6ZA para. 3](schedule/6ZA/paragraph/3.md)
+  - PART 2 The Relief
+    - The relief
+      - [Sch. 6ZA para. 4](schedule/6ZA/paragraph/4.md)
+    - Withdrawal of relief
+      - [Sch. 6ZA para. 5](schedule/6ZA/paragraph/5.md)
+  - PART 3 Interpretation
+    - “First-time buyer”
+      - [Sch. 6ZA para. 6](schedule/6ZA/paragraph/6.md)
+    - “Relevant consideration”
+      - [Sch. 6ZA para. 7](schedule/6ZA/paragraph/7.md)
+    - “Major interest”
+      - [Sch. 6ZA para. 8](schedule/6ZA/paragraph/8.md)
+    - What counts as a dwelling
+      - [Sch. 6ZA para. 9](schedule/6ZA/paragraph/9.md)
 - SCHEDULE 6A Relief for certain acquisitions of residential property
   - [Sch. 6a para. 1 Acquisition by house-building company from individual acquiring new dwelling](schedule/6a/paragraph/1.md)
   - [Sch. 6a para. 2 Acquisition by property trader from individual acquiring new dwelling](schedule/6a/paragraph/2.md)
@@ -730,6 +759,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2016-09-15
     - [Sch. 9 para. 14](schedule/9/paragraph/14.md)
   - First-time buyers
     - [Sch. 9 para. 14n1](schedule/9/paragraph/14n1.md)
+  - First-time buyers
+    - [Sch. 9 para. 6n1](schedule/9/paragraph/6n1.md)
 - SCHEDULE 10 Stamp duty land tax: returns, enquiries, assessments and appeals
   - Part 1 Land transaction returns
     - Contents of return
