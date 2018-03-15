@@ -3,8 +3,8 @@ title: Vehicle Excise and Registration Act 1994, Sch. 1 para. 1GA
 heading:
 status: In force
 extent: E+W+S+N.I.
-version: 2015-11-18
-source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GA/2015-11-18
+version: 2018-03-15
+source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GA/2018-03-15
 ---
 
 # Sch. 1 para. 1GA
@@ -16,11 +16,18 @@ source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GA/20
   - (i) identifies the vehicle as having been approved as a light passenger vehicle, and
   - (ii) specifies a CO2 emissions figure in terms of grams per kilometre driven.
 
-(2) In sub-paragraph (1)(b)(i) a “light passenger vehicle” has the meaning given by paragraph 1A(2).
+(2) In sub-paragraph (1)(b)(i) a “light passenger vehicle” means a vehicle within Category M1 of Annex II to Directive 2007/46/EC (vehicle designed and constructed primarily for the carriage of passengers and comprising no more than 8 seats in addition to the driver’s seat).
 
 (3) The following provisions of Part 1A of this Schedule apply for the purposes of this Part of this Schedule as they apply for the purposes of that Part—
 
-- (a) paragraph 1A(3) and (4) (meaning of “the applicable CO2 emissions figure”);
+- (a) ................................
 - (b) paragraph 1A(5) (effect of subsequent modifications);
 - (c) paragraphs 1C and 1D (the reduced rate and the standard rate);
-- (d) paragraph 1G (meaning of “EU certificate of conformity” and “UK approval certificate”).
+- (d) paragraph 1G(2) (meaning of “UK approval certificate”).
+
+(4) References in this Part of this Schedule to an “EU certificate of conformity” are to a certificate of conformity within the meaning of Directive 2007/46/EC.
+
+(5) Sub-paragraphs (3) and (4) of paragraph 1A of this Schedule (meaning of “the applicable CO2 emissions figure”) apply for the purposes of this Part of this Schedule as they apply for the purposes of Part 1A of this Schedule, but—
+
+- (a) any reference to an EU certificate of conformity in paragraph 1A(3) or (4) is to be construed in accordance with sub-paragraph (4) of this paragraph, and
+- (b) for the purpose of determining the applicable CO2 emissions figure, ignore any WLTP (worldwide harmonised light-duty vehicles test procedures) values specified in an EU certificate of conformity.
