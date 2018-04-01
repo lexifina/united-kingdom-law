@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2018-03-30, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2018-04-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2018-03-30
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2018-04-01
 
 ## Contents
 
@@ -97,8 +97,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2018-03-30
   - Reliefs
     - [s. 57 Disadvantaged areas relief](section/57.md)
     - [s. 57A Sale and leaseback arrangements](section/57A.md)
-    - [s. 57AA First-time buyers](section/57AA.md)
     - [s. 57B First-time buyers](section/57B.md)
+    - [s. 57AA First-time buyers](section/57AA.md)
     - [s. 58A Relief for certain acquisitions of residential property](section/58A.md)
     - [s. 58B Relief for new zero-carbon homes](section/58B.md)
     - [s. 58C Relief for new zero-carbon homes: supplemental](section/58C.md)
