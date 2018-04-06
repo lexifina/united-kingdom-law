@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2018-04-02, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2018-04-06, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2018-04-02
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2018-04-06
 
 ## Contents
 
@@ -113,14 +113,8 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2018-04-02
 - [Sch. 3, para. 5 Apportionment of housing costs](schedule/3/paragraph/5.md)
 - [Sch. 3, para. 8 Housing costs](schedule/3/paragraph/8.md)
 - [Sch. 3, para. 9 General exclusions from paragraph 8](schedule/3/paragraph/9.md)
-- [Sch. 3, para. 10 The calculation for loans](schedule/3/paragraph/10.md)
-- [Sch. 3, para. 11 General provisions applying to ... housing costs](schedule/3/paragraph/11.md)
-- [Sch. 3, para. 12 The standard rate](schedule/3/paragraph/12.md)
-- [Sch. 3, para. 13 Excessive Housing Costs](schedule/3/paragraph/13.md)
 - [Sch. 3, para. 14 Linking rule](schedule/3/paragraph/14.md)
-- [Sch. 3, para. 15 Loans on residential property](schedule/3/paragraph/15.md)
-- [Sch. 3, para. 16 Loans for repairs and improvements to the dwelling occupied as the home](schedule/3/paragraph/16.md)
-- [Sch. 3, para. 17 Other housing costs](schedule/3/paragraph/17.md)
+- [Sch. 3, para. 17 Housing costs](schedule/3/paragraph/17.md)
 - [Sch. 3, para. 18 Non-dependant deductions](schedule/3/paragraph/18.md)
 - [Sch. 3, para. 19 Rounding of fractions](schedule/3/paragraph/19.md)
 - [Sch. 3, para. 1A Previous entitlement to income-based jobseeker’s allowance, income-related employment and support allowance or state pension credit](schedule/3/paragraph/1A.md)
