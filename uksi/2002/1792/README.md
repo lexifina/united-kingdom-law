@@ -2,9 +2,9 @@
 
 S.I. 2002/1792. Made 2002-07-11.
 
-The files here are the text legislation.gov.uk publishes as in force from 2018-04-02, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2018-04-06, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2002/1792/2018-04-02
+Source: https://www.legislation.gov.uk/uksi/2002/1792/2018-04-06
 
 ## Contents
 
@@ -53,13 +53,7 @@ Source: https://www.legislation.gov.uk/uksi/2002/1792/2018-04-02
 - [Sch. II, para. 4 Circumstances in which a person is to be treated as occupying a dwelling as his home](schedule/II/paragraph/4.md)
 - [Sch. II, para. 5 Housing costs not met](schedule/II/paragraph/5.md)
 - [Sch. II, para. 6 Apportionment of housing costs](schedule/II/paragraph/6.md)
-- [Sch. II, para. 7 The calculation for loans](schedule/II/paragraph/7.md)
-- [Sch. II, para. 8 General provisions applying to housing costs](schedule/II/paragraph/8.md)
-- [Sch. II, para. 9 The standard rate](schedule/II/paragraph/9.md)
-- [Sch. II, para. 10 Excessive Housing Costs](schedule/II/paragraph/10.md)
-- [Sch. II, para. 11 Loans on residential property](schedule/II/paragraph/11.md)
-- [Sch. II, para. 12 Loans for repairs and improvements to the dwelling occupied as the home](schedule/II/paragraph/12.md)
-- [Sch. II, para. 13 Other housing costs](schedule/II/paragraph/13.md)
+- [Sch. II, para. 13 Housing costs](schedule/II/paragraph/13.md)
 - [Sch. II, para. 14 Persons residing with the claimant](schedule/II/paragraph/14.md)
 - [Sch. II, para. 15 Rounding of fractions](schedule/II/paragraph/15.md)
 - [Sch. III, para. 1 Polygamous marriages](schedule/III/paragraph/1.md)
