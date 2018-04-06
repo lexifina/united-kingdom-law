@@ -3,8 +3,8 @@ title: Individual Savings Account Regulations 1998, reg. 5DDA
 heading: Additional permitted subscription to an account other than a junior ISA account
 status: In force
 extent: E+W+S+N.I.
-version: 2017-04-06
-source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDA/2017-04-06
+version: 2018-04-06
+source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDA/2018-04-06
 ---
 
 # 5DDA Additional permitted subscription to an account other than a junior ISA account
@@ -29,19 +29,19 @@ source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDA/2017-04-06
 
 (3) The amount is—
 
-- (a) where the deceased held a single account with a single account manager, then the value of that account at the date of the deceased’s death; or
-- (b) where the deceased held more than one account with a single account manager, then the combined value of those accounts at the date of the deceased’s death;
+- (a) where the deceased held a single account with a single account manager, then the value of that account at the date of the deceased’s death or, in the event that the period for an administration-period investment in a continuing account of a deceased investor with an account manager ends and S has not made a subscription under paragraph (1), immediately before the account ceasing to be a continuing account of a deceased investor (whichever is the higher); or
+- (b) where the deceased held more than one account with a single account manager, then the combined value of those accounts at the date of the deceased’s death or, in the event mentioned in paragraph 3(a) occurring, immediately before the account ceasing to be a continuing account of a deceased investor (whichever is the higher);
 
 but does not include any sums the deceased held in a junior ISA account.
 
-(3A) In respect of an innovative finance account, for the purposes of paragraph (3), the value of the account at the date of the deceased’s death is the combined value of the outstanding principal balance under those qualifying investments for an innovative finance component in respect of which payments are due to be made to the account manager of the account investor and cash deposited by the account investor under regulations 6(4) to (6).
+(3A) In respect of an innovative finance account, for the purposes of paragraph (3), the value of the account at the date of the deceased’s death or, in the event mentioned in paragraph 3(a) occurring, immediately before the account ceasing to be a continuing account of a deceased investor (whichever is the higher) is the combined value of the outstanding principal balance under those qualifying investments for an innovative finance component in respect of which payments are due to be made to the account manager of the account investor and cash deposited by the account investor under regulations 6(4) to (6).
 
-(3B) For the purposes of paragraph (3) the value of a Lifetime ISA at the date of the deceased’s death includes any government bonus that has accrued to the date of death but has not been paid.
+(3B) For the purposes of paragraph (3) the value of a Lifetime ISA at the date of the deceased’s death or, in the event mentioned in paragraph 3(a) occurring, immediately before the account ceasing to be a continuing account of a deceased investor (whichever is the higher) includes any government bonus that has accrued to the date of death but has not been paid.
 
 (4) In this regulation, the permitted period means—
 
 - (a) in the case of a subscription comprising non-cash assets made in accordance with paragraph (2), the period beginning with distribution to S by the deceased’s estate of the non-cash assets and ending no more than 180 days thereafter;
-- (b) in the case any other subscription under this regulation, the period beginning with the date of the deceased’s death and ending either—
+- (b) in the case of any other subscription under this regulation, the period beginning with the date of the deceased’s death and ending either—
   - (i) no more than 3 years thereafter; or
   - (ii) no more than 180 days after administration of the estate is complete;
 
