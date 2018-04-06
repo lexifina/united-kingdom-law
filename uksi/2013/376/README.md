@@ -2,9 +2,9 @@
 
 S.I. 2013/376. Made 2013-02-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2018-04-02, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2018-04-06, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/376/2018-04-02
+Source: https://www.legislation.gov.uk/uksi/2013/376/2018-04-06
 
 ## Contents
 
@@ -135,9 +135,6 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2018-04-02
 - [Sch. 1, para. 1 Interpretation](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2 Rent payments](schedule/1/paragraph/2.md)
 - [Sch. 1, para. 3 Payments excluded from being rent payments](schedule/1/paragraph/3.md)
-- [Sch. 1, para. 4 Owner-occupier payments](schedule/1/paragraph/4.md)
-- [Sch. 1, para. 5 Meaning of “loan interest payments”](schedule/1/paragraph/5.md)
-- [Sch. 1, para. 6 Meaning of “alternative finance payments”](schedule/1/paragraph/6.md)
 - [Sch. 1, para. 7 Service charge payments](schedule/1/paragraph/7.md)
 - [Sch. 1, para. 8 Additional conditions: social rented sector renters and owner-occupiers](schedule/1/paragraph/8.md)
 - [Sch. 1, para. 3A Specified accommodation](schedule/1/paragraph/3A.md)
@@ -209,9 +206,6 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2018-04-02
 - [Sch. 5, para. 7 Application of paragraph 5: joint owner-occupiers ceasing to be a couple](schedule/5/paragraph/7.md)
 - [Sch. 5, para. 8 Payments to be taken into account](schedule/5/paragraph/8.md)
 - [Sch. 5, para. 9 The amount of housing costs element](schedule/5/paragraph/9.md)
-- [Sch. 5, para. 10 Amount in respect of interest on loans](schedule/5/paragraph/10.md)
-- [Sch. 5, para. 11 Amount in respect of alternative finance arrangements](schedule/5/paragraph/11.md)
-- [Sch. 5, para. 12 Standard rate to be applied under paragraphs 10 and 11](schedule/5/paragraph/12.md)
 - [Sch. 5, para. 13 Amount in respect of service charge payments](schedule/5/paragraph/13.md)
 - [Sch. 8, para. 1](schedule/8/paragraph/1.md)
 - [Sch. 8, para. 2](schedule/8/paragraph/2.md)
