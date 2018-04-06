@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2018-04-02, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2018-04-06, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2018-04-02
+Source: https://www.legislation.gov.uk/uksi/2008/794/2018-04-06
 
 ## Contents
 
@@ -208,7 +208,7 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2018-04-02
 - [Sch. 6, para. 15 Linking rule](schedule/6/paragraph/15.md)
 - [Sch. 6, para. 16 Loans on residential property](schedule/6/paragraph/16.md)
 - [Sch. 6, para. 17 Loans for repairs and improvements to the dwelling occupied as the home](schedule/6/paragraph/17.md)
-- [Sch. 6, para. 18 Other housing costs](schedule/6/paragraph/18.md)
+- [Sch. 6, para. 18 Housing costs](schedule/6/paragraph/18.md)
 - [Sch. 6, para. 19 Non-dependant deductions](schedule/6/paragraph/19.md)
 - [Sch. 6, para. 20 Continuity with income support, an income-based jobseeker’s allowance or state pension credit](schedule/6/paragraph/20.md)
 - [Sch. 7, para. 1](schedule/7/paragraph/1.md)
