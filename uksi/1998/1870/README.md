@@ -2,9 +2,9 @@
 
 S.I. 1998/1870. Made 1998-07-31.
 
-The files here are the text legislation.gov.uk publishes as in force from 2018-01-13, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2018-04-06, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1998/1870/2018-01-13
+Source: https://www.legislation.gov.uk/uksi/1998/1870/2018-04-06
 
 ## Contents
 
@@ -52,6 +52,8 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2018-01-13
 - [reg. 2D Regulations that do not apply to junior ISA accounts](regulation/2D.md)
 - [reg. 2E Contracts entered into by or on behalf of a child who is 16 or over](regulation/2E.md)
 - [reg. 2F Special provision in respect of Looked After Children](regulation/2F.md)
+- [reg. 2G Continuing account of a deceased investor and administration-period investments](regulation/2G.md)
+- [reg. 34A Capital gains tax–administration-period investment](regulation/34A.md)
 - [reg. 4A Repair of certain incompatible account and excess subscriptions - accounts other than junior ISA accounts](regulation/4A.md)
 - [reg. 4AA Application of the repair provisions to Lifetime ISAs](regulation/4AA.md)
 - [reg. 4B Closure of cash account that is not a junior ISA account prior to the opening of the same type of account to be disregarded once](regulation/4B.md)
