@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2018-04-02, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2018-04-06, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2018-04-02
+Source: https://www.legislation.gov.uk/uksi/1996/207/2018-04-06
 
 ## Contents
 
@@ -253,14 +253,8 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2018-04-02
 - [Sch. 2, para. 5 Apportionment of housing costs](schedule/2/paragraph/5.md)
 - [Sch. 2, para. 7 Housing costs](schedule/2/paragraph/7.md)
 - [Sch. 2, para. 8 General exclusions from Paragraph 7](schedule/2/paragraph/8.md)
-- [Sch. 2, para. 9 The calculation for loans](schedule/2/paragraph/9.md)
-- [Sch. 2, para. 10 General provisions applying to ... housing costs](schedule/2/paragraph/10.md)
-- [Sch. 2, para. 11 The standard rate](schedule/2/paragraph/11.md)
-- [Sch. 2, para. 12 Excessive Housing Costs](schedule/2/paragraph/12.md)
 - [Sch. 2, para. 13 Linking rule](schedule/2/paragraph/13.md)
-- [Sch. 2, para. 14 Loans on residential property](schedule/2/paragraph/14.md)
-- [Sch. 2, para. 15 Loans for repairs and improvements to the dwelling occupied as the home](schedule/2/paragraph/15.md)
-- [Sch. 2, para. 16 Other housing costs](schedule/2/paragraph/16.md)
+- [Sch. 2, para. 16 Housing costs](schedule/2/paragraph/16.md)
 - [Sch. 2, para. 17 Non-dependant deductions](schedule/2/paragraph/17.md)
 - [Sch. 2, para. 18 Continuity with Income Support or income-related employment and support allowance](schedule/2/paragraph/18.md)
 - [Sch. 2, para. 19 Rounding of Fractions](schedule/2/paragraph/19.md)
