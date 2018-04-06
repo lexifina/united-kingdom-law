@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2017-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2018-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2017-04-06
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2018-04-06
 
 ## Contents
 
@@ -164,7 +164,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2017-04-06
 - [reg. 22A Amounts to be treated as earnings in connection with the use of qualifying vehicles other than cycles](regulation/22A.md)
 - [reg. 22B Amounts to be treated as earnings: Part 7A of ITEPA 2003](regulation/22B.md)
 - [reg. 40A Exception from liability to pay Class 1A contributions in respect of an amount representing an amount on which Class 1 or Class 1A contributions have already been paid pursuant to the Social Security Contributions (Limited Liability Partnership) Regulations 2014](regulation/40A.md)
-- [reg. 40B Exception from liability to pay Class 1A contributions for tax year 2017-18 in respect of sporting testimonial payments](regulation/40B.md)
+- [reg. 40B Exception from liability to pay Class 1A contributions ... in respect of sporting testimonial payments](regulation/40B.md)
 - [reg. 49A Conditions relating to Class 3 contributions: transfers to the Communities’ pension scheme](regulation/49A.md)
 - [reg. 50A Class 3 contributions: tax years 1996-97 to 2001-02](regulation/50A.md)
 - [reg. 50C Class 3 contributions: tax years 2006-07 to 2015-16: unavailability of pension statements 2013-14 to 2016-17](regulation/50C.md)
@@ -210,6 +210,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2017-04-06
 - [Sch. 2, para. 14 Valuation of non-cash vouchers](schedule/2/paragraph/14.md)
 - [Sch. 2, para. 15 Apportionment of earnings comprised in a cash or non-cash voucher provided for benefit of two or more employed earners](schedule/2/paragraph/15.md)
 - [Sch. 2, para. 11A Exercise, assignment or release of share option — market value of option or resulting shares increased by things done otherwise than for genuine commercial purposes](schedule/2/paragraph/11A.md)
+- [Sch. 2, para. 14A Valuation of non-cash vouchers provided under optional remuneration arrangements](schedule/2/paragraph/14A.md)
 - [Sch. 3, para. 9](schedule/3/paragraph/9.md)
 - [Sch. 3, para. 12 Independent advice in respect of conversions and transfers of pension scheme benefits](schedule/3/paragraph/12.md)
 - [Sch. 3, para. 13 Payments and reimbursements of the cost of pensions advice](schedule/3/paragraph/13.md)
@@ -237,7 +238,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2017-04-06
 - [Sch. 3, para. 3ZA Meaning of “workplace” and “permanent workplace”](schedule/3/paragraph/3ZA.md)
 - [Sch. 3, para. 3ZB Travel for necessary attendance: employment intermediaries](schedule/3/paragraph/3ZB.md)
 - [Sch. 3, para. 6B Interpretation – qualifying childcare vouchers](schedule/3/paragraph/6B.md)
-- [Sch. 3, para. 7A Qualifying childcare vouchers for employees who joined a scheme on or after 6th April 2011, or before 6th April 2011 where there has been a break in employment or a 52 week break in receiving vouchers recommencing on or after 6th April 2011](schedule/3/paragraph/7A.md)
+- [Sch. 3, para. 7A Qualifying childcare vouchers for eligible employees who joined a scheme on or after 6th April 2011, or before 6th April 2011 where there has been a break in employment or a 52 week break in receiving vouchers recommencing on or after 6th April 2011](schedule/3/paragraph/7A.md)
 - [Sch. 3, para. 7E Van fuel](schedule/3/paragraph/7E.md)
 - [Sch. 3, para. 8A Amounts exempted from income tax under section 289A of ITEPA 2003](schedule/3/paragraph/8A.md)
 - [Sch. 3, para. 1](schedule/3/part/I/paragraph/1.md)
@@ -267,7 +268,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2017-04-06
 - [Sch. 3, para. 3](schedule/3/part/V/paragraph/3.md)
 - [Sch. 3, para. 5](schedule/3/part/V/paragraph/5.md)
 - [Sch. 3, para. 6](schedule/3/part/V/paragraph/6.md)
-- [Sch. 3, para. 7 Qualifying childcare vouchers for employees who joined a scheme before 6th April 2011](schedule/3/part/V/paragraph/7.md)
+- [Sch. 3, para. 7 Qualifying childcare vouchers for eligible employees who joined a scheme before 6th April 2011](schedule/3/part/V/paragraph/7.md)
 - [Sch. 3, para. 8](schedule/3/part/V/paragraph/8.md)
 - [Sch. 3, para. 5A](schedule/3/part/V/paragraph/5A.md)
 - [Sch. 3, para. 5B](schedule/3/part/V/paragraph/5B.md)
