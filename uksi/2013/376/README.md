@@ -2,9 +2,9 @@
 
 S.I. 2013/376. Made 2013-02-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2018-04-09, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2018-04-11, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/376/2018-04-09
+Source: https://www.legislation.gov.uk/uksi/2013/376/2018-04-11
 
 ## Contents
 
@@ -39,7 +39,7 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2018-04-09
 - [reg. 29 Award to include the carer element](regulation/29.md)
 - [reg. 30 Meaning of “regular and substantial caring responsibilities for a severely disabled person”](regulation/30.md)
 - [reg. 31 Award to include childcare costs element](regulation/31.md)
-- [reg. 32](regulation/32.md)
+- [reg. 32 The work condition](regulation/32.md)
 - [reg. 33 The childcare costs condition](regulation/33.md)
 - [reg. 34 Amount of childcare costs element](regulation/34.md)
 - [reg. 35 Meaning of “relevant childcare”](regulation/35.md)
@@ -126,11 +126,14 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2018-04-09
 - [reg. 117 The period of hardship payments](regulation/117.md)
 - [reg. 118 The amount of hardship payments](regulation/118.md)
 - [reg. 119 Recoverability of hardship payments](regulation/119.md)
+- [reg. 21A Assessment period cycle to remain the same following change in the first date of entitlement](regulation/21A.md)
 - [reg. 22A Apportionment where re-claim delayed after loss of employment](regulation/22A.md)
 - [reg. 24A Availability of the child element where maximum exceeded](regulation/24A.md)
 - [reg. 24B Order of children and qualifying young persons](regulation/24B.md)
 - [reg. 34A Charges attributable to an assessment period](regulation/34A.md)
 - [reg. 4A Responsibility for children looked after by a local authority](regulation/4A.md)
+- [reg. 54A Surplus earnings](regulation/54A.md)
+- [reg. 57A Unused losses](regulation/57A.md)
 - [reg. 80A Relevant amount](regulation/80A.md)
 - [Sch. 1, para. 1 Interpretation](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2 Rent payments](schedule/1/paragraph/2.md)
@@ -138,6 +141,7 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2018-04-09
 - [Sch. 1, para. 7 Service charge payments](schedule/1/paragraph/7.md)
 - [Sch. 1, para. 8 Additional conditions: social rented sector renters and owner-occupiers](schedule/1/paragraph/8.md)
 - [Sch. 1, para. 3A Specified accommodation](schedule/1/paragraph/3A.md)
+- [Sch. 1, para. 3B Temporary Accommodation](schedule/1/paragraph/3B.md)
 - [Sch. 2, para. 1 Certain other persons liable to make payments](schedule/2/paragraph/1.md)
 - [Sch. 2, para. 2 Failure to pay by the person who is liable](schedule/2/paragraph/2.md)
 - [Sch. 2, para. 3 Payments waived in return for repair work](schedule/2/paragraph/3.md)
@@ -177,7 +181,6 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2018-04-09
 - [Sch. 4, para. 18 Calculation where move to new accommodation delayed for adaptations for disabled person](schedule/4/paragraph/18.md)
 - [Sch. 4, para. 19 Calculation where renter moves out because of reasonable fear of violence](schedule/4/paragraph/19.md)
 - [Sch. 4, para. 20 Application of Part 4](schedule/4/paragraph/20.md)
-- [Sch. 4, para. 21 Meaning of “temporary accommodation”](schedule/4/paragraph/21.md)
 - [Sch. 4, para. 22 The amount of housing costs element under this Part](schedule/4/paragraph/22.md)
 - [Sch. 4, para. 23 Core rent](schedule/4/paragraph/23.md)
 - [Sch. 4, para. 24 Core rent for joint tenants](schedule/4/paragraph/24.md)
