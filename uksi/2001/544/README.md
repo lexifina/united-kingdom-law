@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2018-07-11, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2018-10-01, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2018-07-11
+Source: https://www.legislation.gov.uk/uksi/2001/544/2018-10-01
 
 ## Contents
 
@@ -97,9 +97,9 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2018-07-11
 - [art. 88 Regulated mortgage contracts](article/88.md)
 - [art. 89 Rights to or interests in investments](article/89.md)
 - [art. 92 Interpretation](article/92.md)
-- [art. 93 Duty to maintain a record of unauthorised persons carrying on insurance mediation activities](article/93.md)
+- [art. 93 Duty to maintain a record of unauthorised persons carrying on insurance distribution activities](article/93.md)
 - [art. 94 Members of designated professional bodies](article/94.md)
-- [art. 95 Exclusion from record where not fit and proper to carry on insurance mediation activities](article/95.md)
+- [art. 95 Exclusion from record where not fit and proper to carry on insurance distribution activities](article/95.md)
 - [art. 96 Exclusion from the record where FCA has exercised its powers under Part XX of the Act](article/96.md)
 - [art. 97 Disapplication of section 49(2) of the Act](article/97.md)
 - [art. 12A Information society services and managers of UCITS and AIFs](article/12A.md)
@@ -118,6 +118,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2018-07-11
 - [art. 28A Arranging contracts, plans or agreements to which the arranger is a party](article/28A.md)
 - [art. 29A Arrangements made in the course of administration by authorised person](article/29A.md)
 - [art. 33A Introducing to authorised persons etc.](article/33A.md)
+- [art. 33B Provision of information – contracts of insurance](article/33B.md)
 - [art. 35A Trade repositories](article/35A.md)
 - [art. 35B Providing pensions guidance under Part 20A of the Act](article/35B.md)
 - [art. 36A Credit broking](article/36A.md)
