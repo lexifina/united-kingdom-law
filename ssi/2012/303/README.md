@@ -2,9 +2,9 @@
 
 S.S.I. 2012/303. Made 2012-11-07.
 
-The files here are the text legislation.gov.uk publishes as in force from 2018-04-01, one file per provision. Earlier versions, from 2012-11-07, are in the history before it: `git log -- ssi/2012/303` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2018-10-27, one file per provision. Earlier versions, from 2012-11-07, are in the history before it: `git log -- ssi/2012/303` lists them.
 
-Source: https://www.legislation.gov.uk/ssi/2012/303/2018-04-01
+Source: https://www.legislation.gov.uk/ssi/2012/303/2018-10-27
 
 ## Contents
 
@@ -223,6 +223,7 @@ Source: https://www.legislation.gov.uk/ssi/2012/303/2018-04-01
 - [Sch. 4, para. 62](schedule/4/paragraph/62.md)
 - [Sch. 4, para. 63](schedule/4/paragraph/63.md)
 - [Sch. 4, para. 64](schedule/4/paragraph/64.md)
+- [Sch. 4, para. 65](schedule/4/paragraph/65.md)
 - [Sch. 4, para. 20A](schedule/4/paragraph/20A.md)
 - [Sch. 5, para. 1](schedule/5/paragraph/1.md)
 - [Sch. 5, para. 2](schedule/5/paragraph/2.md)
