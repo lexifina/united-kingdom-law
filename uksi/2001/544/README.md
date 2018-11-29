@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2018-10-01, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2018-11-29, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2018-10-01
+Source: https://www.legislation.gov.uk/uksi/2001/544/2018-11-29
 
 ## Contents
 
@@ -237,6 +237,24 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2018-10-01
 - [art. 89C Activities carried on by members of the legal profession, etc](article/89C.md)
 - [art. 89D Other exclusions](article/89D.md)
 - [art. 89E Meaning of “consumer” etc.](article/89E.md)
+- [art. 89F Specified kinds of claims management activity](article/89F.md)
+- [art. 89G Seeking out, referrals and identification of claims or potential claims](article/89G.md)
+- [art. 89H Advice, investigation or representation in relation to a personal injury claim](article/89H.md)
+- [art. 89I Advice, investigation or representation in relation to a financial services or financial product claim](article/89I.md)
+- [art. 89J Advice, investigation or representation in relation to a housing disrepair claim](article/89J.md)
+- [art. 89K Advice, investigation or representation in relation to a claim for a specified benefit](article/89K.md)
+- [art. 89L Advice, investigation or representation in relation to a criminal injury claim](article/89L.md)
+- [art. 89M Advice, investigation or representation in relation to an employment related claim](article/89M.md)
+- [art. 89N Claims management activity conducted by legal professionals](article/89N.md)
+- [art. 89O Claims management activity conducted by a charity or not-for-profit agency](article/89O.md)
+- [art. 89P Claims management activity conducted by a person appointed by a statutory or other public body](article/89P.md)
+- [art. 89Q Claims management activity conducted by the Motor Insurers’ Bureau](article/89Q.md)
+- [art. 89R Claims management activity conducted by a medical defence union](article/89R.md)
+- [art. 89S Claims management activity conducted an independent trade union](article/89S.md)
+- [art. 89T Claims management activity conducted by a students’ union](article/89T.md)
+- [art. 89U Claims management activity conducted by an insurance intermediary](article/89U.md)
+- [art. 89V Certain providers of referrals](article/89V.md)
+- [art. 89W Services in connection with counterclaims and claims against third parties](article/89W.md)
 - [art. 9A Sums received in exchange for electronic money](article/9A.md)
 - [art. 9AA Information society services and managers of UCITS and AIFs](article/9AA.md)
 - [art. 9AB Funds received for payment services](article/9AB.md)
