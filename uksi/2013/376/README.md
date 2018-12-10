@@ -2,9 +2,9 @@
 
 S.I. 2013/376. Made 2013-02-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2018-11-28, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2018-12-10, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/376/2018-11-28
+Source: https://www.legislation.gov.uk/uksi/2013/376/2018-12-10
 
 ## Contents
 
@@ -241,6 +241,7 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2018-11-28
 - [Sch. 10, para. 18](schedule/10/paragraph/18.md)
 - [Sch. 10, para. 19](schedule/10/paragraph/19.md)
 - [Sch. 10, para. 20](schedule/10/paragraph/20.md)
+- [Sch. 10, para. 21](schedule/10/paragraph/21.md)
 - [Sch. 11, para. 1 Moving an ESA sanction to UC](schedule/11/paragraph/1.md)
 - [Sch. 11, para. 2 Moving a JSA sanction to UC](schedule/11/paragraph/2.md)
 - [Sch. 11, para. 3 Effect of ESA or JSA sanction on escalation of UC sanction](schedule/11/paragraph/3.md)
