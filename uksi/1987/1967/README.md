@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2018-12-06, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2018-12-10, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2018-12-06
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2018-12-10
 
 ## Contents
 
@@ -199,6 +199,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2018-12-06
 - [Sch. 9, para. 79](schedule/9/paragraph/79.md)
 - [Sch. 9, para. 80](schedule/9/paragraph/80.md)
 - [Sch. 9, para. 81](schedule/9/paragraph/81.md)
+- [Sch. 9, para. 82](schedule/9/paragraph/82.md)
 - [Sch. 9, para. 11A](schedule/9/paragraph/11A.md)
 - [Sch. 9, para. 1A](schedule/9/paragraph/1A.md)
 - [Sch. 9, para. 25A](schedule/9/paragraph/25A.md)
@@ -273,6 +274,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2018-12-06
 - [Sch. 10, para. 72](schedule/10/paragraph/72.md)
 - [Sch. 10, para. 73](schedule/10/paragraph/73.md)
 - [Sch. 10, para. 74](schedule/10/paragraph/74.md)
+- [Sch. 10, para. 75](schedule/10/paragraph/75.md)
 - [Sch. 10, para. 12A](schedule/10/paragraph/12A.md)
 - [Sch. 10, para. 18A](schedule/10/paragraph/18A.md)
 - [Sch. 10, para. 1A](schedule/10/paragraph/1A.md)
