@@ -2,9 +2,9 @@
 
 S.I. 2013/376. Made 2013-02-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2018-12-10, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2018-12-31, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/376/2018-12-10
+Source: https://www.legislation.gov.uk/uksi/2013/376/2018-12-31
 
 ## Contents
 
@@ -197,9 +197,6 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2018-12-10
 - [Sch. 4, para. 35 Determining the amount from which HCC deductions are to be made: joint tenants](schedule/4/paragraph/35.md)
 - [Sch. 4, para. 36 Under-occupancy deduction](schedule/4/paragraph/36.md)
 - [Sch. 4, para. 32A Reduction under tenant incentive scheme](schedule/4/paragraph/32A.md)
-- [Sch. 4, para. 4A No housing costs element for certain renters aged at least 18 but under 22](schedule/4/paragraph/4A.md)
-- [Sch. 4, para. 4B Persons to whom paragraph 4A does not apply – general](schedule/4/paragraph/4B.md)
-- [Sch. 4, para. 4C Persons to whom paragraph 4A does not apply – periods of work](schedule/4/paragraph/4C.md)
 - [Sch. 5, para. 1 Introduction](schedule/5/paragraph/1.md)
 - [Sch. 5, para. 2 Interpretation](schedule/5/paragraph/2.md)
 - [Sch. 5, para. 3 “Relevant payments” for purposes of this Schedule](schedule/5/paragraph/3.md)
