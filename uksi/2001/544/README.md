@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2018-11-29, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2019-01-01, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2018-11-29
+Source: https://www.legislation.gov.uk/uksi/2001/544/2019-01-01
 
 ## Contents
 
@@ -120,6 +120,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2018-11-29
 - [art. 33A Introducing to authorised persons etc.](article/33A.md)
 - [art. 33B Provision of information – contracts of insurance](article/33B.md)
 - [art. 35A Trade repositories](article/35A.md)
+- [art. 35AB Securitisation repositories](article/35AB.md)
 - [art. 35B Providing pensions guidance under Part 20A of the Act](article/35B.md)
 - [art. 36A Credit broking](article/36A.md)
 - [art. 36B Introducing by individuals in the course of canvassing off trade premises](article/36B.md)
