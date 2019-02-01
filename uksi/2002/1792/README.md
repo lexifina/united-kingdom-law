@@ -2,9 +2,9 @@
 
 S.I. 2002/1792. Made 2002-07-11.
 
-The files here are the text legislation.gov.uk publishes as in force from 2018-12-06, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2019-02-01, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2002/1792/2018-12-06
+Source: https://www.legislation.gov.uk/uksi/2002/1792/2019-02-01
 
 ## Contents
 
@@ -56,6 +56,16 @@ Source: https://www.legislation.gov.uk/uksi/2002/1792/2018-12-06
 - [Sch. II, para. 13 Housing costs](schedule/II/paragraph/13.md)
 - [Sch. II, para. 14 Persons residing with the claimant](schedule/II/paragraph/14.md)
 - [Sch. II, para. 15 Rounding of fractions](schedule/II/paragraph/15.md)
+- [Sch. IIA, para. 1 General](schedule/IIA/paragraph/1.md)
+- [Sch. IIA, para. 2 General](schedule/IIA/paragraph/2.md)
+- [Sch. IIA, para. 3 Child or qualifying young person normally living with the claimant](schedule/IIA/paragraph/3.md)
+- [Sch. IIA, para. 4 Child or qualifying young person looked after by a local authority](schedule/IIA/paragraph/4.md)
+- [Sch. IIA, para. 5 Prisoners](schedule/IIA/paragraph/5.md)
+- [Sch. IIA, para. 6 Temporary absence in Great Britain](schedule/IIA/paragraph/6.md)
+- [Sch. IIA, para. 7 Temporary absence outside Great Britain](schedule/IIA/paragraph/7.md)
+- [Sch. IIA, para. 8 Death of child or qualifying young person](schedule/IIA/paragraph/8.md)
+- [Sch. IIA, para. 9 Amount of additional payment](schedule/IIA/paragraph/9.md)
+- [Sch. IIA, para. 10 Amount for the eldest child or qualifying young person born before 6th April 2017](schedule/IIA/paragraph/10.md)
 - [Sch. III, para. 1 Polygamous marriages](schedule/III/paragraph/1.md)
 - [Sch. III, para. 2 Persons serving a sentence of imprisonment detained in hospital](schedule/III/paragraph/2.md)
 - [Sch. IV, para. 1](schedule/IV/paragraph/1.md)
