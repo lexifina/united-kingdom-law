@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2019-01-26, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2019-02-12, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2019-01-26
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2019-02-12
 
 ## Contents
 
@@ -97,8 +97,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2019-01-26
   - Reliefs
     - [s. 57 Disadvantaged areas relief](section/57.md)
     - [s. 57A Sale and leaseback arrangements](section/57A.md)
-    - [s. 57B First-time buyers](section/57B.md)
     - [s. 57AA First-time buyers](section/57AA.md)
+    - [s. 57B First-time buyers](section/57B.md)
     - [s. 58A Relief for certain acquisitions of residential property](section/58A.md)
     - [s. 58B Relief for new zero-carbon homes](section/58B.md)
     - [s. 58C Relief for new zero-carbon homes: supplemental](section/58C.md)
@@ -112,6 +112,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2019-01-26
     - [s. 65 Incorporation of limited liability partnership](section/65.md)
     - [s. 65A PAIF seeding relief and COACS seeding relief](section/65A.md)
     - [s. 66 Transfers involving public bodies](section/66.md)
+    - [s. 66A Resolution of financial institutions](section/66A.md)
     - [s. 67 Transfer in consequence of reorganisation of parliamentary constituencies](section/67.md)
     - [s. 67A Acquisitions by certain health service bodies](section/67A.md)
     - [s. 68 Charities relief](section/68.md)
@@ -757,9 +758,13 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2019-01-26
     - [Sch. 9 para. 13](schedule/9/paragraph/13.md)
   - Rent to shared ownership trust: charge to tax
     - [Sch. 9 para. 14](schedule/9/paragraph/14.md)
-  - First-time buyers
+  - Relief for first-time buyers: shared ownership lease where election made
     - [Sch. 9 para. 14n1](schedule/9/paragraph/14n1.md)
-  - First-time buyers
+  - Relief for first-time buyers: shared ownership lease where no election made
+    - [Sch. 9 para. 14n2](schedule/9/paragraph/14n2.md)
+  - Relief for first-time buyers: shared ownership trust where no election made
+    - [Sch. 9 para. 14n3](schedule/9/paragraph/14n3.md)
+  - No relief for first-time buyers for staircasing transactions etc
     - [Sch. 9 para. 6n1](schedule/9/paragraph/6n1.md)
 - SCHEDULE 10 Stamp duty land tax: returns, enquiries, assessments and appeals
   - Part 1 Land transaction returns
