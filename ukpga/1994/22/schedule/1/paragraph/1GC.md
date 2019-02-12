@@ -3,8 +3,8 @@ title: Vehicle Excise and Registration Act 1994, Sch. 1 para. 1GC
 heading:
 status: In force
 extent: E+W+S+N.I.
-version: 2018-03-15
-source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GC/2018-03-15
+version: 2019-02-12
+source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GC/2019-02-12
 ---
 
 # Sch. 1 para. 1GC
