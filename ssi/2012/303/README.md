@@ -2,9 +2,9 @@
 
 S.S.I. 2012/303. Made 2012-11-07.
 
-The files here are the text legislation.gov.uk publishes as in force from 2018-11-28, one file per provision. Earlier versions, from 2012-11-07, are in the history before it: `git log -- ssi/2012/303` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2019-04-01, one file per provision. Earlier versions, from 2012-11-07, are in the history before it: `git log -- ssi/2012/303` lists them.
 
-Source: https://www.legislation.gov.uk/ssi/2012/303/2018-11-28
+Source: https://www.legislation.gov.uk/ssi/2012/303/2019-04-01
 
 ## Contents
 
@@ -103,6 +103,7 @@ Source: https://www.legislation.gov.uk/ssi/2012/303/2018-11-28
 - [reg. 93 Savings provision](regulation/93.md)
 - [reg. 94 Consequential amendments](regulation/94.md)
 - [reg. 14A Conditions of entitlement to council tax reduction – dwellings in bands E to H](regulation/14A.md)
+- [reg. 20A Non-recovery of council tax arrears caused by official error](regulation/20A.md)
 - [reg. 90A Review of determination on an application](regulation/90A.md)
 - [reg. 90B Request for further review](regulation/90B.md)
 - [reg. 90C Panel to conduct further reviews](regulation/90C.md)
@@ -293,6 +294,8 @@ Source: https://www.legislation.gov.uk/ssi/2012/303/2018-11-28
 - [Sch. 5, para. 64](schedule/5/paragraph/64.md)
 - [Sch. 5, para. 65](schedule/5/paragraph/65.md)
 - [Sch. 5, para. 66](schedule/5/paragraph/66.md)
+- [Sch. 5, para. 67](schedule/5/paragraph/67.md)
+- [Sch. 5, para. 68](schedule/5/paragraph/68.md)
 - [Sch. 5, para. 11A](schedule/5/paragraph/11A.md)
 - [Sch. 6, para. 1](schedule/6/paragraph/1.md)
 - [Sch. 6, para. 2](schedule/6/paragraph/2.md)
