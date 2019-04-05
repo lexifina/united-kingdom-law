@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2018-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2019-04-05, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2018-04-06
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2019-04-05
 
 ## Contents
 
@@ -163,6 +163,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2018-04-06
 - [reg. 155A Decisions taken by officers of the Inland Revenue in respect of contributions which are prescribed for the purposes of section 8(1)(m) of the Transfer Act](regulation/155A.md)
 - [reg. 22A Amounts to be treated as earnings in connection with the use of qualifying vehicles other than cycles](regulation/22A.md)
 - [reg. 22B Amounts to be treated as earnings: Part 7A of ITEPA 2003](regulation/22B.md)
+- [reg. 22C Amounts to be treated as earnings paid to or for the benefit of the earner: Schedule 11 to the Finance (No. 2) Act 2017](regulation/22C.md)
 - [reg. 40A Exception from liability to pay Class 1A contributions in respect of an amount representing an amount on which Class 1 or Class 1A contributions have already been paid pursuant to the Social Security Contributions (Limited Liability Partnership) Regulations 2014](regulation/40A.md)
 - [reg. 40B Exception from liability to pay Class 1A contributions ... in respect of sporting testimonial payments](regulation/40B.md)
 - [reg. 49A Conditions relating to Class 3 contributions: transfers to the Communities’ pension scheme](regulation/49A.md)
