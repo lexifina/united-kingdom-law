@@ -2,9 +2,9 @@
 
 S.I. 2013/376. Made 2013-02-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2019-02-01, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2019-04-08, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/376/2019-02-01
+Source: https://www.legislation.gov.uk/uksi/2013/376/2019-04-08
 
 ## Contents
 
@@ -39,7 +39,7 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2019-02-01
 - [reg. 29 Award to include the carer element](regulation/29.md)
 - [reg. 30 Meaning of “regular and substantial caring responsibilities for a severely disabled person”](regulation/30.md)
 - [reg. 31 Award to include childcare costs element](regulation/31.md)
-- [reg. 32 The work condition](regulation/32.md)
+- [reg. 32](regulation/32.md)
 - [reg. 33 The childcare costs condition](regulation/33.md)
 - [reg. 34 Amount of childcare costs element](regulation/34.md)
 - [reg. 35 Meaning of “relevant childcare”](regulation/35.md)
