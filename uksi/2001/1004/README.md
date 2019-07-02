@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2019-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2019-07-02, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2019-04-06
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2019-07-02
 
 ## Contents
 
@@ -229,6 +229,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2019-04-06
 - [Sch. 3, para. 10A Armed forces early departure scheme payments](schedule/3/paragraph/10A.md)
 - [Sch. 3, para. 12B HM Forces’ Council Tax Relief](schedule/3/paragraph/12B.md)
 - [Sch. 3, para. 12C HM Forces’ Continuity of Education Allowance](schedule/3/paragraph/12C.md)
+- [Sch. 3, para. 12D HM Forces’ Accommodation Allowance](schedule/3/paragraph/12D.md)
 - [Sch. 3, para. 14A Recommended medical treatment](schedule/3/paragraph/14A.md)
 - [Sch. 3, para. 15A Experts seconded to a body of the European Union](schedule/3/paragraph/15A.md)
 - [Sch. 3, para. 1A](schedule/3/paragraph/1A.md)
