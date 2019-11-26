@@ -2,9 +2,9 @@
 
 S.S.I. 2012/319. Made 2012-11-21.
 
-The files here are the text legislation.gov.uk publishes as in force from 2019-06-01, one file per provision. Earlier versions, from 2012-11-21, are in the history before it: `git log -- ssi/2012/319` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2019-11-26, one file per provision. Earlier versions, from 2012-11-21, are in the history before it: `git log -- ssi/2012/319` lists them.
 
-Source: https://www.legislation.gov.uk/ssi/2012/319/2019-06-01
+Source: https://www.legislation.gov.uk/ssi/2012/319/2019-11-26
 
 ## Contents
 
@@ -131,6 +131,7 @@ Source: https://www.legislation.gov.uk/ssi/2012/319/2019-06-01
 - [Sch. 3, para. 21](schedule/3/paragraph/21.md)
 - [Sch. 3, para. 22](schedule/3/paragraph/22.md)
 - [Sch. 3, para. 23](schedule/3/paragraph/23.md)
+- [Sch. 3, para. 24](schedule/3/paragraph/24.md)
 - [Sch. 3, para. 18A](schedule/3/paragraph/18A.md)
 - [Sch. 3, para. 18B](schedule/3/paragraph/18B.md)
 - [Sch. 4, para. 1](schedule/4/paragraph/1.md)
@@ -172,6 +173,7 @@ Source: https://www.legislation.gov.uk/ssi/2012/319/2019-06-01
 - [Sch. 4, para. 30C](schedule/4/paragraph/30C.md)
 - [Sch. 4, para. 30D](schedule/4/paragraph/30D.md)
 - [Sch. 4, para. 30E](schedule/4/paragraph/30E.md)
+- [Sch. 4, para. 30F](schedule/4/paragraph/30F.md)
 - [Sch. 5, para. 1](schedule/5/paragraph/1.md)
 - [Sch. 5, para. 2](schedule/5/paragraph/2.md)
 - [Sch. 5, para. 3](schedule/5/paragraph/3.md)
