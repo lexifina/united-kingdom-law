@@ -3,8 +3,8 @@ title: Vehicle Excise and Registration Act 1994, Sch. 1 para. 1GA
 heading:
 status: In force
 extent: E+W+S+N.I.
-version: 2018-03-15
-source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GA/2018-03-15
+version: 2020-04-01
+source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GA/2020-04-01
 ---
 
 # Sch. 1 para. 1GA
@@ -29,5 +29,6 @@ source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GA/20
 
 (5) Sub-paragraphs (3) and (4) of paragraph 1A of this Schedule (meaning of “the applicable CO2 emissions figure”) apply for the purposes of this Part of this Schedule as they apply for the purposes of Part 1A of this Schedule, but—
 
-- (a) any reference to an EU certificate of conformity in paragraph 1A(3) or (4) is to be construed in accordance with sub-paragraph (4) of this paragraph, and
-- (b) for the purpose of determining the applicable CO2 emissions figure, ignore any WLTP (worldwide harmonised light-duty vehicles test procedures) values specified in an EU certificate of conformity.
+- (a) any reference to an EU certificate of conformity in paragraph 1A(3) or (4) is to be construed in accordance with sub-paragraph (4) of this paragraph, ...
+- (b) for the purpose of determining the applicable CO2 emissions figure of a vehicle first registered before 1 April 2020, ignore any WLTP (worldwide harmonised light vehicles test procedures) values specified in an EU certificate of conformity or UK approval certificate, and
+- (c) for the purpose of determining the applicable CO2 emissions figure of a vehicle first registered on or after 1 April 2020, ignore any values specified in an EU certificate of conformity or UK approval certificate that are not WLTP (worldwide harmonised light vehicle test procedures) values
