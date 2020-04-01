@@ -2,14 +2,14 @@
 title: Vehicle Excise and Registration Act 1994, Sch. 1 para. 1GF
 heading:
 status: In force
-extent:
-version: 2015-11-18
-source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GF/2015-11-18
+extent: E+W+S+N.I.
+version: 2020-04-01
+source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GF/2020-04-01
 ---
 
 # Sch. 1 para. 1GF
 
-(1) For the purposes of paragraph 1GE(1)(a) and (3)(a) the price of a vehicle is—
+(1) For the purposes of paragraph 1GE(1)(a) ... the price of a vehicle is—
 
 - (a) in a case where the vehicle has a list price, the sum of—
   - (i) that price, and
