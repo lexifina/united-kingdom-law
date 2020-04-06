@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2019-12-02, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2020-04-06, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2019-12-02
+Source: https://www.legislation.gov.uk/uksi/2008/794/2020-04-06
 
 ## Contents
 
@@ -189,8 +189,10 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2019-12-02
 - [Sch. 4, para. 8 Carer premium](schedule/4/paragraph/8.md)
 - [Sch. 4, para. 9 Persons in receipt of concessionary payments](schedule/4/paragraph/9.md)
 - [Sch. 4, para. 10 Persons in receipt of benefit](schedule/4/paragraph/10.md)
+- [Sch. 4, para. 11](schedule/4/paragraph/11.md)
 - [Sch. 4, para. 12](schedule/4/paragraph/12.md)
 - [Sch. 4, para. 13](schedule/4/paragraph/13.md)
+- [Sch. 4, para. 12n1](schedule/4/paragraph/12n1.md)
 - [Sch. 6, para. 1](schedule/6/paragraph/1.md)
 - [Sch. 6, para. 2 Remunerative work](schedule/6/paragraph/2.md)
 - [Sch. 6, para. 3 Previous entitlement to other income-related benefits](schedule/6/paragraph/3.md)
