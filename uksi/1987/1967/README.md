@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2019-12-02, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2020-04-06, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2019-12-02
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2020-04-06
 
 ## Contents
 
@@ -304,6 +304,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2019-12-02
 - [Sch. 1B, para. 28 Persons engaged in training](schedule/1B/paragraph/28.md)
 - [Sch. 1B, para. 14A Parental leave](schedule/1B/paragraph/14A.md)
 - [Sch. 1B, para. 14B Paternity Leave](schedule/1B/paragraph/14B.md)
+- [Sch. 1B, para. 14C Parental Bereavement Leave](schedule/1B/paragraph/14C.md)
 - [Sch. 1B, para. 15A Certain persons who have enrolled on, been accepted for or are undertaking full-time, non-advanced education](schedule/1B/paragraph/15A.md)
 - [Sch. 1B, para. 2A Single persons looking after children placed with them prior to adoption](schedule/1B/paragraph/2A.md)
 - [Sch. 1B, para. 7A Certain persons in receipt of the daily living component of personal independence payment](schedule/1B/paragraph/7A.md)
