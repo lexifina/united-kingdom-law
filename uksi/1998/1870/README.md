@@ -2,9 +2,9 @@
 
 S.I. 1998/1870. Made 1998-07-31.
 
-The files here are the text legislation.gov.uk publishes as in force from 2019-04-06, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2020-04-06, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1998/1870/2019-04-06
+Source: https://www.legislation.gov.uk/uksi/1998/1870/2020-04-06
 
 ## Contents
 
@@ -85,6 +85,8 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2019-04-06
 - [reg. 5DK Deemed defaulted investment payment in respect of a Lehman Brothers investment](regulation/5DK.md)
 - [reg. 5DL Specified amount for the purposes of a defaulted investment subscription in respect of a Lehman Brothers investment](regulation/5DL.md)
 - [reg. 5DM Special application of regulations 5DJ to 5DL in respect of a Keydata investment](regulation/5DM.md)
+- [reg. 5DZ Treatment of ISA where funds transferred under regulation 13A of the Child Trust Funds Regulations (maturity of child trust fund - instructions)](regulation/5DZ.md)
+- [reg. 5DZA Treatment of ISA where funds transferred under regulation 13B(2)(b) of the Child Trust Funds Regulations (maturity of child trust fund - no instructions)](regulation/5DZA.md)
 - [reg. 5E Subscriptions made by account investors issued with certificates by Royal Bank of Scotland Group disregarded for the purposes of regulations 4ZA and 31(3)(c)(ii)](regulation/5E.md)
 - [reg. 8A Qualifying investments for an innovative finance component](regulation/8A.md)
 - [reg. 8ZA Qualifying investments for a Lifetime ISA component](regulation/8ZA.md)
