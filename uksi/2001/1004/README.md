@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2019-07-02, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2020-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2019-07-02
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2020-04-06
 
 ## Contents
 
@@ -16,7 +16,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2019-07-02
 - [reg. 6 Earnings period for earnings to be aggregated where the earnings periods for those earnings otherwise would be of different lengths](regulation/6.md)
 - [reg. 7 Treatment of earnings paid otherwise than at regular intervals](regulation/7.md)
 - [reg. 8 Earnings periods for directors](regulation/8.md)
-- [reg. 9 Earnings period for statutory maternity pay, statutory paternity pay, statutory adoption pay, statutory shared parental pay and statutory sick pay paid by the Board](regulation/9.md)
+- [reg. 9 Earnings period for statutory maternity pay, statutory paternity pay, statutory adoption pay, statutory shared parental pay, statutory sick pay and statutory parental bereavement pay paid by the Board](regulation/9.md)
 - [reg. 10 Earnings limits and thresholds](regulation/10.md)
 - [reg. 11 Prescribed equivalents](regulation/11.md)
 - [reg. 12 Calculation of earnings-related contributions](regulation/12.md)
@@ -165,7 +165,8 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2019-07-02
 - [reg. 22B Amounts to be treated as earnings: Part 7A of ITEPA 2003](regulation/22B.md)
 - [reg. 22C Amounts to be treated as earnings paid to or for the benefit of the earner: Schedule 11 to the Finance (No. 2) Act 2017](regulation/22C.md)
 - [reg. 40A Exception from liability to pay Class 1A contributions in respect of an amount representing an amount on which Class 1 or Class 1A contributions have already been paid pursuant to the Social Security Contributions (Limited Liability Partnership) Regulations 2014](regulation/40A.md)
-- [reg. 40B Exception from liability to pay Class 1A contributions ... in respect of sporting testimonial payments](regulation/40B.md)
+- [reg. 40C Special provisions for reporting, payment and collection of Class 1A contributions relating to termination awards](regulation/40C.md)
+- [reg. 40D Special provisions for reporting, payment and collection of Class 1A contributions relating to sporting testimonials](regulation/40D.md)
 - [reg. 49A Conditions relating to Class 3 contributions: transfers to the Communities’ pension scheme](regulation/49A.md)
 - [reg. 50A Class 3 contributions: tax years 1996-97 to 2001-02](regulation/50A.md)
 - [reg. 50C Class 3 contributions: tax years 2006-07 to 2015-16: unavailability of pension statements 2013-14 to 2016-17](regulation/50C.md)
@@ -243,6 +244,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2019-07-02
 - [Sch. 3, para. 7A Qualifying childcare vouchers for eligible employees who joined a scheme on or after 6th April 2011, or before 6th April 2011 where there has been a break in employment or a 52 week break in receiving vouchers recommencing on or after 6th April 2011](schedule/3/paragraph/7A.md)
 - [Sch. 3, para. 7E Van fuel](schedule/3/paragraph/7E.md)
 - [Sch. 3, para. 8A Amounts exempted from income tax under section 289A of ITEPA 2003](schedule/3/paragraph/8A.md)
+- [Sch. 3, para. 8B Payments exempted from income tax under section 299B of ITEPA 2003](schedule/3/paragraph/8B.md)
 - [Sch. 3, para. 1](schedule/3/part/I/paragraph/1.md)
 - [Sch. 3, para. 2 Interpretation](schedule/3/part/I/paragraph/2.md)
 - [Sch. 3, para. 1 Certain payments in kind to be disregarded](schedule/3/part/II/paragraph/1.md)
@@ -449,6 +451,9 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2019-07-02
 - [Sch. 4A, para. 14 Information about statutory maternity pay](schedule/4A/paragraph/14.md)
 - [Sch. 4A, para. 15 Information about ordinary statutory paternity pay](schedule/4A/paragraph/15.md)
 - [Sch. 4A, para. 18 Information about statutory adoption pay](schedule/4A/paragraph/18.md)
+- [Sch. 4A, para. 19 Information about statutory parental bereavement pay](schedule/4A/paragraph/19.md)
+- [Sch. 4A, para. 12E Information about payments to the employee, etc](schedule/4A/paragraph/12E.md)
+- [Sch. 4A, para. 12F Information about payments to the employee, etc](schedule/4A/paragraph/12F.md)
 - [Sch. 4A, para. 17A Information about statutory shared parental pay](schedule/4A/paragraph/17A.md)
 - [Sch. 4A, para. 17B Information about statutory shared parental pay](schedule/4A/paragraph/17B.md)
 - [Sch. 4A, para. 2A](schedule/4A/paragraph/2A.md)
@@ -459,3 +464,4 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2019-07-02
 - [Sch. 4B, para. 5 Deductions in respect of statutory payments](schedule/4B/paragraph/5.md)
 - [Sch. 4B, para. 7 Regional secondary contributions holiday for new businesses](schedule/4B/paragraph/7.md)
 - [Sch. 4B, para. 4A Deductions in respect of statutory payments](schedule/4B/paragraph/4A.md)
+- [Sch. 4B, para. 5A Deductions in respect of statutory payments](schedule/4B/paragraph/5A.md)
