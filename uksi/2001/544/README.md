@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2020-02-27, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2020-05-01, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2020-02-27
+Source: https://www.legislation.gov.uk/uksi/2001/544/2020-05-01
 
 ## Contents
 
@@ -208,10 +208,6 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2020-02-27
 - [art. 63L Administration pursuant to agreement with authorised person](article/63L.md)
 - [art. 63M Other exclusions](article/63M.md)
 - [art. 63N Dormant account funds](article/63N.md)
-- [art. 63O Specified benchmarks](article/63O.md)
-- [art. 63P Publicly available factual data and subscription services](article/63P.md)
-- [art. 63Q Administration of a specified benchmark by the FCA](article/63Q.md)
-- [art. 63R Schedule](article/63R.md)
 - [art. 63S Administering a benchmark](article/63S.md)
 - [art. 63T Administration of a benchmark by the FCA](article/63T.md)
 - [art. 72A Information society services](article/72A.md)
@@ -341,14 +337,6 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2020-02-27
 - [Sch. 3, para. 2](schedule/3/paragraph/2.md)
 - [Sch. 3, para. 3](schedule/3/paragraph/3.md)
 - [Sch. 3, para. 4](schedule/3/paragraph/4.md)
-- [Sch. 5, para. 1](schedule/5/paragraph/1.md)
-- [Sch. 5, para. 2](schedule/5/paragraph/2.md)
-- [Sch. 5, para. 3](schedule/5/paragraph/3.md)
-- [Sch. 5, para. 4](schedule/5/paragraph/4.md)
-- [Sch. 5, para. 5](schedule/5/paragraph/5.md)
-- [Sch. 5, para. 6](schedule/5/paragraph/6.md)
-- [Sch. 5, para. 7](schedule/5/paragraph/7.md)
-- [Sch. 5, para. 8](schedule/5/paragraph/8.md)
 - [Sch. 6, para. 1](schedule/6/paragraph/1.md)
 - [Sch. 6, para. 2](schedule/6/paragraph/2.md)
 - [Sch. 6, para. 3](schedule/6/paragraph/3.md)
