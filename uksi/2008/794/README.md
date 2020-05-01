@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2020-04-08, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2020-05-01, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2020-04-08
+Source: https://www.legislation.gov.uk/uksi/2008/794/2020-05-01
 
 ## Contents
 
@@ -300,6 +300,7 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2020-04-08
 - [Sch. 8, para. 69](schedule/8/paragraph/69.md)
 - [Sch. 8, para. 70](schedule/8/paragraph/70.md)
 - [Sch. 8, para. 71](schedule/8/paragraph/71.md)
+- [Sch. 8, para. 72](schedule/8/paragraph/72.md)
 - [Sch. 8, para. 15A](schedule/8/paragraph/15A.md)
 - [Sch. 8, para. 1A](schedule/8/paragraph/1A.md)
 - [Sch. 8, para. 29A](schedule/8/paragraph/29A.md)
