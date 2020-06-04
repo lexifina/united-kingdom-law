@@ -18,9 +18,9 @@ source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DL/2012-08-08
 
 (3) Where a defaulted investment payment in respect of a Lehman Brothers investment is made after 8th August 2012, its amount for the purposes of regulation 5DB(b) is the greater of—
 
-- (a) the amount determined by the formula A – B A−Bwhere—
+- (a) the amount determined by the formula A−Bwhere—
   - (i) “A” is the total of the single defaulted investment payment treated as made on 8th August 2012 in respect of the investment by virtue of paragraph (2) and all defaulted investment payments made in respect of it in the period commencing immediately after that day and ending immediately after the defaulted investment payment in question;
   - (ii) “B” is the total of all defaulted investment subscriptions made in respect of the Lehman Brothers investment before the subscription in question; or
-- (b) the amount determined by the formula C – D C−Dwhere—
+- (b) the amount determined by the formula C−Dwhere—
   - (i) “C” is the value of the investment at the opening of trading on the London Stock Exchange on 15th September 2008;
   - (ii) “D” is the total of all defaulted investment subscriptions made in respect of the Lehman Brothers investment before the subscription in question.
