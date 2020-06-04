@@ -2,9 +2,9 @@
 
 S.I. 1998/1870. Made 1998-07-31.
 
-The files here are the text legislation.gov.uk publishes as in force from 2020-04-06, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2020-06-04, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1998/1870/2020-04-06
+Source: https://www.legislation.gov.uk/uksi/1998/1870/2020-06-04
 
 ## Contents
 
@@ -108,3 +108,4 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2020-04-06
 - [Sch. paragraph, 16 Appeals](schedule/paragraph/16.md)
 - [Sch. paragraph, 17 Information to be given by account manager to account investor](schedule/paragraph/17.md)
 - [Sch. paragraph, 18 Extensions](schedule/paragraph/18.md)
+- [Sch. paragraph, 5A](schedule/paragraph/5A.md)
