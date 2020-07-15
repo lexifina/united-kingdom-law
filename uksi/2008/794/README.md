@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2020-05-01, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2020-07-15, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2020-05-01
+Source: https://www.legislation.gov.uk/uksi/2008/794/2020-07-15
 
 ## Contents
 
@@ -127,7 +127,7 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2020-05-01
 - [reg. 134 Calculation of covenant income where no grant income or no contribution is assessed](regulation/134.md)
 - [reg. 135 Relationships with amounts to be disregarded under Schedule 8](regulation/135.md)
 - [reg. 136 Other amounts to be disregarded](regulation/136.md)
-- [reg. 137 Treatment of student loans and postgraduate master’s degree loans](regulation/137.md)
+- [reg. 137 Treatment of student loans and postgraduate ... loans](regulation/137.md)
 - [reg. 138 Treatment of payments from access funds](regulation/138.md)
 - [reg. 139 Treatment of fee loans](regulation/139.md)
 - [reg. 140 Disregard of contribution](regulation/140.md)
