@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2020-04-08, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2020-07-15, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2020-04-08
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2020-07-15
 
 ## Contents
 
@@ -81,7 +81,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2020-04-08
 - [reg. 4ZA Prescribed categories of person](regulation/4ZA.md)
 - [reg. 51A Diminishing notional capital rule](regulation/51A.md)
 - [reg. 55A Disregard of payments treated as not relevant income](regulation/55A.md)
-- [reg. 66A Treatment of student loans and postgraduate master’s degree loans](regulation/66A.md)
+- [reg. 66A Treatment of student loans and postgraduate ... loans](regulation/66A.md)
 - [reg. 66B Treatment of payments from access funds](regulation/66B.md)
 - [reg. 66C Treatment of fee loans](regulation/66C.md)
 - [reg. 66D Treatment of special support loans](regulation/66D.md)
