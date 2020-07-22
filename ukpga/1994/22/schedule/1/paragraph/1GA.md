@@ -3,8 +3,8 @@ title: Vehicle Excise and Registration Act 1994, Sch. 1 para. 1GA
 heading:
 status: In force
 extent: E+W+S+N.I.
-version: 2020-04-01
-source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GA/2020-04-01
+version: 2020-07-22
+source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GA/2020-07-22
 ---
 
 # Sch. 1 para. 1GA
@@ -16,7 +16,11 @@ source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GA/20
   - (i) identifies the vehicle as having been approved as a light passenger vehicle, and
   - (ii) specifies a CO2 emissions figure in terms of grams per kilometre driven.
 
+(1A) But this Part of this Schedule does not apply to a motor caravan which is first registered, under this Act or under the law of a country or territory outside the United Kingdom, on or after 12 March 2020.
+
 (2) In sub-paragraph (1)(b)(i) a “light passenger vehicle” means a vehicle within Category M1 of Annex II to Directive 2007/46/EC (vehicle designed and constructed primarily for the carriage of passengers and comprising no more than 8 seats in addition to the driver’s seat).
+
+(2A) For the purposes of sub-paragraph (1A) a vehicle is a “motor caravan” if the certificate mentioned in sub-paragraph (1)(b) identifies the vehicle as a motor caravan within the meaning of Annex II to Directive 2007/46/EC.
 
 (3) The following provisions of Part 1A of this Schedule apply for the purposes of this Part of this Schedule as they apply for the purposes of that Part—
 
