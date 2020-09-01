@@ -3,8 +3,8 @@ title: Vehicle Excise and Registration Act 1994, Sch. 1 para. 1GA
 heading:
 status: In force
 extent: E+W+S+N.I.
-version: 2020-07-22
-source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GA/2020-07-22
+version: 2020-09-01
+source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GA/2020-09-01
 ---
 
 # Sch. 1 para. 1GA
@@ -18,9 +18,15 @@ source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GA/20
 
 (1A) But this Part of this Schedule does not apply to a motor caravan which is first registered, under this Act or under the law of a country or territory outside the United Kingdom, on or after 12 March 2020.
 
-(2) In sub-paragraph (1)(b)(i) a “light passenger vehicle” means a vehicle within Category M1 of Annex II to Directive 2007/46/EC (vehicle designed and constructed primarily for the carriage of passengers and comprising no more than 8 seats in addition to the driver’s seat).
+(2) In sub-paragraph (1)(b)(i) a “light passenger vehicle” means—
 
-(2A) For the purposes of sub-paragraph (1A) a vehicle is a “motor caravan” if the certificate mentioned in sub-paragraph (1)(b) identifies the vehicle as a motor caravan within the meaning of Annex II to Directive 2007/46/EC.
+- (a) a vehicle within Category M1 of Annex II to Directive 2007/46/EC (vehicle designed and constructed primarily for the carriage of passengers and comprising no more than 8 seats in addition to the driver’s seat), or
+- (b) a vehicle within Category M1 of Article 4 of Regulation (EU) 2018/858 of the European Parliament and of the Council of 30 May 2018 on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles (vehicle designed and constructed primarily for the carriage of passengers and comprising no more than 8 seats in addition to the driver’s seat).
+
+(2A) For the purposes of sub-paragraph (1A) a vehicle is a “motor caravan” if the certificate mentioned in sub-paragraph (1)(b) identifies the vehicle as a motor caravan within the meaning of—
+
+- (a) Annex II to Directive 2007/46/EC, or
+- (b) Part A of Annex I to Regulation (EU) 2018/858 of the European Parliament and of the Council of 30 May 2018 on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.
 
 (3) The following provisions of Part 1A of this Schedule apply for the purposes of this Part of this Schedule as they apply for the purposes of that Part—
 
@@ -29,7 +35,10 @@ source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GA/20
 - (c) paragraphs 1C and 1D (the reduced rate and the standard rate);
 - (d) paragraph 1G(2) (meaning of “UK approval certificate”).
 
-(4) References in this Part of this Schedule to an “EU certificate of conformity” are to a certificate of conformity within the meaning of Directive 2007/46/EC.
+(4) References in this Part of this Schedule to an “EU certificate of conformity” are to a certificate of conformity within the meaning of—
+
+- (a) Directive 2007/46/EC, or
+- (b) Regulation (EU) 2018/858 of the European Parliament and of the Council of 30 May 2018 on the approval and market surveillance of motor vehicles and their trailers, and of systems, components and separate technical units intended for such vehicles.
 
 (5) Sub-paragraphs (3) and (4) of paragraph 1A of this Schedule (meaning of “the applicable CO2 emissions figure”) apply for the purposes of this Part of this Schedule as they apply for the purposes of Part 1A of this Schedule, but—
 
