@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2020-08-24, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2020-11-09, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2020-08-24
+Source: https://www.legislation.gov.uk/uksi/2008/794/2020-11-09
 
 ## Contents
 
@@ -301,6 +301,7 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2020-08-24
 - [Sch. 8, para. 70](schedule/8/paragraph/70.md)
 - [Sch. 8, para. 71](schedule/8/paragraph/71.md)
 - [Sch. 8, para. 72](schedule/8/paragraph/72.md)
+- [Sch. 8, para. 73](schedule/8/paragraph/73.md)
 - [Sch. 8, para. 15A](schedule/8/paragraph/15A.md)
 - [Sch. 8, para. 1A](schedule/8/paragraph/1A.md)
 - [Sch. 8, para. 29A](schedule/8/paragraph/29A.md)
@@ -369,6 +370,8 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2020-08-24
 - [Sch. 9, para. 61](schedule/9/paragraph/61.md)
 - [Sch. 9, para. 63](schedule/9/paragraph/63.md)
 - [Sch. 9, para. 64](schedule/9/paragraph/64.md)
+- [Sch. 9, para. 65](schedule/9/paragraph/65.md)
+- [Sch. 9, para. 66](schedule/9/paragraph/66.md)
 - [Sch. 9, para. 1A](schedule/9/paragraph/1A.md)
 - [Sch. 9, para. 23A](schedule/9/paragraph/23A.md)
 - [Sch. 9, para. 32A](schedule/9/paragraph/32A.md)
