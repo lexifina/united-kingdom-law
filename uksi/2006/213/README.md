@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2020-08-24, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2020-11-09, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2020-08-24
+Source: https://www.legislation.gov.uk/uksi/2006/213/2020-11-09
 
 ## Contents
 
@@ -312,6 +312,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2020-08-24
 - [Sch. 5, para. 69](schedule/5/paragraph/69.md)
 - [Sch. 5, para. 70](schedule/5/paragraph/70.md)
 - [Sch. 5, para. 71](schedule/5/paragraph/71.md)
+- [Sch. 5, para. 72](schedule/5/paragraph/72.md)
 - [Sch. 5, para. 27A](schedule/5/paragraph/27A.md)
 - [Sch. 5, para. 28A](schedule/5/paragraph/28A.md)
 - [Sch. 5, para. 2A](schedule/5/paragraph/2A.md)
@@ -385,6 +386,8 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2020-08-24
 - [Sch. 6, para. 64](schedule/6/paragraph/64.md)
 - [Sch. 6, para. 65](schedule/6/paragraph/65.md)
 - [Sch. 6, para. 66](schedule/6/paragraph/66.md)
+- [Sch. 6, para. 67](schedule/6/paragraph/67.md)
+- [Sch. 6, para. 68](schedule/6/paragraph/68.md)
 - [Sch. 6, para. 14A](schedule/6/paragraph/14A.md)
 - [Sch. 6, para. 19A](schedule/6/paragraph/19A.md)
 - [Sch. 6, para. 20A](schedule/6/paragraph/20A.md)
