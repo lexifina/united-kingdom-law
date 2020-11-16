@@ -2,9 +2,9 @@
 
 S.I. 2013/376. Made 2013-02-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2020-11-09, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2020-11-16, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/376/2020-11-09
+Source: https://www.legislation.gov.uk/uksi/2013/376/2020-11-16
 
 ## Contents
 
@@ -68,7 +68,7 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2020-11-09
 - [reg. 58 Permitted expenses](regulation/58.md)
 - [reg. 59 Flat rate deductions for mileage and use of home and adjustment for personal use of business premises](regulation/59.md)
 - [reg. 60 Notional earned income](regulation/60.md)
-- [reg. 61 Information for calculating earned income - real time information etc](regulation/61.md)
+- [reg. 61 Information for calculating earned income – real time information etc.](regulation/61.md)
 - [reg. 62 Minimum income floor](regulation/62.md)
 - [reg. 63 Start-up period](regulation/63.md)
 - [reg. 64 Meaning of “gainful self-employment”](regulation/64.md)
