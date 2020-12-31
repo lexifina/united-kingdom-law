@@ -2,9 +2,9 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2020-12-17, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2020-12-31, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/1994/22/2020-12-17
+Source: https://www.legislation.gov.uk/ukpga/1994/22/2020-12-31
 
 ## Contents
 
@@ -46,6 +46,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2020-12-17
     - [s. 22 Registration regulations.](section/22.md)
     - [s. 22ZA ... Licences for vehicles for disabled persons: information](section/22ZA.md)
     - [s. 22A Vehicle identity checks](section/22A.md)
+    - [s. 22B Registration of vehicles: certificates of conformity etc.](section/22B.md)
   - Registration marks
     - [s. 23 Registration marks.](section/23.md)
     - [s. 24 Assignment of registration marks by motor dealers.](section/24.md)
