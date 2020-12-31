@@ -2,9 +2,9 @@
 
 S.I. 1976/409. Made 1976-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2020-12-03, one file per provision. Earlier versions, from 1976-03-15, are in the history before it: `git log -- uksi/1976/409` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2020-12-31, one file per provision. Earlier versions, from 1976-03-15, are in the history before it: `git log -- uksi/1976/409` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1976/409/2020-12-03
+Source: https://www.legislation.gov.uk/uksi/1976/409/2020-12-31
 
 ## Contents
 
@@ -24,5 +24,5 @@ Source: https://www.legislation.gov.uk/uksi/1976/409/2020-12-03
 - [reg. 11A Men aged 65 before 28th October 1994](regulation/11A.md)
 - [reg. 2A Disapplication of section 1(1A) of the Administration Act](regulation/2A.md)
 - [reg. 9A Persons residing in Great Britain to whom a relevant EU Regulation applies](regulation/9A.md)
-- [reg. 9B Persons residing in an EEA state other than the United Kingdom or in Switzerland to whom a relevant EU Regulation applies](regulation/9B.md)
+- [reg. 9B Persons residing in an EEA state ... or in Switzerland to whom a relevant EU Regulation applies](regulation/9B.md)
 - [reg. 9C Refugees](regulation/9C.md)
