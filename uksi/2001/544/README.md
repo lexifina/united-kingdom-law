@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2020-12-31, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2021-01-28, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2020-12-31
+Source: https://www.legislation.gov.uk/uksi/2001/544/2021-01-28
 
 ## Contents
 
@@ -189,6 +189,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2020-12-31
 - [art. 60Q Exempt agreements: exemptions relating to the nature of the hirer](article/60Q.md)
 - [art. 60R Other exclusions](article/60R.md)
 - [art. 60S Meaning of consumer etc.](article/60S.md)
+- [art. 60ZA Local authorities](article/60ZA.md)
 - [art. 61A Mortgage contracts which are not regulated mortgage contracts](article/61A.md)
 - [art. 63A Other exclusions](article/63A.md)
 - [art. 63B Entering into and administering regulated home reversion plans](article/63B.md)
