@@ -2,9 +2,9 @@
 
 S.I. 2012/2885. Made 2012-11-16.
 
-The files here are the text legislation.gov.uk publishes as in force from 2020-12-31, one file per provision. Earlier versions, from 2012-11-16, are in the history before it: `git log -- uksi/2012/2885` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2021-02-11, one file per provision. Earlier versions, from 2012-11-16, are in the history before it: `git log -- uksi/2012/2885` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2012/2885/2020-12-31
+Source: https://www.legislation.gov.uk/uksi/2012/2885/2021-02-11
 
 ## Contents
 
@@ -119,6 +119,7 @@ Source: https://www.legislation.gov.uk/uksi/2012/2885/2020-12-31
 - [Sch. 5, para. 22](schedule/5/paragraph/22.md)
 - [Sch. 5, para. 23](schedule/5/paragraph/23.md)
 - [Sch. 5, para. 24](schedule/5/paragraph/24.md)
+- [Sch. 5, para. 25](schedule/5/paragraph/25.md)
 - [Sch. 6, para. 1](schedule/6/paragraph/1.md)
 - [Sch. 6, para. 2](schedule/6/paragraph/2.md)
 - [Sch. 6, para. 3](schedule/6/paragraph/3.md)
@@ -157,6 +158,9 @@ Source: https://www.legislation.gov.uk/uksi/2012/2885/2020-12-31
 - [Sch. 6, para. 29A](schedule/6/paragraph/29A.md)
 - [Sch. 6, para. 29B](schedule/6/paragraph/29B.md)
 - [Sch. 6, para. 29C](schedule/6/paragraph/29C.md)
+- [Sch. 6, para. 29D](schedule/6/paragraph/29D.md)
+- [Sch. 6, para. 29E](schedule/6/paragraph/29E.md)
+- [Sch. 6, para. 29F](schedule/6/paragraph/29F.md)
 - [Sch. 6, para. 29ZA](schedule/6/paragraph/29ZA.md)
 - [Sch. 7, para. 1 Procedure by which a person may apply for a reduction under an authority’s scheme](schedule/7/paragraph/1.md)
 - [Sch. 7, para. 2](schedule/7/paragraph/2.md)
