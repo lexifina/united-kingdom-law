@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2021-01-21, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2021-04-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2021-01-21
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2021-04-01
 
 ## Contents
 
@@ -131,6 +131,9 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2021-01-21
     - [s. 73CA Sections 71A to 73: first-time buyers](section/73CA.md)
     - [s. 74 Exercise of collective rights by tenants of flats](section/74.md)
     - [s. 75 Crofting community right to buy](section/75.md)
+  - Increased rates for non-resident transactions
+    - [s. 75ZA Increased rates for non-resident transactions](section/75ZA.md)
+  - Anti-avoidance
     - [s. 75A Anti-avoidance](section/75A.md)
     - [s. 75B Anti-avoidance: incidental transactions](section/75B.md)
     - [s. 75C Anti-avoidance: supplemental](section/75C.md)
@@ -766,6 +769,35 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2021-01-21
     - [Sch. 9 para. 14n3](schedule/9/paragraph/14n3.md)
   - No relief for first-time buyers for staircasing transactions etc
     - [Sch. 9 para. 6n1](schedule/9/paragraph/6n1.md)
+- SCHEDULE 9A Increased rates for non-resident transactions
+  - PART 1 Introduction
+    - [Sch. 9A para. 1](schedule/9A/paragraph/1.md)
+  - PART 2 Meaning of “non-resident transaction”
+    - [Sch. 9A para. 2 Meaning of “non-resident transaction”](schedule/9A/paragraph/2.md)
+  - PART 3 “Non-resident” in relation to a chargeable transaction: individuals
+    - [Sch. 9A para. 3 Whether individual “non-resident” in relation to a chargeable transaction](schedule/9A/paragraph/3.md)
+    - [Sch. 9A para. 4 Whether individual “UK resident” in relation to a chargeable transaction: basic rule](schedule/9A/paragraph/4.md)
+    - [Sch. 9A para. 5 Whether individual “UK resident” in relation to a chargeable transaction: special cases](schedule/9A/paragraph/5.md)
+    - [Sch. 9A para. 6 Crown employment](schedule/9A/paragraph/6.md)
+  - PART 4 “Non-resident” in relation to a chargeable transaction: companies
+    - [Sch. 9A para. 7 Whether company is “non-resident” in relation to a chargeable transaction](schedule/9A/paragraph/7.md)
+    - [Sch. 9A para. 8 Meaning of “close company”](schedule/9A/paragraph/8.md)
+    - [Sch. 9A para. 9 Non-UK control](schedule/9A/paragraph/9.md)
+    - [Sch. 9A para. 10 Non-UK control: attribution of rights and powers](schedule/9A/paragraph/10.md)
+    - [Sch. 9A para. 11 Excluded companies](schedule/9A/paragraph/11.md)
+  - PART 5 Special rules for particular purchasers and transactions
+    - [Sch. 9A para. 12 Spouses and civil partners of UK residents](schedule/9A/paragraph/12.md)
+    - [Sch. 9A para. 13 Bare trust acquiring new lease](schedule/9A/paragraph/13.md)
+    - [Sch. 9A para. 14 Purchase by settlement if beneficiary entitled to occupy, or to income from, dwelling](schedule/9A/paragraph/14.md)
+    - [Sch. 9A para. 15 Co-ownership authorised contractual schemes](schedule/9A/paragraph/15.md)
+    - [Sch. 9A para. 16 Alternative property finance](schedule/9A/paragraph/16.md)
+    - [Sch. 9A para. 17 Completion of contract previously substantially performed](schedule/9A/paragraph/17.md)
+  - PART 6 Supplementary provision
+    - [Sch. 9A para. 18 Completion of land transaction return](schedule/9A/paragraph/18.md)
+    - [Sch. 9A para. 19 Amendment of return where individual becomes UK resident after return delivered](schedule/9A/paragraph/19.md)
+    - [Sch. 9A para. 20 What counts as a dwelling](schedule/9A/paragraph/20.md)
+    - [Sch. 9A para. 21 Interpretation](schedule/9A/paragraph/21.md)
+    - [Sch. 9A para. 22 Power to modify this Schedule](schedule/9A/paragraph/22.md)
 - SCHEDULE 10 Stamp duty land tax: returns, enquiries, assessments and appeals
   - Part 1 Land transaction returns
     - Contents of return
