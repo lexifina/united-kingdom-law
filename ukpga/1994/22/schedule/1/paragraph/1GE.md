@@ -3,8 +3,8 @@ title: Vehicle Excise and Registration Act 1994, Sch. 1 para. 1GE
 heading:
 status: In force
 extent: E+W+S+N.I.
-version: 2020-04-01
-source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GE/2020-04-01
+version: 2021-04-01
+source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GE/2021-04-01
 ---
 
 # Sch. 1 para. 1GE
@@ -17,8 +17,8 @@ source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GE/20
 
 (2) The annual rate of vehicle excise duty applicable to the vehicle is—
 
-- (a) £465, if the vehicle qualifies for the reduced rate, or
-- (b) £475, if the vehicle is liable to the standard rate.
+- (a) £480, if the vehicle qualifies for the reduced rate, or
+- (b) £490, if the vehicle is liable to the standard rate.
 
 (3) ................................
 
