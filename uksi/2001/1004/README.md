@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2020-09-29, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2021-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2020-09-29
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2021-04-06
 
 ## Contents
 
@@ -402,6 +402,14 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2020-09-29
 - [Sch. 4, para. 29J Withdrawal of transfer notices](schedule/4/paragraph/29J.md)
 - [Sch. 4, para. 29K Application of Part 6 of the Taxes Management Act 1970](schedule/4/paragraph/29K.md)
 - [Sch. 4, para. 29L Repayment of surplus amounts](schedule/4/paragraph/29L.md)
+- [Sch. 4, para. 29LA Recovery from relevant persons](schedule/4/paragraph/29LA.md)
+- [Sch. 4, para. 29LB Recovery of deemed employer NICs debt](schedule/4/paragraph/29LB.md)
+- [Sch. 4, para. 29LC The relevant period](schedule/4/paragraph/29LC.md)
+- [Sch. 4, para. 29LD Contents of recovery notice](schedule/4/paragraph/29LD.md)
+- [Sch. 4, para. 29LE Payment of deemed employer NICs debt and interest](schedule/4/paragraph/29LE.md)
+- [Sch. 4, para. 29LF Appeals](schedule/4/paragraph/29LF.md)
+- [Sch. 4, para. 29LG Withdrawal of recovery notices](schedule/4/paragraph/29LG.md)
+- [Sch. 4, para. 29LH Application of Part 6 of TMA](schedule/4/paragraph/29LH.md)
 - [Sch. 4, para. 29M Interpretation](schedule/4/paragraph/29M.md)
 - [Sch. 4, para. 29N Requirement for security](schedule/4/paragraph/29N.md)
 - [Sch. 4, para. 29O Employers](schedule/4/paragraph/29O.md)
