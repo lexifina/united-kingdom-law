@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2021-04-01, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2021-06-10, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2021-04-01
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2021-06-10
 
 ## Contents
 
@@ -105,6 +105,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2021-04-01
     - [s. 58D Transfers involving multiple dwellings](section/58D.md)
     - [s. 60 Compulsory purchase facilitating development](section/60.md)
     - [s. 61 Compliance with planning obligations](section/61.md)
+    - [s. 61A Relief for freeport tax sites](section/61A.md)
     - [s. 62 Group relief and reconstruction or acquisition relief](section/62.md)
     - [s. 63 Demutualisation of insurance company](section/63.md)
     - [s. 64 Demutualisation of building society](section/64.md)
@@ -499,6 +500,8 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2021-04-01
     - [Sch. 4A para. 5En1](schedule/4A/paragraph/5En1.md)
   - Farmhouses
     - [Sch. 4A para. 5F](schedule/4A/paragraph/5F.md)
+  - Qualifying housing co-operatives
+    - [Sch. 4A para. 5FA](schedule/4A/paragraph/5FA.md)
   - Withdrawal of relief
     - [Sch. 4A para. 5G](schedule/4A/paragraph/5G.md)
     - [Sch. 4A para. 5H](schedule/4A/paragraph/5H.md)
@@ -507,6 +510,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2021-04-01
     - [Sch. 4A para. 5J](schedule/4A/paragraph/5J.md)
     - [Sch. 4A para. 5JA](schedule/4A/paragraph/5JA.md)
     - [Sch. 4A para. 5K](schedule/4A/paragraph/5K.md)
+    - [Sch. 4A para. 5L](schedule/4A/paragraph/5L.md)
   - Partnerships: application of paragraph 2 to certain transactions
     - [Sch. 4A para. 6](schedule/4A/paragraph/6.md)
   - Modifications for cases involving alternative finance arrangements
@@ -520,6 +524,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2021-04-01
     - [Sch. 4A para. 6F](schedule/4A/paragraph/6F.md)
     - [Sch. 4A para. 6G](schedule/4A/paragraph/6G.md)
     - [Sch. 4A para. 6H](schedule/4A/paragraph/6H.md)
+    - [Sch. 4A para. 6I](schedule/4A/paragraph/6I.md)
   - Meaning of “dwelling”
     - [Sch. 4A para. 7](schedule/4A/paragraph/7.md)
     - [Sch. 4A para. 8](schedule/4A/paragraph/8.md)
@@ -632,6 +637,25 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2021-04-01
     - [Sch. 6B para. 6](schedule/6B/paragraph/6.md)
   - What counts as a dwelling
     - [Sch. 6B para. 7](schedule/6B/paragraph/7.md)
+- SCHEDULE 6C Stamp duty land tax: relief for freeport tax sites
+  - PART 1 Qualifying freeport land
+    - [Sch. 6C para. 1 Transaction land](schedule/6C/paragraph/1.md)
+    - [Sch. 6C para. 2 Qualifying freeport land](schedule/6C/paragraph/2.md)
+    - [Sch. 6C para. 3 Use of land in a qualifying manner](schedule/6C/paragraph/3.md)
+    - [Sch. 6C para. 4 Connected persons](schedule/6C/paragraph/4.md)
+  - PART 2 The relief
+    - [Sch. 6C para. 5 Exemption](schedule/6C/paragraph/5.md)
+    - [Sch. 6C para. 6 Other relief](schedule/6C/paragraph/6.md)
+    - [Sch. 6C para. 7 Attributing chargeable consideration to land](schedule/6C/paragraph/7.md)
+  - PART 3 Withdrawal of relief
+    - [Sch. 6C para. 8 Withdrawal of relief](schedule/6C/paragraph/8.md)
+    - [Sch. 6C para. 9 The control period](schedule/6C/paragraph/9.md)
+    - [Sch. 6C para. 10 Disposal of interest in part of qualifying freeport land during control period](schedule/6C/paragraph/10.md)
+  - PART 4 Alternative finance arrangements
+    - [Sch. 6C para. 11 Cases involving alternative finance arrangements](schedule/6C/paragraph/11.md)
+  - PART 5 Power to change when relief is available
+    - [Sch. 6C para. 12 Power to change the cases in which relief is available](schedule/6C/paragraph/12.md)
+    - [Sch. 6C para. 13 Approval of regulations](schedule/6C/paragraph/13.md)
 - SCHEDULE 7 Stamp duty land tax: group relief and reconstruction and acquisition reliefs
   - Part 1 Group relief
     - Group relief
