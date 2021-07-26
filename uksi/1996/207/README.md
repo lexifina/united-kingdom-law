@@ -2,9 +2,9 @@
 
 S.I. 1996/207. Made 1996-02-01.
 
-The files here are the text legislation.gov.uk publishes as in force from 2021-05-12, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2021-07-26, one file per provision. Earlier versions, from 1996-02-01, are in the history before it: `git log -- uksi/1996/207` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1996/207/2021-05-12
+Source: https://www.legislation.gov.uk/uksi/1996/207/2021-07-26
 
 ## Contents
 
@@ -351,6 +351,7 @@ Source: https://www.legislation.gov.uk/uksi/1996/207/2021-05-12
 - [Sch. 7, para. 79](schedule/7/paragraph/79.md)
 - [Sch. 7, para. 80](schedule/7/paragraph/80.md)
 - [Sch. 7, para. 81](schedule/7/paragraph/81.md)
+- [Sch. 7, para. 82](schedule/7/paragraph/82.md)
 - [Sch. 7, para. 12A](schedule/7/paragraph/12A.md)
 - [Sch. 7, para. 26A](schedule/7/paragraph/26A.md)
 - [Sch. 7, para. 28A](schedule/7/paragraph/28A.md)
