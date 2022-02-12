@@ -2,9 +2,9 @@
 
 S.I. 2012/2885. Made 2012-11-16.
 
-The files here are the text legislation.gov.uk publishes as in force from 2022-02-11, one file per provision. Earlier versions, from 2012-11-16, are in the history before it: `git log -- uksi/2012/2885` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2022-02-12, one file per provision. Earlier versions, from 2012-11-16, are in the history before it: `git log -- uksi/2012/2885` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2012/2885/2022-02-11
+Source: https://www.legislation.gov.uk/uksi/2012/2885/2022-02-12
 
 ## Contents
 
@@ -23,6 +23,7 @@ Source: https://www.legislation.gov.uk/uksi/2012/2885/2022-02-11
 - [reg. 13 Persons subject to immigration control](regulation/13.md)
 - [reg. 14 Provision for pensioners](regulation/14.md)
 - [reg. 15 Provision for all applicants](regulation/15.md)
+- [reg. 16 Provision for all applicants: energy rebate scheme 2022](regulation/16.md)
 - [Sch. 1, para. 1 Classes of persons entitled to a reduction under an authority’s scheme](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2 Class A: pensioners whose income is no greater than the applicable amount](schedule/1/paragraph/2.md)
 - [Sch. 1, para. 3 Class B: pensioners whose income is greater than the applicable amount](schedule/1/paragraph/3.md)
