@@ -2,9 +2,9 @@
 
 S.S.I. 2021/249. Made 2021-06-23.
 
-The files here are the instrument as made. This is the oldest version in this history; later versions follow it.
+The files here are the text legislation.gov.uk publishes as in force from 2022-03-31, one file per provision. Earlier versions, from 2021-06-23, are in the history before it: `git log -- ssi/2021/249` lists them.
 
-Source: https://www.legislation.gov.uk/ssi/2021/249/made
+Source: https://www.legislation.gov.uk/ssi/2021/249/2022-03-31
 
 ## Contents
 
@@ -111,6 +111,8 @@ Source: https://www.legislation.gov.uk/ssi/2021/249/made
 - [reg. 101 Savings provisions](regulation/101.md)
 - [reg. 102 Consequential amendments](regulation/102.md)
 - [reg. 103 Revocations](regulation/103.md)
+- [reg. 34A Changes of circumstances in cases involving an award of universal credit](regulation/34A.md)
+- [reg. 41A Calculation of average weekly income from tax credits](regulation/41A.md)
 - [Sch. 1, para. 1](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2](schedule/1/paragraph/2.md)
 - [Sch. 1, para. 3](schedule/1/paragraph/3.md)
@@ -135,6 +137,8 @@ Source: https://www.legislation.gov.uk/ssi/2021/249/made
 - [Sch. 1, para. 22 Support component](schedule/1/paragraph/22.md)
 - [Sch. 1, para. 23 Amount of work-related activity component](schedule/1/paragraph/23.md)
 - [Sch. 1, para. 24 Amount of support component](schedule/1/paragraph/24.md)
+- [Sch. 1, para. 4A](schedule/1/paragraph/4A.md)
+- [Sch. 1, para. 4B](schedule/1/paragraph/4B.md)
 - [Sch. 2, para. 1](schedule/2/paragraph/1.md)
 - [Sch. 2, para. 2](schedule/2/paragraph/2.md)
 - [Sch. 2, para. 3](schedule/2/paragraph/3.md)
@@ -198,6 +202,7 @@ Source: https://www.legislation.gov.uk/ssi/2021/249/made
 - [Sch. 4, para. 40](schedule/4/paragraph/40.md)
 - [Sch. 4, para. 41](schedule/4/paragraph/41.md)
 - [Sch. 4, para. 42](schedule/4/paragraph/42.md)
+- [Sch. 4, para. 7A](schedule/4/paragraph/7A.md)
 - [Sch. 5, para. 1 The Council Tax (Administration and Enforcement) (Scotland) Regulations 1992](schedule/5/paragraph/1.md)
 - [Sch. 5, para. 2 The Council Tax (Reductions for Disabilities) (Scotland) Regulations 1992](schedule/5/paragraph/2.md)
 - [Sch. 5, para. 3 The Council Tax (Reduction of Liability) (Scotland) Regulations 1994](schedule/5/paragraph/3.md)
