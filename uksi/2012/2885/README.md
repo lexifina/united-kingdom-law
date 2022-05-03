@@ -2,9 +2,9 @@
 
 S.I. 2012/2885. Made 2012-11-16.
 
-The files here are the text legislation.gov.uk publishes as in force from 2022-02-12, one file per provision. Earlier versions, from 2012-11-16, are in the history before it: `git log -- uksi/2012/2885` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2022-05-03, one file per provision. Earlier versions, from 2012-11-16, are in the history before it: `git log -- uksi/2012/2885` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2012/2885/2022-02-12
+Source: https://www.legislation.gov.uk/uksi/2012/2885/2022-05-03
 
 ## Contents
 
