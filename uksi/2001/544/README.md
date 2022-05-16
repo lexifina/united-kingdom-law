@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2021-04-22, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2022-05-16, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2021-04-22
+Source: https://www.legislation.gov.uk/uksi/2001/544/2022-05-16
 
 ## Contents
 
@@ -168,6 +168,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2021-04-22
 - [art. 54B Advice given by reason of providing pensions guidance under Part 20A of the Act](article/54B.md)
 - [art. 58A ... Managers of UCITS and AIFs](article/58A.md)
 - [art. 60A ...Managers of UCITS and AIFs](article/60A.md)
+- [art. 60AA Insolvency practitioners](article/60AA.md)
 - [art. 60B Regulated credit agreements](article/60B.md)
 - [art. 60C Exempt agreements: exemptions relating to the nature of the agreement](article/60C.md)
 - [art. 60D Exempt agreements: exemption relating to the purchase of land for non-residential purposes](article/60D.md)
