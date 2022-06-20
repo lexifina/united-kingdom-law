@@ -2,9 +2,9 @@
 
 S.S.I. 2021/249. Made 2021-06-23.
 
-The files here are the text legislation.gov.uk publishes as in force from 2022-04-01, one file per provision. Earlier versions, from 2021-06-23, are in the history before it: `git log -- ssi/2021/249` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2022-06-20, one file per provision. Earlier versions, from 2021-06-23, are in the history before it: `git log -- ssi/2021/249` lists them.
 
-Source: https://www.legislation.gov.uk/ssi/2021/249/2022-04-01
+Source: https://www.legislation.gov.uk/ssi/2021/249/2022-06-20
 
 ## Contents
 
@@ -139,6 +139,8 @@ Source: https://www.legislation.gov.uk/ssi/2021/249/2022-04-01
 - [Sch. 1, para. 24 Amount of support component](schedule/1/paragraph/24.md)
 - [Sch. 1, para. 4A](schedule/1/paragraph/4A.md)
 - [Sch. 1, para. 4B](schedule/1/paragraph/4B.md)
+- [Sch. 1, para. 4C](schedule/1/paragraph/4C.md)
+- [Sch. 1, para. 4D](schedule/1/paragraph/4D.md)
 - [Sch. 2, para. 1](schedule/2/paragraph/1.md)
 - [Sch. 2, para. 2](schedule/2/paragraph/2.md)
 - [Sch. 2, para. 3](schedule/2/paragraph/3.md)
