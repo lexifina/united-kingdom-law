@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2022-06-06, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2022-07-21, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2022-06-06
+Source: https://www.legislation.gov.uk/uksi/2001/544/2022-07-21
 
 ## Contents
 
@@ -120,7 +120,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2022-06-06
 - [art. 33B Provision of information – contracts of insurance](article/33B.md)
 - [art. 35A Trade repositories](article/35A.md)
 - [art. 35AB Securitisation repositories](article/35AB.md)
-- [art. 35B Providing pensions guidance under Part 20A of the Act](article/35B.md)
+- [art. 35B Providing pensions guidance ...](article/35B.md)
 - [art. 36A Credit broking](article/36A.md)
 - [art. 36B Introducing by individuals in the course of canvassing off trade premises](article/36B.md)
 - [art. 36C Activities for which no fee is paid](article/36C.md)
@@ -143,7 +143,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2022-06-06
 - [art. 39I Activities carried on by certain energy suppliers](article/39I.md)
 - [art. 39J Activities carried on in relation to a relevant agreement in relation to land](article/39J.md)
 - [art. 39K Activities carried on by members of the legal profession etc](article/39K.md)
-- [art. 39KA Activities carried on by reason of providing pensions guidance under Part 20A of the Act](article/39KA.md)
+- [art. 39KA Activities carried on by reason of providing pensions guidance ...](article/39KA.md)
 - [art. 39L Other exclusions](article/39L.md)
 - [art. 39M Meaning of “consumer” etc.](article/39M.md)
 - [art. 42A Depositaries of UK UCITS and AIFs](article/42A.md)
@@ -157,7 +157,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2022-06-06
 - [art. 51ZG Operating a collective investment scheme in relation to a UK UCITS or an AIF](article/51ZG.md)
 - [art. 52A Other exclusions](article/52A.md)
 - [art. 52B Providing basic advice on stakeholder products](article/52B.md)
-- [art. 52C Providing pensions guidance under Part 20A of the Act](article/52C.md)
+- [art. 52C Providing pensions guidance ...](article/52C.md)
 - [art. 53A Advising on regulated mortgage contracts](article/53A.md)
 - [art. 53B Advising on regulated home reversion plans](article/53B.md)
 - [art. 53C Advising on regulated home purchase plans](article/53C.md)
@@ -165,7 +165,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2022-06-06
 - [art. 53DA Advising on regulated credit agreements for the acquisition of land](article/53DA.md)
 - [art. 53E Advising on conversion or transfer of pension benefits](article/53E.md)
 - [art. 54A Advice given in the course of administration by authorised person](article/54A.md)
-- [art. 54B Advice given by reason of providing pensions guidance under Part 20A of the Act](article/54B.md)
+- [art. 54B Advice given by reason of providing pensions guidance ...](article/54B.md)
 - [art. 58A ... Managers of UCITS and AIFs](article/58A.md)
 - [art. 60A ...Managers of UCITS and AIFs](article/60A.md)
 - [art. 60AA Insolvency practitioners](article/60AA.md)
@@ -176,7 +176,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2022-06-06
 - [art. 60F Exempt agreements: exemptions relating to number of repayments to be made](article/60F.md)
 - [art. 60G Exempt agreements: exemptions relating to the total charge for credit](article/60G.md)
 - [art. 60H Exempt agreements: exemptions relating to the nature of the borrower](article/60H.md)
-- [art. 60HA Exempt agreements: provision qualifying articles 60E, 60F and 60H](article/60HA.md)
+- [art. 60HA Exempt agreements: provision qualifying articles 60E and 60F](article/60HA.md)
 - [art. 60I Arranging administration by authorised person](article/60I.md)
 - [art. 60J Administration pursuant to agreement with authorised person](article/60J.md)
 - [art. 60K Other exclusions](article/60K.md)
