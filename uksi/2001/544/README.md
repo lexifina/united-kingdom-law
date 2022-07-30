@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2022-07-29, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2022-07-30, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2022-07-29
+Source: https://www.legislation.gov.uk/uksi/2001/544/2022-07-30
 
 ## Contents
 
@@ -65,7 +65,6 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2022-07-29
 - [art. 57 Managing the underwriting capacity of a Lloyd’s syndicate](article/57.md)
 - [art. 58 Arranging deals in contracts of insurance written at Lloyd’s](article/58.md)
 - [art. 59 Funeral plan contracts](article/59.md)
-- [art. 60 Plans covered by insurance or trust arrangements](article/60.md)
 - [art. 61 Regulated mortgage contracts](article/61.md)
 - [art. 62 Arranging administration by authorised person](article/62.md)
 - [art. 63 Administration pursuant to agreement with authorised person](article/63.md)
