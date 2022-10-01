@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2022-07-01, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2022-10-01, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2022-07-01
+Source: https://www.legislation.gov.uk/uksi/2006/213/2022-10-01
 
 ## Contents
 
@@ -133,7 +133,6 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2022-07-01
 - [reg. 12BA Eligible rent and maximum rent (social sector)](regulation/12BA.md)
 - [reg. 12C Eligible rent and maximum rent](regulation/12C.md)
 - [reg. 12D Eligible rent and maximum rent (LHA)](regulation/12D.md)
-- [reg. 12M Transitional protection – reduction in LHA](regulation/12M.md)
 - [reg. 13C When a maximum rent (LHA) is to be determined](regulation/13C.md)
 - [reg. 13D Determination of a maximum rent (LHA)](regulation/13D.md)
 - [reg. 13E Publication of local housing allowances](regulation/13E.md)
