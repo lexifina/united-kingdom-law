@@ -2,9 +2,9 @@
 
 S.S.I. 2021/249. Made 2021-06-23.
 
-The files here are the text legislation.gov.uk publishes as in force from 2022-10-12, one file per provision. Earlier versions, from 2021-06-23, are in the history before it: `git log -- ssi/2021/249` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2022-11-03, one file per provision. Earlier versions, from 2021-06-23, are in the history before it: `git log -- ssi/2021/249` lists them.
 
-Source: https://www.legislation.gov.uk/ssi/2021/249/2022-10-12
+Source: https://www.legislation.gov.uk/ssi/2021/249/2022-11-03
 
 ## Contents
 
@@ -205,6 +205,7 @@ Source: https://www.legislation.gov.uk/ssi/2021/249/2022-10-12
 - [Sch. 4, para. 41](schedule/4/paragraph/41.md)
 - [Sch. 4, para. 42](schedule/4/paragraph/42.md)
 - [Sch. 4, para. 43](schedule/4/paragraph/43.md)
+- [Sch. 4, para. 44](schedule/4/paragraph/44.md)
 - [Sch. 4, para. 7A](schedule/4/paragraph/7A.md)
 - [Sch. 5, para. 1 The Council Tax (Administration and Enforcement) (Scotland) Regulations 1992](schedule/5/paragraph/1.md)
 - [Sch. 5, para. 2 The Council Tax (Reductions for Disabilities) (Scotland) Regulations 1992](schedule/5/paragraph/2.md)
