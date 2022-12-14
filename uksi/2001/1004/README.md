@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2022-07-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2022-12-14, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2022-07-06
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2022-12-14
 
 ## Contents
 
@@ -157,8 +157,8 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2022-07-06
 - [reg. 114C UKCS oil field licensee certificate](regulation/114C.md)
 - [reg. 114D Interpretation of regulations 114 to 114C](regulation/114D.md)
 - [reg. 148A Conditions of payment of Class 3 contributions: transfers to the Communities’ pension scheme](regulation/148A.md)
-- [reg. 148B Conditions of payment of Class 3 contributions: transfers to the Communities’ pension scheme](regulation/148B.md)
-- [reg. 148C Conditions of payment of Class 3 contributions: transfers to the Communities’ pension scheme](regulation/148C.md)
+- [reg. 148B](regulation/148B.md)
+- [reg. 148C](regulation/148C.md)
 - [reg. 154A](regulation/154A.md)
 - [reg. 155A Decisions taken by officers of the Inland Revenue in respect of contributions which are prescribed for the purposes of section 8(1)(m) of the Transfer Act](regulation/155A.md)
 - [reg. 22A Amounts to be treated as earnings in connection with the use of qualifying vehicles other than cycles](regulation/22A.md)
