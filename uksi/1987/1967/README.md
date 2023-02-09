@@ -2,9 +2,9 @@
 
 S.I. 1987/1967. Made 1987-11-20.
 
-The files here are the text legislation.gov.uk publishes as in force from 2022-12-14, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2023-02-09, one file per provision. Earlier versions, from 1987-11-20, are in the history before it: `git log -- uksi/1987/1967` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1987/1967/2022-12-14
+Source: https://www.legislation.gov.uk/uksi/1987/1967/2023-02-09
 
 ## Contents
 
@@ -288,6 +288,7 @@ Source: https://www.legislation.gov.uk/uksi/1987/1967/2022-12-14
 - [Sch. 10, para. 23A](schedule/10/paragraph/23A.md)
 - [Sch. 10, para. 39A](schedule/10/paragraph/39A.md)
 - [Sch. 10, para. 68A](schedule/10/paragraph/68A.md)
+- [Sch. 10, para. 7A](schedule/10/paragraph/7A.md)
 - [Sch. 1B, para. 1 Lone parents](schedule/1B/paragraph/1.md)
 - [Sch. 1B, para. 2 Single persons looking after foster children](schedule/1B/paragraph/2.md)
 - [Sch. 1B, para. 3 Persons temporarily looking after another person](schedule/1B/paragraph/3.md)
