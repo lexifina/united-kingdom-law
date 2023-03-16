@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2023-01-10, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2023-03-16, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2023-01-10
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2023-03-16
 
 ## Contents
 
@@ -228,6 +228,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2023-01-10
 - [Sch. 3, para. 23 Fees relating to the Disclosure and Barring Service](schedule/3/paragraph/23.md)
 - [Sch. 3, para. 24 Advice relating to proposed employee shareholder agreements](schedule/3/paragraph/24.md)
 - [Sch. 3, para. 25 Payments on which Class 1 or Class 1A contributions have been paid pursuant to the Social Security Contributions (Limited Liability Partnership) Regulations 2014](schedule/3/paragraph/25.md)
+- [Sch. 3, para. 26 Post Office Horizon compensation payments](schedule/3/paragraph/26.md)
 - [Sch. 3, para. 10A Armed forces early departure scheme payments](schedule/3/paragraph/10A.md)
 - [Sch. 3, para. 12B HM Forces’ Council Tax Relief](schedule/3/paragraph/12B.md)
 - [Sch. 3, para. 12C HM Forces’ Continuity of Education Allowance](schedule/3/paragraph/12C.md)
