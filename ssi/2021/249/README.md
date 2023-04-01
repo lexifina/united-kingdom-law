@@ -2,9 +2,9 @@
 
 S.S.I. 2021/249. Made 2021-06-23.
 
-The files here are the text legislation.gov.uk publishes as in force from 2022-11-03, one file per provision. Earlier versions, from 2021-06-23, are in the history before it: `git log -- ssi/2021/249` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2023-04-01, one file per provision. Earlier versions, from 2021-06-23, are in the history before it: `git log -- ssi/2021/249` lists them.
 
-Source: https://www.legislation.gov.uk/ssi/2021/249/2022-11-03
+Source: https://www.legislation.gov.uk/ssi/2021/249/2023-04-01
 
 ## Contents
 
@@ -101,9 +101,7 @@ Source: https://www.legislation.gov.uk/ssi/2021/249/2022-11-03
 - [reg. 91 Second adult rebate](regulation/91.md)
 - [reg. 92 Residents of a dwelling to whom regulation 13(7) does not apply](regulation/92.md)
 - [reg. 93 Review of determination on an application](regulation/93.md)
-- [reg. 94 Request for further review](regulation/94.md)
-- [reg. 95 Panel to conduct further reviews](regulation/95.md)
-- [reg. 96 Conduct of further reviews](regulation/96.md)
+- [reg. 94 Appeal against a determination on an application](regulation/94.md)
 - [reg. 97 Transitional provision: applications](regulation/97.md)
 - [reg. 98 Transitional family premium](regulation/98.md)
 - [reg. 99 Transitional entitlement to the disability premium, etc.](regulation/99.md)
