@@ -2,9 +2,9 @@
 
 S.S.I. 2012/319. Made 2012-11-21.
 
-The files here are the text legislation.gov.uk publishes as in force from 2022-12-14, one file per provision. Earlier versions, from 2012-11-21, are in the history before it: `git log -- ssi/2012/319` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2023-04-01, one file per provision. Earlier versions, from 2012-11-21, are in the history before it: `git log -- ssi/2012/319` lists them.
 
-Source: https://www.legislation.gov.uk/ssi/2012/319/2022-12-14
+Source: https://www.legislation.gov.uk/ssi/2012/319/2023-04-01
 
 ## Contents
 
@@ -83,8 +83,7 @@ Source: https://www.legislation.gov.uk/ssi/2012/319/2022-12-14
 - [reg. 14A Conditions of entitlement to council tax reduction – dwellings in bands E to H](regulation/14A.md)
 - [reg. 19A Non-recovery of council tax arrears caused by official error](regulation/19A.md)
 - [reg. 70A Review of determination on an application](regulation/70A.md)
-- [reg. 70B Request for further review](regulation/70B.md)
-- [reg. 70C Conduct of further reviews](regulation/70C.md)
+- [reg. 70B Appeal against a determination on an application](regulation/70B.md)
 - [Sch. 1, para. 1](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2](schedule/1/paragraph/2.md)
 - [Sch. 1, para. 3](schedule/1/paragraph/3.md)
