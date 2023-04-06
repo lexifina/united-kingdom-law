@@ -2,9 +2,9 @@
 
 S.I. 1998/1870. Made 1998-07-31.
 
-The files here are the text legislation.gov.uk publishes as in force from 2022-03-21, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2023-04-06, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1998/1870/2022-03-21
+Source: https://www.legislation.gov.uk/uksi/1998/1870/2023-04-06
 
 ## Contents
 
@@ -43,6 +43,7 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2022-03-21
 - [reg. 10A Lifetime ISA qualifying individuals who may invest under a Lifetime ISA](regulation/10A.md)
 - [reg. 12A Conditions for application to open an account that is a junior ISA account](regulation/12A.md)
 - [reg. 12B Conditions for application to open an account that is a Lifetime ISA](regulation/12B.md)
+- [reg. 17A Account manager – withdrawal by Board of approval of junior ISA manager](regulation/17A.md)
 - [reg. 21A Further requirements relating to transfers between cash accounts](regulation/21A.md)
 - [reg. 21B Transfers relating to junior ISA accounts](regulation/21B.md)
 - [reg. 21C Repair of invalid junior ISA accounts](regulation/21C.md)
