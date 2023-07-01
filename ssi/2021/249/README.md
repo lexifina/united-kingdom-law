@@ -2,9 +2,9 @@
 
 S.S.I. 2021/249. Made 2021-06-23.
 
-The files here are the text legislation.gov.uk publishes as in force from 2023-06-28, one file per provision. Earlier versions, from 2021-06-23, are in the history before it: `git log -- ssi/2021/249` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2023-07-01, one file per provision. Earlier versions, from 2021-06-23, are in the history before it: `git log -- ssi/2021/249` lists them.
 
-Source: https://www.legislation.gov.uk/ssi/2021/249/2023-06-28
+Source: https://www.legislation.gov.uk/ssi/2021/249/2023-07-01
 
 ## Contents
 
