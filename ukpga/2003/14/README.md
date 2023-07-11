@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2023-03-15, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2023-07-11, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2023-03-15
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2023-07-11
 
 ## Contents
 
@@ -105,7 +105,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2023-03-15
     - [s. 58D Transfers involving multiple dwellings](section/58D.md)
     - [s. 60 Compulsory purchase facilitating development](section/60.md)
     - [s. 61 Compliance with planning obligations](section/61.md)
-    - [s. 61A Relief for freeport tax sites](section/61A.md)
+    - [s. 61A Relief for special tax sites](section/61A.md)
     - [s. 62 Group relief and reconstruction or acquisition relief](section/62.md)
     - [s. 63 Demutualisation of insurance company](section/63.md)
     - [s. 64 Demutualisation of building society](section/64.md)
@@ -637,10 +637,10 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2023-03-15
     - [Sch. 6B para. 6](schedule/6B/paragraph/6.md)
   - What counts as a dwelling
     - [Sch. 6B para. 7](schedule/6B/paragraph/7.md)
-- SCHEDULE 6C Stamp duty land tax: relief for freeport tax sites
-  - PART 1 Qualifying freeport land
+- SCHEDULE 6C Stamp duty land tax: relief for special tax sites
+  - PART 1 qualifying land
     - [Sch. 6C para. 1 Transaction land](schedule/6C/paragraph/1.md)
-    - [Sch. 6C para. 2 Qualifying freeport land](schedule/6C/paragraph/2.md)
+    - [Sch. 6C para. 2 Qualifying land](schedule/6C/paragraph/2.md)
     - [Sch. 6C para. 3 Use of land in a qualifying manner](schedule/6C/paragraph/3.md)
     - [Sch. 6C para. 4 Connected persons](schedule/6C/paragraph/4.md)
   - PART 2 The relief
@@ -650,7 +650,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2023-03-15
   - PART 3 Withdrawal of relief
     - [Sch. 6C para. 8 Withdrawal of relief](schedule/6C/paragraph/8.md)
     - [Sch. 6C para. 9 The control period](schedule/6C/paragraph/9.md)
-    - [Sch. 6C para. 10 Disposal of interest in part of qualifying freeport land during control period](schedule/6C/paragraph/10.md)
+    - [Sch. 6C para. 10 Disposal of interest in part of qualifying land during control period](schedule/6C/paragraph/10.md)
   - PART 4 Alternative finance arrangements
     - [Sch. 6C para. 11 Cases involving alternative finance arrangements](schedule/6C/paragraph/11.md)
   - PART 5 Power to change when relief is available
