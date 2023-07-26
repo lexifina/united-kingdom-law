@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2023-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2023-07-26, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2023-04-06
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2023-07-26
 
 ## Contents
 
@@ -177,7 +177,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2023-04-06
 - [reg. 63A Collection of unpaid Class 2 contributions through PAYE code](regulation/63A.md)
 - [reg. 65A Amount of Class 3 contributions payable by virtue of regulation 50A](regulation/65A.md)
 - [reg. 65B Amount of Class 3 contributions payable after issue of a full gender recognition certificate](regulation/65B.md)
-- [reg. 65BA Voluntary Class 2 and Class 3 contributions: tax year 2016-17 extension of time for payment and tax years 2016-17 to 2021-22 computation of amount](regulation/65BA.md)
+- [reg. 65BA Voluntary Class 2 and Class 3 contributions: tax years 2016-17 and 2017-18 extension of time for payment and tax years 2016-17 to 2022-23 computation of amount](regulation/65BA.md)
 - [reg. 67A Penalty for failure to make payments on time: Class 1 contributions](regulation/67A.md)
 - [reg. 67B Penalty for failure to make payments on time: Class 1A and Class 1B contributions](regulation/67B.md)
 - [reg. 83A Requirement to give security or further security for amounts of Class 1A contributions](regulation/83A.md)
