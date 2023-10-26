@@ -2,9 +2,9 @@
 
 S.S.I. 2012/319. Made 2012-11-21.
 
-The files here are the text legislation.gov.uk publishes as in force from 2023-05-17, one file per provision. Earlier versions, from 2012-11-21, are in the history before it: `git log -- ssi/2012/319` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2023-10-26, one file per provision. Earlier versions, from 2012-11-21, are in the history before it: `git log -- ssi/2012/319` lists them.
 
-Source: https://www.legislation.gov.uk/ssi/2012/319/2023-05-17
+Source: https://www.legislation.gov.uk/ssi/2012/319/2023-10-26
 
 ## Contents
 
