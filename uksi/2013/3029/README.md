@@ -2,9 +2,9 @@
 
 wsi/2013/3029. Made 2013-11-27.
 
-The files here are the text legislation.gov.uk publishes as in force from 2023-01-20, one file per provision. Earlier versions, from 2013-11-27, are in the history before it: `git log -- uksi/2013/3029` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2023-11-06, one file per provision. Earlier versions, from 2013-11-27, are in the history before it: `git log -- uksi/2013/3029` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/3029/2023-01-20
+Source: https://www.legislation.gov.uk/uksi/2013/3029/2023-11-06
 
 ## Contents
 
