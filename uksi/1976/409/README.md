@@ -2,9 +2,9 @@
 
 S.I. 1976/409. Made 1976-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2023-10-27, one file per provision. Earlier versions, from 1976-03-15, are in the history before it: `git log -- uksi/1976/409` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2023-11-19, one file per provision. Earlier versions, from 1976-03-15, are in the history before it: `git log -- uksi/1976/409` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1976/409/2023-10-27
+Source: https://www.legislation.gov.uk/uksi/1976/409/2023-11-19
 
 ## Contents
 
@@ -14,7 +14,7 @@ Source: https://www.legislation.gov.uk/uksi/1976/409/2023-10-27
 - [reg. 4 Circumstances in which persons are or are not to be treated as engaged or regularly and substantially engaged in caring for severely disabled persons](regulation/4.md)
 - [reg. 5 Circumstances in which persons are to be regarded as receiving full-time education](regulation/5.md)
 - [reg. 6 Severely disabled persons prescribed for the purposes of section 70(1)(c) of the Contributions and Benefits Act](regulation/6.md)
-- [reg. 7 Manner of electing the person entitled to a carer’s allowance in respect of a severely disabled person where, but for section 70(7) of the Contributions and Benefits Act, more than one person would be entitled to a carer’s allowance in respect of that severely disabled person](regulation/7.md)
+- [reg. 7 manner of electing the person entitled to carer’s allowance in respect of a severely disabled person where more than one person would be entitledmanner of electing the person entitled to a carer’s allowance in respect of a severely disabled person for the purposes of section 70 of the Contributions and Benefits Act](regulation/7.md)
 - [reg. 8 Circumstances in which a person is or is not to be treated as gainfully employed](regulation/8.md)
 - [reg. 9 Conditions relating to residence and presence in Great Britain](regulation/9.md)
 - [reg. 14 Application of the Social Security (General Benefit) Regulations 1982 to carer’s allowance](regulation/14.md)
