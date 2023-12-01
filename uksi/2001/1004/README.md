@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2023-11-19, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2023-12-01, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2023-11-19
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2023-12-01
 
 ## Contents
 
@@ -219,6 +219,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2023-11-19
 - [Sch. 3, para. 13 Payments and reimbursements of the cost of pensions advice](schedule/3/paragraph/13.md)
 - [Sch. 3, para. 13 Payments exempted from income tax under section 254A of ITEPA 2003](schedule/3/paragraph/13.md)
 - [Sch. 3, para. 14 Compensation payments under Part 1 of the Public Service Pensions and Judicial Offices Act 2022](schedule/3/paragraph/14.md)
+- [Sch. 3, para. 15 War Widows Recognition payments](schedule/3/paragraph/15.md)
 - [Sch. 3, para. 16 Expenses of MPs and other representatives](schedule/3/paragraph/16.md)
 - [Sch. 3, para. 17 Travel expenses of members of local authorities etc](schedule/3/paragraph/17.md)
 - [Sch. 3, para. 18 Payments made to internationally mobile employees](schedule/3/paragraph/18.md)
