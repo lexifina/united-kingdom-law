@@ -2,9 +2,9 @@
 
 wsi/2013/3029. Made 2013-11-27.
 
-The files here are the text legislation.gov.uk publishes as in force from 2023-11-06, one file per provision. Earlier versions, from 2013-11-27, are in the history before it: `git log -- uksi/2013/3029` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2024-01-19, one file per provision. Earlier versions, from 2013-11-27, are in the history before it: `git log -- uksi/2013/3029` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/3029/2023-11-06
+Source: https://www.legislation.gov.uk/uksi/2013/3029/2024-01-19
 
 ## Contents
 
@@ -174,6 +174,7 @@ Source: https://www.legislation.gov.uk/uksi/2013/3029/2023-11-06
 - [Sch. 5, para. 28C](schedule/5/paragraph/28C.md)
 - [Sch. 5, para. 28D](schedule/5/paragraph/28D.md)
 - [Sch. 5, para. 28E](schedule/5/paragraph/28E.md)
+- [Sch. 5, para. 28F](schedule/5/paragraph/28F.md)
 - [Sch. 6, para. 1 Applicable amounts: persons who are not pensioners](schedule/6/paragraph/1.md)
 - [Sch. 6, para. 2 Polygamous marriages: persons who are not pensioners](schedule/6/paragraph/2.md)
 - [Sch. 6, para. 3 Applicable amount: persons who are not pensioners who have an award of universal credit](schedule/6/paragraph/3.md)
@@ -402,6 +403,7 @@ Source: https://www.legislation.gov.uk/uksi/2013/3029/2023-11-06
 - [Sch. 10, para. 65](schedule/10/paragraph/65.md)
 - [Sch. 10, para. 66](schedule/10/paragraph/66.md)
 - [Sch. 10, para. 67](schedule/10/paragraph/67.md)
+- [Sch. 10, para. 68](schedule/10/paragraph/68.md)
 - [Sch. 10, para. 2A](schedule/10/paragraph/2A.md)
 - [Sch. 11, para. 1 Interpretation](schedule/11/paragraph/1.md)
 - [Sch. 11, para. 2 Treatment of Students](schedule/11/paragraph/2.md)
