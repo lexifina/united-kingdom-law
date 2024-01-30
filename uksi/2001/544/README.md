@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2022-07-30, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2024-01-30, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2022-07-30
+Source: https://www.legislation.gov.uk/uksi/2001/544/2024-01-30
 
 ## Contents
 
@@ -112,6 +112,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2022-07-30
 - [art. 25C Arranging regulated home purchase plans](article/25C.md)
 - [art. 25D Operating a multilateral trading facility](article/25D.md)
 - [art. 25DA Operating an organised trading facility](article/25DA.md)
+- [art. 25DB Operating an electronic system for public offers of relevant securities](article/25DB.md)
 - [art. 25E Arranging regulated sale and rent back agreements](article/25E.md)
 - [art. 28A Arranging contracts, plans or agreements to which the arranger is a party](article/28A.md)
 - [art. 29A Arrangements made in the course of administration by authorised person](article/29A.md)
