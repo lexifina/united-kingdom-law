@@ -2,9 +2,9 @@
 
 S.I. 2012/2885. Made 2012-11-16.
 
-The files here are the text legislation.gov.uk publishes as in force from 2023-11-06, one file per provision. Earlier versions, from 2012-11-16, are in the history before it: `git log -- uksi/2012/2885` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2024-02-09, one file per provision. Earlier versions, from 2012-11-16, are in the history before it: `git log -- uksi/2012/2885` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2012/2885/2023-11-06
+Source: https://www.legislation.gov.uk/uksi/2012/2885/2024-02-09
 
 ## Contents
 
@@ -156,6 +156,8 @@ Source: https://www.legislation.gov.uk/uksi/2012/2885/2023-11-06
 - [Sch. 6, para. 32](schedule/6/paragraph/32.md)
 - [Sch. 6, para. 33](schedule/6/paragraph/33.md)
 - [Sch. 6, para. 16A](schedule/6/paragraph/16A.md)
+- [Sch. 6, para. 22A](schedule/6/paragraph/22A.md)
+- [Sch. 6, para. 22B](schedule/6/paragraph/22B.md)
 - [Sch. 6, para. 28A](schedule/6/paragraph/28A.md)
 - [Sch. 6, para. 29A](schedule/6/paragraph/29A.md)
 - [Sch. 6, para. 29B](schedule/6/paragraph/29B.md)
