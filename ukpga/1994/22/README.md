@@ -2,9 +2,9 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2023-08-01, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2024-02-22, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/1994/22/2023-08-01
+Source: https://www.legislation.gov.uk/ukpga/1994/22/2024-02-22
 
 ## Contents
 
@@ -15,6 +15,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2023-08-01
     - [s. 3 Duration of licences.](section/3.md)
     - [s. 4 Amount of duty.](section/4.md)
     - [s. 5 Exempt vehicles.](section/5.md)
+    - [s. 5A Additional power to exempt foreign vehicles](section/5A.md)
     - [s. 6 Collection etc. of duty.](section/6.md)
   - Vehicle licences
     - [s. 7 Issue of vehicle licences.](section/7.md)
