@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2023-11-19, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2024-04-01, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2023-11-19
+Source: https://www.legislation.gov.uk/uksi/2008/794/2024-04-01
 
 ## Contents
 
@@ -157,7 +157,7 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2023-11-19
 - [reg. 167 Modification in the calculation of income](regulation/167.md)
 - [reg. 168 Reduction in certain cases](regulation/168.md)
 - [reg. 169 Payment of a contributory allowance for days of certain regular treatment](regulation/169.md)
-- [reg. 139A Treatment of special support loans](regulation/139A.md)
+- [reg. 139A Treatment of loans for specific purposes](regulation/139A.md)
 - [reg. 147A Claimants appealing a decision](regulation/147A.md)
 - [reg. 2A Disapplication of section 1(1A) of the Social Security Administration Act 1992](regulation/2A.md)
 - [reg. 32A Claimants to be treated as not having limited capability for work at the end of the period covered by medical evidence](regulation/32A.md)
