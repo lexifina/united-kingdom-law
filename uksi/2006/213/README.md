@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2023-11-19, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2024-04-01, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2023-11-19
+Source: https://www.legislation.gov.uk/uksi/2006/213/2024-04-01
 
 ## Contents
 
@@ -141,7 +141,7 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2023-11-19
 - [reg. 18A Amended determinations](regulation/18A.md)
 - [reg. 29A Date on which income consisting of earnings from employment as an employed earner are taken into account](regulation/29A.md)
 - [reg. 64A Treatment of fee loans](regulation/64A.md)
-- [reg. 64B Treatment of special support loans](regulation/64B.md)
+- [reg. 64B Treatment of loans for specific purposes](regulation/64B.md)
 - [reg. 72A Duration of extended payment period](regulation/72A.md)
 - [reg. 72B Amount of extended payment](regulation/72B.md)
 - [reg. 72C Extended payments – movers](regulation/72C.md)
