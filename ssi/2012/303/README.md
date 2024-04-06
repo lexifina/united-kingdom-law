@@ -2,9 +2,9 @@
 
 S.S.I. 2012/303. Made 2012-11-07.
 
-The files here are the text legislation.gov.uk publishes as in force from 2022-12-14, one file per provision. Earlier versions, from 2012-11-07, are in the history before it: `git log -- ssi/2012/303` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2024-04-06, one file per provision. Earlier versions, from 2012-11-07, are in the history before it: `git log -- ssi/2012/303` lists them.
 
-Source: https://www.legislation.gov.uk/ssi/2012/303/2022-12-14
+Source: https://www.legislation.gov.uk/ssi/2012/303/2024-04-06
 
 ## Contents
 
