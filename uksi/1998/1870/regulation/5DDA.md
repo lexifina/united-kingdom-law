@@ -3,8 +3,8 @@ title: Individual Savings Account Regulations 1998, reg. 5DDA
 heading: Additional permitted subscription to an account other than a junior ISA account
 status: In force
 extent: E+W+S+N.I.
-version: 2018-04-06
-source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDA/2018-04-06
+version: 2024-04-06
+source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDA/2024-04-06
 ---
 
 # 5DDA Additional permitted subscription to an account other than a junior ISA account
@@ -25,7 +25,7 @@ source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDA/2018-04-06
   - (ii) S inherits all or part of those assets;
   - (iii) S makes a subscription comprising those assets or any part therof; ...
   - (iv) throughout the period beginning with the day on which the deceased’s account manager was notified of the deceased’s death and ending immediately before the subscription is made, title to those assets is vested in the deceased’s account manager, that manager’s nominee or jointly in one of them and another; and
-  - (v) in the case of an innovative finance account, paragraph (iv) shall apply but with the words from “title to” to “and another.” being substituted by “those assets remain under the management of the deceased’s account manager.
+  - (v) in the case of non-cash assets comprised or included in an innovative finance account, other than those specified in regulation 8A(2)(cb), paragraph (iv) shall apply but with the words from “title to” to “and another.” being substituted by “those assets remain under the management of the deceased’s account manager.
 
 (3) The amount is—
 
@@ -34,7 +34,7 @@ source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDA/2018-04-06
 
 but does not include any sums the deceased held in a junior ISA account.
 
-(3A) In respect of an innovative finance account, for the purposes of paragraph (3), the value of the account at the date of the deceased’s death or, in the event mentioned in paragraph 3(a) occurring, immediately before the account ceasing to be a continuing account of a deceased investor (whichever is the higher) is the combined value of the outstanding principal balance under those qualifying investments for an innovative finance component in respect of which payments are due to be made to the account manager of the account investor and cash deposited by the account investor under regulations 6(4) to (6).
+(3A) For the purposes of paragraph (3), the value of any qualifying investments for an innovative finance component, other than those specified in regulation 8A(2)(cb) and (d), is the outstanding principal balance under those investments in respect of which payments are due to be made to the account manager.
 
 (3B) For the purposes of paragraph (3) the value of a Lifetime ISA at the date of the deceased’s death or, in the event mentioned in paragraph 3(a) occurring, immediately before the account ceasing to be a continuing account of a deceased investor (whichever is the higher) includes any government bonus that has accrued to the date of death but has not been paid.
 
@@ -76,5 +76,5 @@ whichever is the later.
   - (i) those investments specified in regulation 7, other than those in paragraph (2)(j); and
   - (ii) those investments specified in regulation 8(2)(f), (h), (p) or (q); and
   - (iii) the right to exercise the rights of the lender in respect of the outstanding principal balance under an article 36H agreement; and
-  - (iv) those investments specified in regulation 8A(2)(ca); and
+  - (iv) those investments specified in regulation 8A(2)(ca) or (cb); and
 - (c) the value of a subscription comprising non-cash assets made pursuant to paragraph (2) is the value of the assets at the date of the subscription.

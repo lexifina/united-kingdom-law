@@ -3,8 +3,8 @@ title: Individual Savings Account Regulations 1998, reg. 4ZA
 heading: Subscriptions to an account other than a junior ISA account
 status: In force
 extent: E+W+S+N.I.
-version: 2017-04-06
-source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/4ZA/2017-04-06
+version: 2024-04-06
+source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/4ZA/2024-04-06
 ---
 
 # 4ZA Subscriptions to an account other than a junior ISA account
@@ -30,7 +30,7 @@ source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/4ZA/2017-04-06
 - (a) the qualifying individual’s national insurance number; or
 - (b) a declaration by the qualifying individual that the qualifying individual does not have a national insurance number.
 
-(5) The declaration specified by this paragraph is a declaration by the qualifying individual that, if the qualifying individual were making an application to open an account pursuant to regulation 12, would be in accordance with paragraph (3)(c) to (f) of that regulation.
+(5) The declaration specified by this paragraph is a declaration by the qualifying individual that, if the qualifying individual were making an application to open an account pursuant to regulation 12, would be in accordance with paragraph (3) (c) and (f) of that regulation.
 
 (6) The authorisation specified by this paragraph is an authorisation by the qualifying individual that, if the qualifying individual were making an application to open an account pursuant to regulation 12, would be in accordance with paragraphs (4)(e) and (4A)(c) of that regulation.
 
@@ -41,4 +41,4 @@ source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/4ZA/2017-04-06
 (9) For the purposes of paragraphs (5) to (8)—
 
 - (a) references in regulation 12 to “the applicant” are references to the qualifying individual making the declaration specified by paragraph (5) or giving an authorisation specified in paragraphs (6) and (7);
-- (b) references in regulation 12(3)(c) to (f) to “the year in which paragraph (2) refers” (the first year to which the application to open the account relates) are references to the year in which the declaration specified by paragraph (5) is made by the qualifying individual.
+- (b) references in regulation 12(3) (c) and (f) to “the year in which paragraph (2) refers” (the first year to which the application to open the account relates) are references to the year in which the declaration specified by paragraph (5) is made by the qualifying individual.

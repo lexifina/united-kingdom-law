@@ -2,9 +2,9 @@
 title: Individual Savings Account Regulations 1998, reg. 4AA
 heading: Application of the repair provisions to Lifetime ISAs
 status: In force
-extent: E+W+S+N.I.
-version: 2017-04-06
-source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/4AA/2017-04-06
+extent:
+version: 2024-04-06
+source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/4AA/2024-04-06
 ---
 
 # 4AA Application of the repair provisions to Lifetime ISAs
@@ -15,4 +15,4 @@ source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/4AA/2017-04-06
 
 (3) Where an investor has exceeded the overall subscription limit in regulation 4ZA(1), but has not exceeded the Lifetime ISA payment limit in regulation 4ZA(1A), the excess shall be removed from the accounts which are not Lifetime ISAs.
 
-(4) Where an investor has made current year payments or a payment described in regulation 10A(4)(c) to more than one Lifetime ISA, only one account will be a valid account which is eligible for the payment of a government bonus.
+(4) Where an investor has made current year payments ... to more than one Lifetime ISA, only one account will be a valid account which is eligible for the payment of a government bonus.

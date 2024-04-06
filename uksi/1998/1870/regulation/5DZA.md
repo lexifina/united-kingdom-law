@@ -2,9 +2,9 @@
 title: Individual Savings Account Regulations 1998, reg. 5DZA
 heading: Treatment of ISA where funds transferred under regulation 13B(2)(b) of the Child Trust Funds Regulations (maturity of child trust fund - no instructions)
 status: In force
-extent: E+W+S+N.I.
-version: 2020-04-06
-source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DZA/2020-04-06
+extent:
+version: 2024-04-06
+source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DZA/2024-04-06
 ---
 
 # 5DZA Treatment of ISA where funds transferred under regulation 13B(2)(b) of the Child Trust Funds Regulations (maturity of child trust fund - no instructions)
@@ -14,7 +14,7 @@ source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DZA/2020-04-06
 (2) A transfer under that regulation is to be disregarded for the purposes of—
 
 - (a) the overall subscription limit under regulation 4ZA(1) (subscriptions to an account other than a junior ISA account), and
-- (b) the conditions for a qualifying individual under regulation 10(2)(b) to (d) (qualifying individuals who may invest under an account that is not a junior ISA account nor a Lifetime ISA).
+- (b) the conditions for a qualifying individual under regulation 10(2)... (d) (qualifying individuals who may invest under an account that is not a junior ISA account nor a Lifetime ISA).
 
 (3) Notwithstanding any other provision of these regulations, paragraphs (4) to (10) apply until the account holder makes an application under regulation 12 (conditions for application to open an account that is not a junior ISA account or a Lifetime ISA).
 

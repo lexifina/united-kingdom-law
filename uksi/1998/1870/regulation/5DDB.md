@@ -3,23 +3,23 @@ title: Individual Savings Account Regulations 1998, reg. 5DDB
 heading: Flexible account
 status: In force
 extent: E+W+S+N.I.
-version: 2017-04-06
-source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDB/2017-04-06
+version: 2024-04-06
+source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDB/2024-04-06
 ---
 
 # 5DDB Flexible account
 
 (1) −The terms and conditions of an account (other than a junior ISA account or a Lifetime ISA) (“flexible account”) may provide for an account investor to be able to replace (in whole or part) a cash amount withdrawn by the account investor in any year by a replacement subscription of a cash amount or qualifying investments for a stocks and shares component within regulation 7(2)(h) (“replacement subscription”) made in that year.
 
-(2) Subject to regulation 4(1B)(a), (b), (ba) and (bb), a replacement subscription in respect of a subscription counting towards the limit in regulation 4ZA(1) may be made into any account of the account investor.
+(2) ................................
 
-(3) Any other replacement subscription may be made only to the account from which the withdrawal of a cash amount it is replacing was made.
+(3) Any ... replacement subscription may be made only to the account from which the withdrawal of a cash amount it is replacing was made.
 
 (4) Any withdrawal of a cash amount in any year is to be deemed to be made first out of a current year’s subscription.
 
 (5) Any replacement subscription is to be deemed to be a replacement first of any withdrawal of a cash amount made out of a previous years’ subscription.
 
-(6) On any transfer under regulation 21 of the whole of previous years’ subscriptions, the right of the account investor under paragraph (1) in relation to an account transferred is to cease in respect of a withdrawal of a cash amount from the account made before the transfer.
+(6) On any transfer under regulation 21 ..., the right of the account investor under paragraph (1) in relation to an account transferred is to cease in respect of a withdrawal of a cash amount from the account made before the transfer.
 
 (7) Paragraph (6) does not apply where an account is transferred in a bulk transfer of accounts.
 
