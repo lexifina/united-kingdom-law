@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2024-04-01, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2024-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2024-04-01
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2024-04-06
 
 ## Contents
 
@@ -390,6 +390,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2024-04-01
 - [Sch. 4, para. 21AB Employees paid in specified circumstances](schedule/4/paragraph/21AB.md)
 - [Sch. 4, para. 21AC Paragraphs 21AA and 21AB: supplementary](schedule/4/paragraph/21AC.md)
 - [Sch. 4, para. 21AD Benefits and expenses – returns under regulations 85 to 87 of the PAYE Regulations](schedule/4/paragraph/21AD.md)
+- [Sch. 4, para. 21AE Employees paid advance payments of earnings](schedule/4/paragraph/21AE.md)
 - [Sch. 4, para. 21B Modification of the requirements of paragraph 21A: notional payments](schedule/4/paragraph/21B.md)
 - [Sch. 4, para. 21C Relationship between paragraph 21A and aggregation of earnings](schedule/4/paragraph/21C.md)
 - [Sch. 4, para. 21CA Notifications of payments of ... earnings to and by providers of certain electronic payment methods](schedule/4/paragraph/21CA.md)
