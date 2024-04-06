@@ -2,9 +2,9 @@
 
 S.I. 1998/1870. Made 1998-07-31.
 
-The files here are the text legislation.gov.uk publishes as in force from 2023-04-06, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2024-04-06, one file per provision. Earlier versions, from 1998-07-31, are in the history before it: `git log -- uksi/1998/1870` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1998/1870/2023-04-06
+Source: https://www.legislation.gov.uk/uksi/1998/1870/2024-04-06
 
 ## Contents
 
@@ -57,7 +57,6 @@ Source: https://www.legislation.gov.uk/uksi/1998/1870/2023-04-06
 - [reg. 34A Capital gains tax–administration-period investment](regulation/34A.md)
 - [reg. 4A Repair of certain incompatible account and excess subscriptions - accounts other than junior ISA accounts](regulation/4A.md)
 - [reg. 4AA Application of the repair provisions to Lifetime ISAs](regulation/4AA.md)
-- [reg. 4B Closure of cash account that is not a junior ISA account prior to the opening of the same type of account to be disregarded once](regulation/4B.md)
 - [reg. 4ZA Subscriptions to an account other than a junior ISA account](regulation/4ZA.md)
 - [reg. 4ZB Subscriptions to a junior ISA account](regulation/4ZB.md)
 - [reg. 4ZC Inalienability of a junior ISA account](regulation/4ZC.md)
