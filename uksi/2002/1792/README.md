@@ -2,9 +2,9 @@
 
 S.I. 2002/1792. Made 2002-07-11.
 
-The files here are the text legislation.gov.uk publishes as in force from 2024-04-08, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2024-06-08, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2002/1792/2024-04-08
+Source: https://www.legislation.gov.uk/uksi/2002/1792/2024-06-08
 
 ## Contents
 
@@ -66,6 +66,15 @@ Source: https://www.legislation.gov.uk/uksi/2002/1792/2024-04-08
 - [Sch. IIA, para. 8 Death of child or qualifying young person](schedule/IIA/paragraph/8.md)
 - [Sch. IIA, para. 9 Amount of additional payment](schedule/IIA/paragraph/9.md)
 - [Sch. IIA, para. 10 Amount for the eldest child or qualifying young person born before 6th April 2017](schedule/IIA/paragraph/10.md)
+- [Sch. IIB, para. 1 Interpretation](schedule/IIB/paragraph/1.md)
+- [Sch. IIB, para. 2 Claimants eligible for protection](schedule/IIB/paragraph/2.md)
+- [Sch. IIB, para. 3 Transitional additional amount](schedule/IIB/paragraph/3.md)
+- [Sch. IIB, para. 4 Representative weekly amount of child tax credit](schedule/IIB/paragraph/4.md)
+- [Sch. IIB, para. 5 Indicative SPC amount](schedule/IIB/paragraph/5.md)
+- [Sch. IIB, para. 6 Initial calculation of the transitional additional amount](schedule/IIB/paragraph/6.md)
+- [Sch. IIB, para. 7 Reduction of the transitional additional amount](schedule/IIB/paragraph/7.md)
+- [Sch. IIB, para. 8 Circumstances in which the transitional additional amount ceases](schedule/IIB/paragraph/8.md)
+- [Sch. IIB, para. 9 Effect of revision, appeal etc. of an award of a tax credit](schedule/IIB/paragraph/9.md)
 - [Sch. III, para. 1 Polygamous marriages](schedule/III/paragraph/1.md)
 - [Sch. III, para. 2 Persons serving a sentence of imprisonment detained in hospital](schedule/III/paragraph/2.md)
 - [Sch. IV, para. 1](schedule/IV/paragraph/1.md)
