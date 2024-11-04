@@ -3,8 +3,8 @@ title: Individual Savings Account Regulations 1998, reg. 4ZA
 heading: Subscriptions to an account other than a junior ISA account
 status: In force
 extent: E+W+S+N.I.
-version: 2024-04-06
-source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/4ZA/2024-04-06
+version: 2024-11-04
+source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/4ZA/2024-11-04
 ---
 
 # 4ZA Subscriptions to an account other than a junior ISA account
@@ -28,7 +28,7 @@ source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/4ZA/2024-04-06
 (4) The national insurance information specified by this paragraph is—
 
 - (a) the qualifying individual’s national insurance number; or
-- (b) a declaration by the qualifying individual that the qualifying individual does not have a national insurance number.
+- (b) a declaration by the qualifying individual that the qualifying individual does not qualify for a national insurance number.
 
 (5) The declaration specified by this paragraph is a declaration by the qualifying individual that, if the qualifying individual were making an application to open an account pursuant to regulation 12, would be in accordance with paragraph (3) (c) and (f) of that regulation.
 
