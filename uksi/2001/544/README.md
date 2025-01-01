@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2024-12-31, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2025-01-01, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2024-12-31
+Source: https://www.legislation.gov.uk/uksi/2001/544/2025-01-01
 
 ## Contents
 
@@ -345,10 +345,6 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2024-12-31
 - [Sch. 3, para. 4](schedule/3/paragraph/4.md)
 - [Sch. 3, para. 5](schedule/3/paragraph/5.md)
 - [Sch. 3, para. 6](schedule/3/paragraph/6.md)
-- [Sch. 4, para. 1](schedule/4/paragraph/1.md)
-- [Sch. 4, para. 2](schedule/4/paragraph/2.md)
-- [Sch. 4, para. 3](schedule/4/paragraph/3.md)
-- [Sch. 4, para. 4](schedule/4/paragraph/4.md)
 - [Sch. 8, para. 1 Interpretation of this Schedule](schedule/8/paragraph/1.md)
 - [Sch. 8, para. 2 Persons excluded](schedule/8/paragraph/2.md)
 - [Sch. 8, para. 3](schedule/8/paragraph/3.md)
