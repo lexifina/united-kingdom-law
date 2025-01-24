@@ -2,9 +2,9 @@
 
 wsi/2013/3029. Made 2013-11-27.
 
-The files here are the text legislation.gov.uk publishes as in force from 2024-01-19, one file per provision. Earlier versions, from 2013-11-27, are in the history before it: `git log -- uksi/2013/3029` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2025-01-24, one file per provision. Earlier versions, from 2013-11-27, are in the history before it: `git log -- uksi/2013/3029` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/3029/2024-01-19
+Source: https://www.legislation.gov.uk/uksi/2013/3029/2025-01-24
 
 ## Contents
 
@@ -438,6 +438,7 @@ Source: https://www.legislation.gov.uk/uksi/2013/3029/2024-01-19
 - [Sch. 12, para. 16 Proof of identity of sender or recipient of information](schedule/12/paragraph/16.md)
 - [Sch. 12, para. 17 Proof of delivery of information](schedule/12/paragraph/17.md)
 - [Sch. 12, para. 18 Proof of content of information](schedule/12/paragraph/18.md)
+- [Sch. 12, para. 7A Applications: universal credit claimants](schedule/12/paragraph/7A.md)
 - [Sch. 13, para. 1 Who may make an application](schedule/13/paragraph/1.md)
 - [Sch. 13, para. 2 Date on which an application is made](schedule/13/paragraph/2.md)
 - [Sch. 13, para. 3 Back-dating of applications: pensioners](schedule/13/paragraph/3.md)
