@@ -2,9 +2,9 @@
 
 2003 c. 14. Enacted 2003-07-10.
 
-The files here are the text legislation.gov.uk publishes as in force from 2024-05-24, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2025-03-19, one file per provision. Earlier versions, from 2002-09-30, are in the history before it: `git log -- ukpga/2003/14` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/2003/14/2024-05-24
+Source: https://www.legislation.gov.uk/ukpga/2003/14/2025-03-19
 
 ## Contents
 
@@ -111,7 +111,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2024-05-24
     - [s. 64 Demutualisation of building society](section/64.md)
     - [s. 64A Initial transfer of assets to trustees of unit trust scheme](section/64A.md)
     - [s. 65 Incorporation of limited liability partnership](section/65.md)
-    - [s. 65A PAIF seeding relief and COACS seeding relief](section/65A.md)
+    - [s. 65A Seeding relief](section/65A.md)
     - [s. 66 Transfers involving public bodies](section/66.md)
     - [s. 66A Resolution of financial institutions](section/66A.md)
     - [s. 67 Transfer in consequence of reorganisation of parliamentary constituencies](section/67.md)
@@ -158,6 +158,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2024-05-24
     - [s. 85 Liability for tax](section/85.md)
     - [s. 86 Payment of tax](section/86.md)
     - [s. 87 Interest on unpaid tax](section/87.md)
+    - [s. 87A Interest on unpaid tax: cases involving Reserved Investor Fund (Contractual Schemes)](section/87A.md)
     - [s. 88 Interest on penalties](section/88.md)
     - [s. 89 Interest on repayment of tax overpaid etc](section/89.md)
     - [s. 90 Application to defer payment in case of contingent or uncertain consideration](section/90.md)
@@ -175,7 +176,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2024-05-24
     - [s. 100 Companies](section/100.md)
     - [s. 101 Unit trust schemes](section/101.md)
     - [s. 102 Open-ended investment companies](section/102.md)
-    - [s. 102A Co-ownership authorised contractual schemes](section/102A.md)
+    - [s. 102A Co-ownership ... contractual schemes](section/102A.md)
     - [s. 103 Joint purchasers](section/103.md)
     - [s. 104 Partnerships](section/104.md)
     - [s. 105 Trustees](section/105.md)
@@ -695,7 +696,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2024-05-24
       - [Sch. 7 para. 12](schedule/7/paragraph/12.md)
     - Recovery of reconstruction or acquisition relief: supplementary
       - [Sch. 7 para. 13](schedule/7/paragraph/13.md)
-- SCHEDULE 7A Paif seeding relief and coacs seeding relief
+- SCHEDULE 7A Seeding relief
   - PART 1 Property authorised investment funds
     - PAIF seeding relief
       - [Sch. 7A para. 1](schedule/7A/paragraph/1.md)
@@ -714,16 +715,16 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2024-05-24
     - Withdrawal of relief: dwelling occupied by non-qualifying individual
       - [Sch. 7A para. 8](schedule/7A/paragraph/8.md)
       - [Sch. 7A para. 9](schedule/7A/paragraph/9.md)
-  - PART 2 Co-ownership authorised contractual schemes
-    - COACS seeding relief
+  - PART 2 Co-ownership ... contractual schemes
+    - Co-ownership scheme seeding relief
       - [Sch. 7A para. 10](schedule/7A/paragraph/10.md)
     - Meaning of “seeding period”
       - [Sch. 7A para. 11](schedule/7A/paragraph/11.md)
     - Restrictions on availability of relief
       - [Sch. 7A para. 12](schedule/7A/paragraph/12.md)
-    - Withdrawal of relief: ceasing to be co-ownership authorised contractual scheme
+    - Withdrawal of relief: ceasing to be co-ownership ... contractual scheme
       - [Sch. 7A para. 13](schedule/7A/paragraph/13.md)
-    - Withdrawal of relief: genuine diversity of ownership condition not met
+    - Withdrawal of relief: genuine diversity of ownership condition not met by COACS
       - [Sch. 7A para. 14](schedule/7A/paragraph/14.md)
     - Genuine diversity of ownership condition
       - [Sch. 7A para. 15](schedule/7A/paragraph/15.md)
@@ -815,7 +816,7 @@ Source: https://www.legislation.gov.uk/ukpga/2003/14/2024-05-24
     - [Sch. 9A para. 12 Spouses and civil partners of UK residents](schedule/9A/paragraph/12.md)
     - [Sch. 9A para. 13 Bare trust acquiring new lease](schedule/9A/paragraph/13.md)
     - [Sch. 9A para. 14 Purchase by settlement if beneficiary entitled to occupy, or to income from, dwelling](schedule/9A/paragraph/14.md)
-    - [Sch. 9A para. 15 Co-ownership authorised contractual schemes](schedule/9A/paragraph/15.md)
+    - [Sch. 9A para. 15 Co-ownership ... contractual schemes](schedule/9A/paragraph/15.md)
     - [Sch. 9A para. 16 Alternative property finance](schedule/9A/paragraph/16.md)
     - [Sch. 9A para. 17 Completion of contract previously substantially performed](schedule/9A/paragraph/17.md)
   - PART 6 Supplementary provision
