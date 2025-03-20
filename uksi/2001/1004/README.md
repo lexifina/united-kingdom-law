@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2024-08-16, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2025-03-20, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2024-08-16
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2025-03-20
 
 ## Contents
 
@@ -312,7 +312,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2024-08-16
 - [Sch. 3, para. 2 Relocation expenses](schedule/3/part/VIII/paragraph/2.md)
 - [Sch. 3, para. 3 Travelling expenses—general](schedule/3/part/VIII/paragraph/3.md)
 - [Sch. 3, para. 4 Travel at start or finish of overseas employment](schedule/3/part/VIII/paragraph/4.md)
-- [Sch. 3, para. 5 Travel costs and expenses of non-domiciled employee or the employee’s spouse, civil partner or child where duties performed in the United Kingdom](schedule/3/part/VIII/paragraph/5.md)
+- [Sch. 3, para. 5 Travel costs and expenses of non-resident or qualifying new resident employee or the employee’s spouse, civil partner or child where duties performed in the United Kingdom](schedule/3/part/VIII/paragraph/5.md)
 - [Sch. 3, para. 6 Travelling expenses of workers on offshore gas and oil rigs](schedule/3/part/VIII/paragraph/6.md)
 - [Sch. 3, para. 7 Payments connected with cars and vans and exempt heavy goods vehicles provided for private use](schedule/3/part/VIII/paragraph/7.md)
 - [Sch. 3, para. 8 Car parking facilities](schedule/3/part/VIII/paragraph/8.md)
