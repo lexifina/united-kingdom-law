@@ -2,9 +2,9 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2025-03-21, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2025-04-01, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
 
-Source: https://www.legislation.gov.uk/ukpga/1994/22/2025-03-21
+Source: https://www.legislation.gov.uk/ukpga/1994/22/2025-04-01
 
 ## Contents
 
@@ -140,7 +140,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2025-03-21
       - [Sch. 1 para. 1A](schedule/1/paragraph/1A.md)
     - Graduated rates of duty
       - [Sch. 1 para. 1B](schedule/1/paragraph/1B.md)
-    - The reduced rate
+    - ...
       - [Sch. 1 para. 1C](schedule/1/paragraph/1C.md)
     - The standard rate
       - [Sch. 1 para. 1D](schedule/1/paragraph/1D.md)
@@ -153,7 +153,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2025-03-21
   - PART 1AA Light Passenger Vehicles Registered On or After 1 April 2017
     - Vehicles to which this Part applies etc
       - [Sch. 1 para. 1GA](schedule/1/paragraph/1GA.md)
-    - Exemption from paying duty on first vehicle licence for certain vehicles
+    - ...
       - [Sch. 1 para. 1GB](schedule/1/paragraph/1GB.md)
     - Graduated rates of duty payable on first vehicle licence
       - [Sch. 1 para. 1GC](schedule/1/paragraph/1GC.md)
@@ -173,6 +173,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2025-03-21
       - [Sch. 1 para. 1K](schedule/1/paragraph/1K.md)
       - [Sch. 1 para. 1L](schedule/1/paragraph/1L.md)
       - [Sch. 1 para. 1M](schedule/1/paragraph/1M.md)
+      - [Sch. 1 para. 1N](schedule/1/paragraph/1N.md)
   - Part II Motorcycles
     - [Sch. 1 para. 2](schedule/1/paragraph/2.md)
   - Part III Buses
@@ -275,7 +276,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2025-03-21
     - [Sch. 2 para. 20E](schedule/2/paragraph/20E.md)
   - Steam powered vehicles
     - [Sch. 2 para. 20F](schedule/2/paragraph/20F.md)
-  - Electrically propelled vehicles
+  - Electrically propelled vehicles etc
     - [Sch. 2 para. 20G](schedule/2/paragraph/20G.md)
   - Snow ploughs
     - [Sch. 2 para. 20H](schedule/2/paragraph/20H.md)
@@ -289,7 +290,7 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2025-03-21
     - [Sch. 2 para. 23](schedule/2/paragraph/23.md)
   - Vehicles imported by members of foreign armed forces etc.
     - [Sch. 2 para. 24](schedule/2/paragraph/24.md)
-  - Light passenger vehicles with low CO2 emissions
+  - ...
     - [Sch. 2 para. 25](schedule/2/paragraph/25.md)
 - SCHEDULE 2A Immobilisation, removal and disposal of vehicles
   - Immobilisation

@@ -3,8 +3,8 @@ title: Vehicle Excise and Registration Act 1994, Sch. 1 para. 1GC
 heading:
 status: In force
 extent: E+W+S+N.I.
-version: 2024-02-22
-source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GC/2024-02-22
+version: 2025-04-01
+source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GC/2025-04-01
 ---
 
 # Sch. 1 para. 1GC
@@ -13,8 +13,8 @@ source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GC/20
 
 (2) If the vehicle is not a higher rate diesel vehicle, the annual rate of duty applicable to the vehicle is determined in accordance with Table 1 by reference to—
 
-- (a) the applicable CO2 emissions figure, and
-- (b) whether the vehicle qualifies for the reduced rate of duty or is liable to the standard rate of duty.
+- (a) the applicable CO2 emissions figure, ...
+- (b) ................................
 
 (3) If the vehicle is a higher rate diesel vehicle, the annual rate of duty applicable to the vehicle is determined in accordance with Table 2 by reference to the applicable CO2 emissions figure.
 

@@ -3,8 +3,8 @@ title: Vehicle Excise and Registration Act 1994, Sch. 1 para. 1GA
 heading:
 status: In force
 extent: E+W+S+N.I.
-version: 2020-09-01
-source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GA/2020-09-01
+version: 2025-04-01
+source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GA/2025-04-01
 ---
 
 # Sch. 1 para. 1GA
@@ -17,6 +17,17 @@ source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GA/20
   - (ii) specifies a CO2 emissions figure in terms of grams per kilometre driven.
 
 (1A) But this Part of this Schedule does not apply to a motor caravan which is first registered, under this Act or under the law of a country or territory outside the United Kingdom, on or after 12 March 2020.
+
+(1B) Sub-paragraph (1C) has effect where—
+
+- (a) the vehicle’s rate of CO₂ emissions in grams per kilometre driven is zero,
+- (b) the certificate mentioned in sub-paragraph (1)(b) does not specify a CO₂ emissions figure, and
+- (c) this Part of this Schedule would apply to the vehicle if the condition in sub-paragraph (1)(b)(ii) were met.
+
+(1C) For the purposes of this Part of this Schedule (and notwithstanding anything in sub-paragraph (5))—
+
+- (a) the certificate is regarded as specifying a CO₂ figure of zero in terms of grams per kilometre driven, and
+- (b) accordingly the applicable CO₂ emissions figure is to be taken to be zero.
 
 (2) In sub-paragraph (1)(b)(i) a “light passenger vehicle” means—
 
@@ -32,7 +43,7 @@ source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GA/20
 
 - (a) ................................
 - (b) paragraph 1A(5) (effect of subsequent modifications);
-- (c) paragraphs 1C and 1D (the reduced rate and the standard rate);
+- (c) ................................
 - (d) paragraph 1G(2) (meaning of “UK approval certificate”).
 
 (4) References in this Part of this Schedule to an “EU certificate of conformity” are to a certificate of conformity within the meaning of—
