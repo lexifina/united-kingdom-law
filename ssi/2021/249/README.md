@@ -2,9 +2,9 @@
 
 S.S.I. 2021/249. Made 2021-06-23.
 
-The files here are the text legislation.gov.uk publishes as in force from 2025-03-21, one file per provision. Earlier versions, from 2021-06-23, are in the history before it: `git log -- ssi/2021/249` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2025-04-01, one file per provision. Earlier versions, from 2021-06-23, are in the history before it: `git log -- ssi/2021/249` lists them.
 
-Source: https://www.legislation.gov.uk/ssi/2021/249/2025-03-21
+Source: https://www.legislation.gov.uk/ssi/2021/249/2025-04-01
 
 ## Contents
 
@@ -109,6 +109,7 @@ Source: https://www.legislation.gov.uk/ssi/2021/249/2025-03-21
 - [reg. 101 Savings provisions](regulation/101.md)
 - [reg. 102 Consequential amendments](regulation/102.md)
 - [reg. 103 Revocations](regulation/103.md)
+- [reg. 10A Award of Universal Credit](regulation/10A.md)
 - [reg. 34A Changes of circumstances in cases involving an award of universal credit](regulation/34A.md)
 - [reg. 41A Calculation of average weekly income from tax credits](regulation/41A.md)
 - [Sch. 1, para. 1](schedule/1/paragraph/1.md)
