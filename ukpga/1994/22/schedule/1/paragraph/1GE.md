@@ -3,8 +3,8 @@ title: Vehicle Excise and Registration Act 1994, Sch. 1 para. 1GE
 heading:
 status: In force
 extent: E+W+S+N.I.
-version: 2024-02-22
-source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GE/2024-02-22
+version: 2025-04-01
+source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GE/2025-04-01
 ---
 
 # Sch. 1 para. 1GE
@@ -13,12 +13,11 @@ source: https://www.legislation.gov.uk/ukpga/1994/22/schedule/1/paragraph/1GE/20
 
 - (a) the price of the vehicle exceeds £40,000,
 - (b) the vehicle was first registered, under this Act or under the law of a country or territory outside the United Kingdom, less than six years before the date on which the licence has effect, and
-- (c) the vehicle’s applicable CO2 emissions figure exceeds 0 g/km.
+- (c) either—
+  - (i) the vehicle was so registered on or after 1 April 2025, or
+  - (ii) it was so registered before that date and its applicable CO2 emissions figure exceeds 0g/km.
 
-(2) The annual rate of vehicle excise duty applicable to the vehicle is—
-
-- (a) £590, if the vehicle qualifies for the reduced rate, or
-- (b) £600, if the vehicle is liable to the standard rate.
+(2) The annual rate of vehicle excise duty applicable to the vehicle is £620.
 
 (3) ................................
 
