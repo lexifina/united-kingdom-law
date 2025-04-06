@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2025-04-03, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2025-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2025-04-03
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2025-04-06
 
 ## Contents
 
@@ -16,7 +16,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2025-04-03
 - [reg. 6 Earnings period for earnings to be aggregated where the earnings periods for those earnings otherwise would be of different lengths](regulation/6.md)
 - [reg. 7 Treatment of earnings paid otherwise than at regular intervals](regulation/7.md)
 - [reg. 8 Earnings periods for directors](regulation/8.md)
-- [reg. 9 Earnings period for statutory maternity pay, statutory paternity pay, statutory adoption pay, statutory shared parental pay, statutory sick pay and statutory parental bereavement pay paid by the Board](regulation/9.md)
+- [reg. 9 Earnings period for statutory maternity pay, statutory paternity pay, statutory adoption pay, statutory shared parental pay, statutory sick pay, statutory parental bereavement pay and statutory neonatal care pay paid by the Board](regulation/9.md)
 - [reg. 10 Earnings limits and thresholds](regulation/10.md)
 - [reg. 11 Prescribed equivalents](regulation/11.md)
 - [reg. 12 Calculation of earnings-related contributions](regulation/12.md)
@@ -243,6 +243,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2025-04-03
 - [Sch. 3, para. 12D HM Forces’ Accommodation Allowance](schedule/3/paragraph/12D.md)
 - [Sch. 3, para. 14A Recommended medical treatment](schedule/3/paragraph/14A.md)
 - [Sch. 3, para. 15A Experts seconded to a body of the European Union](schedule/3/paragraph/15A.md)
+- [Sch. 3, para. 16n1 The qualifying amount of a tax redress payment in respect of an MPs’, Senedd or Assembly pension scheme](schedule/3/paragraph/16n1.md)
 - [Sch. 3, para. 1A](schedule/3/paragraph/1A.md)
 - [Sch. 3, para. 2A Payments connected to amounts within regulation 22B](schedule/3/paragraph/2A.md)
 - [Sch. 3, para. 3A Travel by unpaid directors of not-for-profit companies](schedule/3/paragraph/3A.md)
@@ -255,7 +256,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2025-04-03
 - [Sch. 3, para. 7E Van fuel](schedule/3/paragraph/7E.md)
 - [Sch. 3, para. 8A Amounts exempted from income tax under section 289A of ITEPA 2003](schedule/3/paragraph/8A.md)
 - [Sch. 3, para. 8B Payments exempted from income tax under section 299B of ITEPA 2003](schedule/3/paragraph/8B.md)
-- [Sch. 3, para. 1](schedule/3/part/I/paragraph/1.md)
+- [Sch. 3, para. 1 Introduction](schedule/3/part/I/paragraph/1.md)
 - [Sch. 3, para. 2 Interpretation](schedule/3/part/I/paragraph/2.md)
 - [Sch. 3, para. 1 Certain payments in kind to be disregarded](schedule/3/part/II/paragraph/1.md)
 - [Sch. 3, para. 2 Payments by way of assets not to be disregarded](schedule/3/part/II/paragraph/2.md)
@@ -471,12 +472,14 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2025-04-03
 - [Sch. 4A, para. 15 Information about ordinary statutory paternity pay](schedule/4A/paragraph/15.md)
 - [Sch. 4A, para. 18 Information about statutory adoption pay](schedule/4A/paragraph/18.md)
 - [Sch. 4A, para. 19 Information about statutory parental bereavement pay](schedule/4A/paragraph/19.md)
+- [Sch. 4A, para. 20 Information about statutory neonatal care pay](schedule/4A/paragraph/20.md)
 - [Sch. 4A, para. 12E Information about payments to the employee, etc](schedule/4A/paragraph/12E.md)
 - [Sch. 4A, para. 12F Information about payments to the employee, etc](schedule/4A/paragraph/12F.md)
 - [Sch. 4A, para. 17A Information about statutory shared parental pay](schedule/4A/paragraph/17A.md)
 - [Sch. 4A, para. 17B Information about statutory shared parental pay](schedule/4A/paragraph/17B.md)
 - [Sch. 4A, para. 2A](schedule/4A/paragraph/2A.md)
 - [Sch. 4A, para. 3A Information about payments to the employee, etc](schedule/4A/paragraph/3A.md)
+- [Sch. 4A, para. 7A Information about payments to the employee, etc](schedule/4A/paragraph/7A.md)
 - [Sch. 4B, para. 1](schedule/4B/paragraph/1.md)
 - [Sch. 4B, para. 2 Deductions in respect of statutory payments](schedule/4B/paragraph/2.md)
 - [Sch. 4B, para. 3 Deductions in respect of statutory payments](schedule/4B/paragraph/3.md)
@@ -484,3 +487,4 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2025-04-03
 - [Sch. 4B, para. 7 Regional secondary contributions holiday for new businesses](schedule/4B/paragraph/7.md)
 - [Sch. 4B, para. 4A Deductions in respect of statutory payments](schedule/4B/paragraph/4A.md)
 - [Sch. 4B, para. 5A Deductions in respect of statutory payments](schedule/4B/paragraph/5A.md)
+- [Sch. 4B, para. 5B Deductions in respect of statutory payments](schedule/4B/paragraph/5B.md)
