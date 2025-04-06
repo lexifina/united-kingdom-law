@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2025-03-21, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2025-04-06, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2025-03-21
+Source: https://www.legislation.gov.uk/uksi/2008/794/2025-04-06
 
 ## Contents
 
@@ -169,6 +169,7 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2025-03-21
 - [reg. 72A Financial Assistance Scheme](regulation/72A.md)
 - [reg. 7A Conditions relating to national insurance and relevant earnings](regulation/7A.md)
 - [reg. 82A Effect of statutory shared parental pay on a contributory allowance](regulation/82A.md)
+- [reg. 82B Effect of statutory neonatal care pay on a contributory allowance](regulation/82B.md)
 - [Sch. 1, para. 1](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2](schedule/1/paragraph/2.md)
 - [Sch. 1, para. 3](schedule/1/paragraph/3.md)
