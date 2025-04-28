@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2025-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2025-04-28, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2025-04-06
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2025-04-28
 
 ## Contents
 
@@ -222,7 +222,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2025-04-06
 - [Sch. 3, para. 15 War Widows Recognition payments](schedule/3/paragraph/15.md)
 - [Sch. 3, para. 16 Expenses of MPs and other representatives](schedule/3/paragraph/16.md)
 - [Sch. 3, para. 17 Travel expenses of members of local authorities etc](schedule/3/paragraph/17.md)
-- [Sch. 3, para. 18 Payments made to internationally mobile employees](schedule/3/paragraph/18.md)
+- [Sch. 3, para. 18 Payments made from the In-Work Emergency Discretion Fund](schedule/3/paragraph/18.md)
 - [Sch. 3, para. 18 Payments made from the In-Work Emergency Discretion Fund](schedule/3/paragraph/18.md)
 - [Sch. 3, para. 19 Payments made from the In-Work Emergency Fund](schedule/3/paragraph/19.md)
 - [Sch. 3, para. 20 Up-Front Childcare Fund payments](schedule/3/paragraph/20.md)
@@ -237,6 +237,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2025-04-06
 - [Sch. 3, para. 29 Parental Transitions Support scheme payments](schedule/3/paragraph/29.md)
 - [Sch. 3, para. 30 Jobs Plus Pilot payments](schedule/3/paragraph/30.md)
 - [Sch. 3, para. 31 Horizon Convictions Redress Scheme compensation payments and Horizon Shortfall Scheme Fixed Sum Awards](schedule/3/paragraph/31.md)
+- [Sch. 3, para. 32 Horizon Shortfall Scheme Appeals compensation payments](schedule/3/paragraph/32.md)
 - [Sch. 3, para. 10A Armed forces early departure scheme payments](schedule/3/paragraph/10A.md)
 - [Sch. 3, para. 12B HM Forces’ Council Tax Relief](schedule/3/paragraph/12B.md)
 - [Sch. 3, para. 12C HM Forces’ Continuity of Education Allowance](schedule/3/paragraph/12C.md)
