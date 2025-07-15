@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2025-04-06, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2025-07-15, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2025-04-06
+Source: https://www.legislation.gov.uk/uksi/2001/544/2025-07-15
 
 ## Contents
 
@@ -128,6 +128,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2025-04-06
 - [art. 36E Activities in relation to certain agreements relating to land](article/36E.md)
 - [art. 36F Activities carried on by members of the legal profession etc](article/36F.md)
 - [art. 36FA Activities carried on by registered social landlords](article/36FA.md)
+- [art. 36FB Activities in relation to certain regulated credit agreements](article/36FB.md)
 - [art. 36G Other exclusions](article/36G.md)
 - [art. 36H Operating an electronic system in relation to lending](article/36H.md)
 - [art. 36IA Activities in relation to debentures and bonds](article/36IA.md)
