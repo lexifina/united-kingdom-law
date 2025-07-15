@@ -3,8 +3,8 @@ title: Individual Savings Account Regulations 1998, reg. 5DDB
 heading: Flexible account
 status: In force
 extent: E+W+S+N.I.
-version: 2024-04-06
-source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDB/2024-04-06
+version: 2025-07-15
+source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDB/2025-07-15
 ---
 
 # 5DDB Flexible account
@@ -13,9 +13,13 @@ source: https://www.legislation.gov.uk/uksi/1998/1870/regulation/5DDB/2024-04-06
 
 (2) ................................
 
-(3) Any ... replacement subscription may be made only to the account from which the withdrawal of a cash amount it is replacing was made.
+(3) Any replacement of a previous years’ subscription may be made only to the account from which the withdrawal of a cash amount it is replacing was made.
 
-(4) Any withdrawal of a cash amount in any year is to be deemed to be made first out of a current year’s subscription.
+(3A) Any replacement subscription that is not deemed to be a replacement of a previous years’ subscription is to be treated as a subscription to an account as specified in regulation 4ZA (subscriptions to an account other than a junior ISA account).
+
+(4) Subject to paragraph (4A), any withdrawal of a cash amount in any year is to be deemed to be made first out of a current year’s subscription.
+
+(4A) No withdrawal under paragraph (1) may reduce the current year’s subscription amount to less than nil.
 
 (5) Any replacement subscription is to be deemed to be a replacement first of any withdrawal of a cash amount made out of a previous years’ subscription.
 
