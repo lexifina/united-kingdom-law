@@ -2,9 +2,9 @@
 
 S.I. 2025/859. Made 2025-07-14.
 
-The files here are the instrument as made. This is the oldest version in this history; later versions follow it.
+The files here are the text legislation.gov.uk publishes as in force from 2025-07-15, one file per provision. Earlier versions, from 2025-07-14, are in the history before it: `git log -- uksi/2025/859` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2025/859/made
+Source: https://www.legislation.gov.uk/uksi/2025/859/2025-07-15
 
 ## Contents
 
