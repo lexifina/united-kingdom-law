@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2025-07-15, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2025-10-23, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2025-07-15
+Source: https://www.legislation.gov.uk/uksi/2001/544/2025-10-23
 
 ## Contents
 
@@ -322,30 +322,24 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2025-07-15
 - [Sch. 2, para. 7n2](schedule/2/paragraph/7n2.md)
 - [Sch. 2, para. 8n1](schedule/2/paragraph/8n1.md)
 - [Sch. 2, para. 9n1](schedule/2/paragraph/9n1.md)
-- [Sch. 2, para. 1](schedule/2/part/2/paragraph/1.md)
-- [Sch. 2, para. 2](schedule/2/part/2/paragraph/2.md)
-- [Sch. 2, para. 3](schedule/2/part/2/paragraph/3.md)
-- [Sch. 2, para. 4](schedule/2/part/2/paragraph/4.md)
-- [Sch. 2, para. 5](schedule/2/part/2/paragraph/5.md)
-- [Sch. 2, para. 6](schedule/2/part/2/paragraph/6.md)
-- [Sch. 2, para. 7](schedule/2/part/2/paragraph/7.md)
-- [Sch. 2, para. 1n1](schedule/2/part/2/paragraph/1n1.md)
-- [Sch. 2, para. 1n2](schedule/2/part/2/paragraph/1n2.md)
-- [Sch. 2, para. 1n3](schedule/2/part/2/paragraph/1n3.md)
-- [Sch. 2, para. 2n1](schedule/2/part/2/paragraph/2n1.md)
-- [Sch. 2, para. 2n2](schedule/2/part/2/paragraph/2n2.md)
-- [Sch. 2, para. 2n3](schedule/2/part/2/paragraph/2n3.md)
-- [Sch. 2, para. 3n1](schedule/2/part/2/paragraph/3n1.md)
-- [Sch. 2, para. 3n2](schedule/2/part/2/paragraph/3n2.md)
-- [Sch. 2, para. 3n3](schedule/2/part/2/paragraph/3n3.md)
-- [Sch. 2, para. 4n1](schedule/2/part/2/paragraph/4n1.md)
-- [Sch. 2, para. 4n2](schedule/2/part/2/paragraph/4n2.md)
+- [Sch. 2, para. 1 Interpretation](schedule/2/part/2/paragraph/1.md)
+- [Sch. 2, para. 2 Paragraph 2 of Part 1: “money-market instruments”](schedule/2/part/2/paragraph/2.md)
+- [Sch. 2, para. 3 Paragraph 4 of Part 1: exclusion of certain derivative contracts relating to currencies](schedule/2/part/2/paragraph/3.md)
+- [Sch. 2, para. 4 Paragraphs 6 and 7 of Part 1: wholesale energy products that must be physically settled](schedule/2/part/2/paragraph/4.md)
+- [Sch. 2, para. 5 Paragraph 7 of Part 1: treatment of certain derivative financial instruments](schedule/2/part/2/paragraph/5.md)
+- [Sch. 2, para. 6 Paragraphs 7 and 10 of Part 1: exclusion of certain energy contracts](schedule/2/part/2/paragraph/6.md)
+- [Sch. 2, para. 7 Paragraph 10 of Part 1: further derivative contracts included](schedule/2/part/2/paragraph/7.md)
+- [Sch. 2, para. 8 Paragraph 10 of Part 1: treatment of certain derivative contracts](schedule/2/part/2/paragraph/8.md)
 - [Sch. 3, para. 1](schedule/3/paragraph/1.md)
 - [Sch. 3, para. 2](schedule/3/paragraph/2.md)
 - [Sch. 3, para. 3](schedule/3/paragraph/3.md)
 - [Sch. 3, para. 4](schedule/3/paragraph/4.md)
 - [Sch. 3, para. 5](schedule/3/paragraph/5.md)
 - [Sch. 3, para. 6](schedule/3/paragraph/6.md)
+- [Sch. 3, para. 7 “Direct electronic access”](schedule/3/paragraph/7.md)
+- [Sch. 3, para. 8 “High-frequency algorithmic trading”](schedule/3/paragraph/8.md)
+- [Sch. 3, para. 9 High message intraday rate](schedule/3/paragraph/9.md)
+- [Sch. 3, para. 10 Interpretation](schedule/3/paragraph/10.md)
 - [Sch. 8, para. 1 Interpretation of this Schedule](schedule/8/paragraph/1.md)
 - [Sch. 8, para. 2 Persons excluded](schedule/8/paragraph/2.md)
 - [Sch. 8, para. 3](schedule/8/paragraph/3.md)
