@@ -2,9 +2,9 @@
 
 S.I. 1976/409. Made 1976-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2025-07-18, one file per provision. Earlier versions, from 1976-03-15, are in the history before it: `git log -- uksi/1976/409` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2025-11-06, one file per provision. Earlier versions, from 1976-03-15, are in the history before it: `git log -- uksi/1976/409` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1976/409/2025-07-18
+Source: https://www.legislation.gov.uk/uksi/1976/409/2025-11-06
 
 ## Contents
 
@@ -26,3 +26,5 @@ Source: https://www.legislation.gov.uk/uksi/1976/409/2025-07-18
 - [reg. 9A Persons residing in Great Britain to whom a relevant EU Regulation applies](regulation/9A.md)
 - [reg. 9B Persons residing in an EEA state ... or in Switzerland to whom a relevant EU Regulation applies](regulation/9B.md)
 - [reg. 9C Refugees and certain persons with leave to enter and remain in the United Kingdom](regulation/9C.md)
+- [reg. 9D Persons who are entitled to a carer’s allowance: effect of move to Scotland](regulation/9D.md)
+- [reg. 9E Persons with an ongoing claim for a carer’s allowance: effect of move to Scotland](regulation/9E.md)
