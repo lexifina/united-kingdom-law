@@ -2,9 +2,9 @@
 
 S.I. 2025/859. Made 2025-07-14.
 
-The files here are the text legislation.gov.uk publishes as in force from 2025-07-15, one file per provision. Earlier versions, from 2025-07-14, are in the history before it: `git log -- uksi/2025/859` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2025-12-03, one file per provision. Earlier versions, from 2025-07-14, are in the history before it: `git log -- uksi/2025/859` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2025/859/2025-07-15
+Source: https://www.legislation.gov.uk/uksi/2025/859/2025-12-03
 
 ## Contents
 
@@ -21,3 +21,4 @@ Source: https://www.legislation.gov.uk/uksi/2025/859/2025-07-15
 - [art. 11 Application of the 2000 Act to persons with temporary permission](article/11.md)
 - [art. 12 Relevant applications](article/12.md)
 - [art. 13 Review](article/13.md)
+- [art. 6A Transitional provision: person with Part 4A permission to carry on an activity in relation to article 60B](article/6A.md)
