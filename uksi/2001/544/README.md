@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2025-12-03, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2025-12-10, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2025-12-03
+Source: https://www.legislation.gov.uk/uksi/2001/544/2025-12-10
 
 ## Contents
 
@@ -340,6 +340,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2025-12-03
 - [Sch. 3, para. 8 “High-frequency algorithmic trading”](schedule/3/paragraph/8.md)
 - [Sch. 3, para. 9 High message intraday rate](schedule/3/paragraph/9.md)
 - [Sch. 3, para. 10 Interpretation](schedule/3/paragraph/10.md)
+- [Sch. 3, para. 2A](schedule/3/paragraph/2A.md)
 - [Sch. 8, para. 1 Interpretation of this Schedule](schedule/8/paragraph/1.md)
 - [Sch. 8, para. 2 Persons excluded](schedule/8/paragraph/2.md)
 - [Sch. 8, para. 3](schedule/8/paragraph/3.md)
