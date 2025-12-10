@@ -2,9 +2,9 @@
 
 S.I. 1976/409. Made 1976-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2025-11-06, one file per provision. Earlier versions, from 1976-03-15, are in the history before it: `git log -- uksi/1976/409` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2025-12-10, one file per provision. Earlier versions, from 1976-03-15, are in the history before it: `git log -- uksi/1976/409` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/1976/409/2025-11-06
+Source: https://www.legislation.gov.uk/uksi/1976/409/2025-12-10
 
 ## Contents
 
