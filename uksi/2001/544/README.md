@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2025-12-10, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2025-12-16, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2025-12-10
+Source: https://www.legislation.gov.uk/uksi/2001/544/2025-12-16
 
 ## Contents
 
@@ -209,6 +209,19 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2025-12-10
 - [art. 63N Dormant account funds](article/63N.md)
 - [art. 63S Administering a benchmark](article/63S.md)
 - [art. 63T Administration of a benchmark by the FCA](article/63T.md)
+- [art. 63U ESG ratings](article/63U.md)
+- [art. 63V Regulated products and services](article/63V.md)
+- [art. 63W Unregulated benchmarks](article/63W.md)
+- [art. 63X Unregulated credit ratings](article/63X.md)
+- [art. 63Y Intra-group ratings](article/63Y.md)
+- [art. 63Z Private use](article/63Z.md)
+- [art. 63Z1 Ancillary non-commercial provision](article/63Z1.md)
+- [art. 63Z2 Public authorities, central banks and international organisations](article/63Z2.md)
+- [art. 63Z3 Accreditation or certification](article/63Z3.md)
+- [art. 63Z4 Regulatory or legal requirement](article/63Z4.md)
+- [art. 63Z5 Proxy advice](article/63Z5.md)
+- [art. 63Z6 Other exclusion](article/63Z6.md)
+- [art. 63Z7 Interpretation](article/63Z7.md)
 - [art. 72AA Managers of UK UCITS and AIFs](article/72AA.md)
 - [art. 72B Activities carried on by a provider of relevant goods or services](article/72B.md)
 - [art. 72C Provision of information on an incidental basis](article/72C.md)
