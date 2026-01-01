@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2025-12-16, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2026-01-01, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2025-12-16
+Source: https://www.legislation.gov.uk/uksi/2001/544/2026-01-01
 
 ## Contents
 
@@ -232,6 +232,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2025-12-16
 - [art. 72H Insolvency practitioners](article/72H.md)
 - [art. 72I Registered consumer buy-to-let mortgage firms](article/72I.md)
 - [art. 72J Persons seeking to use the exemption under Article 2.1(j) of the markets in financial instruments directive](article/72J.md)
+- [art. 72ZA Swiss mutual recognition firms](article/72ZA.md)
 - [art. 74A Electronic money](article/74A.md)
 - [art. 77A Alternative finance investment bonds](article/77A.md)
 - [art. 82A Greenhouse gas emissions allowances](article/82A.md)
