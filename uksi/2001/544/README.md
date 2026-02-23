@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2026-01-19, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2026-02-23, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2026-01-19
+Source: https://www.legislation.gov.uk/uksi/2001/544/2026-02-23
 
 ## Contents
 
@@ -60,7 +60,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2026-01-19
 - [art. 52 Establishing etc. a pension scheme](article/52.md)
 - [art. 53 Advising on investments](article/53.md)
 - [art. 54 Advice given in newspapers etc.](article/54.md)
-- [art. 55 Other exclusions](article/55.md)
+- [art. 55 Other exclusions etc.](article/55.md)
 - [art. 56 Advice on syndicate participation at Lloyd’s](article/56.md)
 - [art. 57 Managing the underwriting capacity of a Lloyd’s syndicate](article/57.md)
 - [art. 58 Arranging deals in contracts of insurance written at Lloyd’s](article/58.md)
@@ -167,6 +167,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2026-01-19
 - [art. 53E Advising on conversion or transfer of pension benefits](article/53E.md)
 - [art. 54A Advice given in the course of administration by authorised person](article/54A.md)
 - [art. 54B Advice given by reason of providing pensions guidance ...](article/54B.md)
+- [art. 55A Providing Targeted Support](article/55A.md)
 - [art. 58A ... Managers of UCITS and AIFs](article/58A.md)
 - [art. 60A ...Managers of UCITS and AIFs](article/60A.md)
 - [art. 60AA Insolvency practitioners](article/60AA.md)
