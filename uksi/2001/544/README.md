@@ -2,9 +2,9 @@
 
 S.I. 2001/544. Made 2001-02-26.
 
-The files here are the text legislation.gov.uk publishes as in force from 2026-02-23, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2026-02-25, one file per provision. Earlier versions, from 2001-02-26, are in the history before it: `git log -- uksi/2001/544` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/544/2026-02-23
+Source: https://www.legislation.gov.uk/uksi/2001/544/2026-02-25
 
 ## Contents
 
@@ -100,6 +100,8 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2026-02-23
 - [art. 95 Exclusion from record where not fit and proper to carry on insurance distribution activities](article/95.md)
 - [art. 96 Exclusion from the record where FCA has exercised its powers under Part XX of the Act](article/96.md)
 - [art. 97 Disapplication of section 49(2) of the Act](article/97.md)
+- [art. 98 Application of section 137B of the Act to backing assets for qualifying stablecoin](article/98.md)
+- [art. 99 Application of section 137B of the Act to safeguarding of qualifying cryptoassets](article/99.md)
 - [art. 12A ...Managers of UCITS and AIFs](article/12A.md)
 - [art. 12B Transformer vehicles: insurance risk transformation](article/12B.md)
 - [art. 13A Transformer vehicles: insurance risk transformation](article/13A.md)
@@ -244,6 +246,8 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2026-02-23
 - [art. 88C Regulated sale and rent back agreements](article/88C.md)
 - [art. 88D Credit agreement](article/88D.md)
 - [art. 88E Consumer hire agreement](article/88E.md)
+- [art. 88F Qualifying cryptoassets](article/88F.md)
+- [art. 88G Qualifying stablecoin](article/88G.md)
 - [art. 89A Providing credit information services](article/89A.md)
 - [art. 89B Providing credit references](article/89B.md)
 - [art. 89BA Operating a pensions dashboard service](article/89BA.md)
@@ -272,6 +276,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2026-02-23
 - [art. 9AA ...Managers of UCITS and AIFs](article/9AA.md)
 - [art. 9AB Funds received for payment services](article/9AB.md)
 - [art. 9AC Local authorities](article/9AC.md)
+- [art. 9AZA Sums in exchange for qualifying stablecoin](article/9AZA.md)
 - [art. 9B Issuing electronic money](article/9B.md)
 - [art. 9BA](article/9BA.md)
 - [art. 9C Persons certified as small issuers etc.](article/9C.md)
@@ -283,6 +288,31 @@ Source: https://www.legislation.gov.uk/uksi/2001/544/2026-02-23
 - [art. 9I False claims to be a certified person](article/9I.md)
 - [art. 9J Exclusion of electronic money from the compensation scheme](article/9J.md)
 - [art. 9K Record of certified persons](article/9K.md)
+- [art. 9M Issuing qualifying stablecoin](article/9M.md)
+- [art. 9N Safeguarding of qualifying cryptoassets and relevant specified investment cryptoassets](article/9N.md)
+- [art. 9O Article 9N exclusion: group activity](article/9O.md)
+- [art. 9P Article 9N exclusion:introductions](article/9P.md)
+- [art. 9Q Article 9N exclusion: temporary settlement arrangements](article/9Q.md)
+- [art. 9R Article 9N exclusion: other exclusions](article/9R.md)
+- [art. 9S Operating a qualifying cryptoasset trading platform](article/9S.md)
+- [art. 9T Dealing in qualifying cryptoassets as principal](article/9T.md)
+- [art. 9U Article 9T exclusion:absence of holding out etc.](article/9U.md)
+- [art. 9V Article 9T exclusion: other exclusions](article/9V.md)
+- [art. 9W Dealing in qualifying cryptoassets as agent](article/9W.md)
+- [art. 9X Article 9W: exclusions](article/9X.md)
+- [art. 9Y Arranging deals in qualifying cryptoassets](article/9Y.md)
+- [art. 9Z Article 9Y exclusion: arrangements not causing a deal](article/9Z.md)
+- [art. 9Z1 Article 9Y exclusion: introducing](article/9Z1.md)
+- [art. 9Z10 Activities carried on for the sale of goods or supply of services](article/9Z10.md)
+- [art. 9Z11 Activities incidental to the carrying on of a profession or business](article/9Z11.md)
+- [art. 9Z2 Article 9Y exclusion: enabling parties to communicate](article/9Z2.md)
+- [art. 9Z3 Article 9Y exclusion: arranging transactions to which the arranger is a party](article/9Z3.md)
+- [art. 9Z4 Article 9Y exclusion: trustees, nominees and personal representatives](article/9Z4.md)
+- [art. 9Z5 Article 9Y: other exclusions](article/9Z5.md)
+- [art. 9Z6 Qualifying cryptoasset staking](article/9Z6.md)
+- [art. 9Z7 Article 9Z6 exclusion: introducing](article/9Z7.md)
+- [art. 9Z8 Article 9Z6 exclusion: enabling parties to communicate](article/9Z8.md)
+- [art. 9Z9 Article 9Z6 exclusion: technical services exclusion](article/9Z9.md)
 - [Sch. 1, para. 1 Accident](schedule/1/paragraph/1.md)
 - [Sch. 1, para. 2 Sickness](schedule/1/paragraph/2.md)
 - [Sch. 1, para. 3 Land vehicles](schedule/1/paragraph/3.md)
