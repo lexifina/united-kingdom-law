@@ -2,9 +2,9 @@
 
 S.I. 2006/213. Made 2006-02-02.
 
-The files here are the text legislation.gov.uk publishes as in force from 2025-10-21, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2026-03-15, one file per provision. Earlier versions, from 2006-02-02, are in the history before it: `git log -- uksi/2006/213` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2006/213/2025-10-21
+Source: https://www.legislation.gov.uk/uksi/2006/213/2026-03-15
 
 ## Contents
 
@@ -314,6 +314,8 @@ Source: https://www.legislation.gov.uk/uksi/2006/213/2025-10-21
 - [Sch. 5, para. 72](schedule/5/paragraph/72.md)
 - [Sch. 5, para. 73](schedule/5/paragraph/73.md)
 - [Sch. 5, para. 74](schedule/5/paragraph/74.md)
+- [Sch. 5, para. 75](schedule/5/paragraph/75.md)
+- [Sch. 5, para. 76](schedule/5/paragraph/76.md)
 - [Sch. 5, para. 27A](schedule/5/paragraph/27A.md)
 - [Sch. 5, para. 28A](schedule/5/paragraph/28A.md)
 - [Sch. 5, para. 2A](schedule/5/paragraph/2A.md)
