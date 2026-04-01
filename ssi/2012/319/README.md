@@ -2,9 +2,9 @@
 
 S.S.I. 2012/319. Made 2012-11-21.
 
-The files here are the text legislation.gov.uk publishes as in force from 2026-03-15, one file per provision. Earlier versions, from 2012-11-21, are in the history before it: `git log -- ssi/2012/319` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2026-04-01, one file per provision. Earlier versions, from 2012-11-21, are in the history before it: `git log -- ssi/2012/319` lists them.
 
-Source: https://www.legislation.gov.uk/ssi/2012/319/2026-03-15
+Source: https://www.legislation.gov.uk/ssi/2012/319/2026-04-01
 
 ## Contents
 
@@ -176,6 +176,7 @@ Source: https://www.legislation.gov.uk/ssi/2012/319/2026-03-15
 - [Sch. 4, para. 30J](schedule/4/paragraph/30J.md)
 - [Sch. 4, para. 30K](schedule/4/paragraph/30K.md)
 - [Sch. 4, para. 30L](schedule/4/paragraph/30L.md)
+- [Sch. 4, para. 30M](schedule/4/paragraph/30M.md)
 - [Sch. 5, para. 1](schedule/5/paragraph/1.md)
 - [Sch. 5, para. 2](schedule/5/paragraph/2.md)
 - [Sch. 5, para. 3](schedule/5/paragraph/3.md)
