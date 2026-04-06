@@ -2,9 +2,9 @@
 
 S.I. 2008/794. Made 2008-03-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2026-03-15, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2026-04-06, one file per provision. Earlier versions, from 2008-03-25, are in the history before it: `git log -- uksi/2008/794` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2008/794/2026-03-15
+Source: https://www.legislation.gov.uk/uksi/2008/794/2026-04-06
 
 ## Contents
 
@@ -193,7 +193,10 @@ Source: https://www.legislation.gov.uk/uksi/2008/794/2026-03-15
 - [Sch. 4, para. 11](schedule/4/paragraph/11.md)
 - [Sch. 4, para. 12](schedule/4/paragraph/12.md)
 - [Sch. 4, para. 13](schedule/4/paragraph/13.md)
+- [Sch. 4, para. 12A](schedule/4/paragraph/12A.md)
+- [Sch. 4, para. 13A](schedule/4/paragraph/13A.md)
 - [Sch. 4, para. 1n1](schedule/4/paragraph/1n1.md)
+- [Sch. 4, para. A1](schedule/4/paragraph/A1.md)
 - [Sch. 6, para. 1](schedule/6/paragraph/1.md)
 - [Sch. 6, para. 2 Remunerative work](schedule/6/paragraph/2.md)
 - [Sch. 6, para. 3 Previous entitlement to other income-related benefits](schedule/6/paragraph/3.md)
