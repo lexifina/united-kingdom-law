@@ -2,9 +2,9 @@
 
 S.I. 2013/376. Made 2013-02-25.
 
-The files here are the text legislation.gov.uk publishes as in force from 2026-03-15, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2026-04-06, one file per provision. Earlier versions, from 2013-02-25, are in the history before it: `git log -- uksi/2013/376` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2013/376/2026-03-15
+Source: https://www.legislation.gov.uk/uksi/2013/376/2026-04-06
 
 ## Contents
 
@@ -128,9 +128,9 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2026-03-15
 - [reg. 119 Recoverability of hardship payments](regulation/119.md)
 - [reg. 21A Assessment period cycle to remain the same following change in the first date of entitlement](regulation/21A.md)
 - [reg. 22A Apportionment where re-claim delayed after loss of employment](regulation/22A.md)
-- [reg. 24A Availability of the child element where maximum exceeded](regulation/24A.md)
-- [reg. 24B Order of children and qualifying young persons](regulation/24B.md)
+- [reg. 27A Meaning of “pre-2026 claimant”](regulation/27A.md)
 - [reg. 34A Charges attributable to an assessment period](regulation/34A.md)
+- [reg. 40A Severe conditions criteria claimant](regulation/40A.md)
 - [reg. 4A Responsibility for children looked after by a local authority](regulation/4A.md)
 - [reg. 54A Surplus earnings](regulation/54A.md)
 - [reg. 57A Unused losses](regulation/57A.md)
@@ -247,9 +247,8 @@ Source: https://www.legislation.gov.uk/uksi/2013/376/2026-03-15
 - [Sch. 11, para. 1 Moving an ESA sanction to UC](schedule/11/paragraph/1.md)
 - [Sch. 11, para. 2 Moving a JSA sanction to UC](schedule/11/paragraph/2.md)
 - [Sch. 11, para. 3 Effect of ESA or JSA sanction on escalation of UC sanction](schedule/11/paragraph/3.md)
-- [Sch. 12, para. 1 Introduction](schedule/12/paragraph/1.md)
-- [Sch. 12, para. 2 Multiple births](schedule/12/paragraph/2.md)
-- [Sch. 12, para. 3 Adoptions](schedule/12/paragraph/3.md)
-- [Sch. 12, para. 4 Non-parental caring arrangements](schedule/12/paragraph/4.md)
-- [Sch. 12, para. 5 Non-consensual conception](schedule/12/paragraph/5.md)
-- [Sch. 12, para. 6 Continuation of existing exception in a subsequent award](schedule/12/paragraph/6.md)
+- [Sch. 5A, para. 1 Further circumstances in which a claimant with limited capability for work and work-related activity is a “pre-2026 claimant” for the purposes of regulation 27](schedule/5A/paragraph/1.md)
+- [Sch. 5A, para. 2 Claimant is awaiting assessment under Part 5 before 6th April 2026](schedule/5A/paragraph/2.md)
+- [Sch. 5A, para. 3 Claimant with limited capability for work is awaiting reassessment under Part 5 before 6th April 2026](schedule/5A/paragraph/3.md)
+- [Sch. 5A, para. 4 Claimant with limited capability for work and work-related activity whose award does not include the LCWRA element on 6th April 2026](schedule/5A/paragraph/4.md)
+- [Sch. 5A, para. 5 Claimant entitled to an employment and support allowance before 6th April 2026](schedule/5A/paragraph/5.md)
