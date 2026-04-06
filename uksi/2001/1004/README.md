@@ -2,9 +2,9 @@
 
 S.I. 2001/1004. Made 2001-03-15.
 
-The files here are the text legislation.gov.uk publishes as in force from 2026-03-15, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2026-04-06, one file per provision. Earlier versions, from 2001-03-15, are in the history before it: `git log -- uksi/2001/1004` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2001/1004/2026-03-15
+Source: https://www.legislation.gov.uk/uksi/2001/1004/2026-04-06
 
 ## Contents
 
@@ -142,7 +142,7 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2026-03-15
 - [reg. 145 Condition as to residence or presence in Great Britain or Northern Ireland](regulation/145.md)
 - [reg. 146 Payment of contributions for periods abroad](regulation/146.md)
 - [reg. 147 Class 2 and Class 3 contributions for periods abroad](regulation/147.md)
-- [reg. 148 Conditions of payment of Class 2 or Class 3 contributions for periods abroad](regulation/148.md)
+- [reg. 148 Conditions of payment of ... Class 3 contributions for periods abroad](regulation/148.md)
 - [reg. 149 Interpretation](regulation/149.md)
 - [reg. 150 Certain volunteer development workers to be self-employed earners](regulation/150.md)
 - [reg. 151 Option to pay Class 2 contributions](regulation/151.md)
@@ -258,6 +258,8 @@ Source: https://www.legislation.gov.uk/uksi/2001/1004/2026-03-15
 - [Sch. 3, para. 7E Van fuel](schedule/3/paragraph/7E.md)
 - [Sch. 3, para. 8A Amounts exempted from income tax under section 289A of ITEPA 2003](schedule/3/paragraph/8A.md)
 - [Sch. 3, para. 8B Payments exempted from income tax under section 299B of ITEPA 2003](schedule/3/paragraph/8B.md)
+- [Sch. 3, para. 8C Payments exempted from income tax under section 316ZA of ITEPA 2003](schedule/3/paragraph/8C.md)
+- [Sch. 3, para. 8D Payments exempted from income tax under section 320D of ITEPA 2003](schedule/3/paragraph/8D.md)
 - [Sch. 3, para. 1 Introduction](schedule/3/part/I/paragraph/1.md)
 - [Sch. 3, para. 2 Interpretation](schedule/3/part/I/paragraph/2.md)
 - [Sch. 3, para. 1 Certain payments in kind to be disregarded](schedule/3/part/II/paragraph/1.md)
