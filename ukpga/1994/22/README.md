@@ -2,9 +2,11 @@
 
 1994 c. 22. Enacted 1994-07-05.
 
-The files here are the text legislation.gov.uk publishes as in force from 2026-03-18, one file per provision. Earlier versions, from 1994-09-01, are in the history before it: `git log -- ukpga/1994/22` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2026-07-15, one file per provision. This is the oldest version in this history; earlier versions are not here yet.
 
-Source: https://www.legislation.gov.uk/ukpga/1994/22/2026-03-18
+legislation.gov.uk lists 16 changes to this Act that it had not yet applied to the text: https://www.legislation.gov.uk/changes/affected/ukpga/1994/22
+
+Source: https://www.legislation.gov.uk/ukpga/1994/22/2026-07-15
 
 ## Contents
 
@@ -405,7 +407,3 @@ Source: https://www.legislation.gov.uk/ukpga/1994/22/2026-03-18
   - Part I Repeals
   - Part II Revocations
 - TABLE OF DERIVATIONS
-  - [Sch. 2 para. 4](schedule/2/paragraph/4.md)
-  - [Sch. 2 para. 4](schedule/2/paragraph/4.md)
-  - [Sch. 2 para. 5](schedule/2/paragraph/5.md)
-  - [Sch. 2 para. 5](schedule/2/paragraph/5.md)
