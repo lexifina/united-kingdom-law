@@ -2,9 +2,9 @@
 
 S.I. 2002/1792. Made 2002-07-11.
 
-The files here are the text legislation.gov.uk publishes as in force from 2026-04-06, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2026-07-16, one file per provision. Earlier versions, from 2002-07-11, are in the history before it: `git log -- uksi/2002/1792` lists them.
 
-Source: https://www.legislation.gov.uk/uksi/2002/1792/2026-04-06
+Source: https://www.legislation.gov.uk/uksi/2002/1792/2026-07-16
 
 ## Contents
 
@@ -126,6 +126,7 @@ Source: https://www.legislation.gov.uk/uksi/2002/1792/2026-04-06
 - [Sch. V, para. 1A](schedule/V/paragraph/1A.md)
 - [Sch. V, para. 20A](schedule/V/paragraph/20A.md)
 - [Sch. V, para. 20AA](schedule/V/paragraph/20AA.md)
+- [Sch. V, para. 20AB](schedule/V/paragraph/20AB.md)
 - [Sch. V, para. 20B](schedule/V/paragraph/20B.md)
 - [Sch. V, para. 23A](schedule/V/paragraph/23A.md)
 - [Sch. V, para. 23AA](schedule/V/paragraph/23AA.md)
