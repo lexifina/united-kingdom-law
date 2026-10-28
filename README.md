@@ -66,6 +66,8 @@ Others have kept law in git before. [c3e/grundgesetz](https://github.com/c3e/gru
 
 `tools/ukhistory.py` builds the history. It uses only the Python standard library, and it is the same code that produces the data behind the reader. `python tools/ukhistory.py build` reads every point-in-time version and the changes register from legislation.gov.uk and writes `data/history.json`. `python tools/ukhistory.py repo --repo <dir>` writes the commits. The build is deterministic: the same data gives the same commits. It is rebuilt when the data is updated, so the history may be rewritten.
 
+[RESEARCH.md](RESEARCH.md) has the research behind the design.
+
 Built by [Lexifina](https://lexifina.com). For corrections, open an issue.
 
 ## Licence
