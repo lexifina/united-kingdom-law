@@ -2,9 +2,9 @@
 
 S.S.I. 2012/319. Made 2012-11-21.
 
-The files here are the text legislation.gov.uk publishes as in force from 2026-04-01, one file per provision. Earlier versions, from 2012-11-21, are in the history before it: `git log -- ssi/2012/319` lists them.
+The files here are the text legislation.gov.uk publishes as in force from 2026-11-06, one file per provision. Earlier versions, from 2012-11-21, are in the history before it: `git log -- ssi/2012/319` lists them.
 
-Source: https://www.legislation.gov.uk/ssi/2012/319/2026-04-01
+Source: https://www.legislation.gov.uk/ssi/2012/319/2026-11-06
 
 ## Contents
 
@@ -113,7 +113,6 @@ Source: https://www.legislation.gov.uk/ssi/2012/319/2026-04-01
 - [Sch. 3, para. 4](schedule/3/paragraph/4.md)
 - [Sch. 3, para. 5](schedule/3/paragraph/5.md)
 - [Sch. 3, para. 6](schedule/3/paragraph/6.md)
-- [Sch. 3, para. 7](schedule/3/paragraph/7.md)
 - [Sch. 3, para. 8](schedule/3/paragraph/8.md)
 - [Sch. 3, para. 9](schedule/3/paragraph/9.md)
 - [Sch. 3, para. 10](schedule/3/paragraph/10.md)
