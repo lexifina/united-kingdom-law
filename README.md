@@ -83,7 +83,7 @@ Others have kept law in git before. [c3e/grundgesetz](https://github.com/c3e/gru
 
 `tools/ukhistory.py` builds the history. It uses only the Python standard library, and it is the same code that produces the data behind the reader. `python tools/ukhistory.py build` reads every point-in-time version and the changes register from legislation.gov.uk and writes `data/history.json`. `python tools/ukhistory.py repo --repo <dir>` writes the commits. The build is deterministic: the same data gives the same commits. It is rebuilt when the data is updated, so the history may be rewritten.
 
-[RESEARCH.md](RESEARCH.md) has the research behind the design.
+[REPRODUCE.md](REPRODUCE.md) records exactly how the history was made: the sources, every command, the software, the decisions made by hand, and what the AI model that built it did and did not do. [RESEARCH.md](RESEARCH.md) has the research behind the design.
 
 Built by [Lexifina](https://lexifina.com). For corrections, open an issue.
 
@@ -92,3 +92,14 @@ Built by [Lexifina](https://lexifina.com). For corrections, open an issue.
 © Crown and database right. Derived from content available under the Open Government Licence v3.0 from legislation.gov.uk. This history is not endorsed by The National Archives or legislation.gov.uk.
 
 The history, commit messages and README are released under [CC BY 4.0](LICENSE.md), and `tools/ukhistory.py` under the MIT licence.
+
+## More
+
+From [lexifina/global-law](https://github.com/lexifina/global-law):
+
+- [FEATURES.md](https://github.com/lexifina/global-law/blob/main/FEATURES.md): every feature, and what every corpus must support (`git blame`, `law.py`, the MCP tools)
+- [FAQ.md](https://github.com/lexifina/global-law/blob/main/FAQ.md): questions and answers · [CONTRIBUTING.md](https://github.com/lexifina/global-law/blob/main/CONTRIBUTING.md): proposing changes · [MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md): the MCP server · [REPRODUCE.md](https://github.com/lexifina/global-law/blob/main/REPRODUCE.md): how it was built · [CHANGELOG.md](https://github.com/lexifina/global-law/blob/main/CHANGELOG.md)
+- [FRESHNESS.md](https://github.com/lexifina/global-law/blob/main/FRESHNESS.md): how current each corpus is · [Monitoring](https://github.com/lexifina/global-law/tree/main/monitoring): whether updates are running · [WATCHING.md](https://github.com/lexifina/global-law/blob/main/WATCHING.md): how each official source is watched for changes
+- [performance/](https://github.com/lexifina/global-law/tree/main/performance): how fast the tools are, measured
+- [visualisations/](https://github.com/lexifina/global-law/tree/main/visualisations): charts and bridges across the world's law
+- [Vulnerabilities](https://github.com/lexifina/global-law/tree/main/vulnerabilities): mistakes in legislation as published
