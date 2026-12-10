@@ -103,12 +103,14 @@ changed there.
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
-The goal was to build a git history of UK law with proper dates, after researching projects such as c3e/grundgesetz,
-using the data Lexifina already had, with a public repository and a reader on lexifina.com.
+The goal was to build a git history of UK law with proper dates, after researching projects such as c3e/grundgesetz, using the data
+Lexifina already had, with a public repository and a reader on lexifina.com.
 
 The model:
 
-- The findings are in the next section.
+- **Researched the prior art.** It did this with the same model, which read the
+  repositories, their commits through the GitHub API, and legislation.gov.uk's documentation. The findings are in
+  the next section.
 - **Read the legislation.gov.uk XML** to work out how versions, changes and dates are recorded.
 - **Wrote all the code and text in this repository:** `tools/ukhistory.py`, `tools/test_ukhistory.py`, the README,
   this file and the licence file, and chose the design described in them.
