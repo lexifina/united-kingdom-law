@@ -1071,6 +1071,933 @@
    "supersedes": "fcdaa645adf188c03a15e1f37219d155019174f5",
    "reason": "the text in force now, restored at the tip after the corrections to earlier versions",
    "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "a8b0e0846e23fc948b7958ab6779664a92b391a9",
+   "path": "ukpga/1994/22",
+   "in_force": "1994-09-01",
+   "corrects": "ukpga/1994/22 ..1994-08-31",
+   "supersedes": "none",
+   "reason": "earlier versions found later: the history holds no text of this Act before 1994-09-01",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "a55c39ae0b438409029c4c5a819ecc512e54642c",
+   "path": "ukpga/1994/22",
+   "in_force": "1994-09-01",
+   "corrects": "ukpga/1994/22 1994-09-01..1994-09-01",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1994-09-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "31254bbd501d071964221b19f5c8a54e6246e139",
+   "path": "ukpga/1994/22",
+   "in_force": "1994-09-02",
+   "corrects": "ukpga/1994/22 1994-09-02..1994-11-29",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1994-09-02, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "817aacc4a175221f40010f05598a05e672ef4256",
+   "path": "ukpga/1994/22",
+   "in_force": "1994-11-30",
+   "corrects": "ukpga/1994/22 1994-11-30..1995-04-30",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1994-11-30, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "517a8faf73044f09f6d8fb6b1905cbba5f6d9e00",
+   "path": "ukpga/1994/22",
+   "in_force": "1995-05-01",
+   "corrects": "ukpga/1994/22 1995-05-01..1995-06-30",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1995-05-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "4a057aed4da07d7567be2a1e67bea2daf0e1a4c4",
+   "path": "ukpga/1994/22",
+   "in_force": "1995-07-01",
+   "corrects": "ukpga/1994/22 1995-07-01..1995-11-27",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1995-07-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "773844b63ae6c40e8dd7f2bc271f24643bcbc544",
+   "path": "ukpga/1994/22",
+   "in_force": "1995-11-28",
+   "corrects": "ukpga/1994/22 1995-11-28..1996-01-23",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1995-11-28, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "b714da755b6d601c6dd1c41960663e325340325a",
+   "path": "ukpga/1994/22",
+   "in_force": "1996-01-24",
+   "corrects": "ukpga/1994/22 1996-01-24..1996-03-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1996-01-24, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "184f9ec0e93290d04f2fce8b62300f6276eaa14e",
+   "path": "ukpga/1994/22",
+   "in_force": "1996-04-01",
+   "corrects": "ukpga/1994/22 1996-04-01..1996-04-28",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1996-04-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "0f5da1253ed4501580944bb53c14343e8d299718",
+   "path": "ukpga/1994/22",
+   "in_force": "1996-04-29",
+   "corrects": "ukpga/1994/22 1996-04-29..1996-05-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1996-04-29, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "9835ce8383dfcfb1fc2c4acdafe75278cb0a5601",
+   "path": "ukpga/1994/22",
+   "in_force": "1996-06-01",
+   "corrects": "ukpga/1994/22 1996-06-01..1996-09-01",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1996-06-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "4774af793980b04bc91bcb59f5c0ef4b15dae235",
+   "path": "ukpga/1994/22",
+   "in_force": "1996-09-02",
+   "corrects": "ukpga/1994/22 1996-09-02..1997-01-30",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1996-09-02, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "0c354db53fe056ba5c24c5787f93beafd757eb48",
+   "path": "ukpga/1994/22",
+   "in_force": "1997-01-31",
+   "corrects": "ukpga/1994/22 1997-01-31..1997-03-18",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1997-01-31, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "31cc7be46dcf61517b29988ce38db35151adb186",
+   "path": "ukpga/1994/22",
+   "in_force": "1997-03-19",
+   "corrects": "ukpga/1994/22 1997-03-19..1997-07-30",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1997-03-19, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "00a3c6b0d7ccaf684d3ca6a88e4a56da9077d9ce",
+   "path": "ukpga/1994/22",
+   "in_force": "1997-07-31",
+   "corrects": "ukpga/1994/22 1997-07-31..1997-10-07",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1997-07-31, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "7c21ec9a0080b4e568ff9cdc9dd28d6ab91fc5f4",
+   "path": "ukpga/1994/22",
+   "in_force": "1997-10-08",
+   "corrects": "ukpga/1994/22 1997-10-08..1998-03-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1997-10-08, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "a35076606b247cf92fbd9572febe25820e5d326c",
+   "path": "ukpga/1994/22",
+   "in_force": "1998-04-01",
+   "corrects": "ukpga/1994/22 1998-04-01..1998-07-30",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1998-04-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "53f34d012dc80137247a35dc3deeeaeb84834bb7",
+   "path": "ukpga/1994/22",
+   "in_force": "1998-07-31",
+   "corrects": "ukpga/1994/22 1998-07-31..1998-08-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1998-07-31, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "283e8cded39411e2a0abb77e81dc055c83459fec",
+   "path": "ukpga/1994/22",
+   "in_force": "1998-09-01",
+   "corrects": "ukpga/1994/22 1998-09-01..1998-12-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1998-09-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "38ccdee341521410fd9d9227f0e947a69a3f45c9",
+   "path": "ukpga/1994/22",
+   "in_force": "1999-01-01",
+   "corrects": "ukpga/1994/22 1999-01-01..1999-03-09",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1999-01-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "3749665faa86b0df1137dfe9fc41c1ebf37a382d",
+   "path": "ukpga/1994/22",
+   "in_force": "1999-03-10",
+   "corrects": "ukpga/1994/22 1999-03-10..1999-07-26",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1999-03-10, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "937ca4c614bc65c02e2c9e475cc416325a4d9d69",
+   "path": "ukpga/1994/22",
+   "in_force": "1999-07-27",
+   "corrects": "ukpga/1994/22 1999-07-27..1999-09-05",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1999-07-27, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "4301a009aff4d4ac6930717ac6e6671146c9840d",
+   "path": "ukpga/1994/22",
+   "in_force": "1999-09-06",
+   "corrects": "ukpga/1994/22 1999-09-06..1999-10-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1999-09-06, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "217a768a184bf01e0ace4ffac9513df9518576a1",
+   "path": "ukpga/1994/22",
+   "in_force": "1999-11-01",
+   "corrects": "ukpga/1994/22 1999-11-01..2000-02-07",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 1999-11-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "5f6db9ebbb20caadc88c97f80bab0d197a685636",
+   "path": "ukpga/1994/22",
+   "in_force": "2000-02-08",
+   "corrects": "ukpga/1994/22 2000-02-08..2000-07-27",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2000-02-08, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "8c594db61f130fc2c7bc7d077e0b10a82b42caba",
+   "path": "ukpga/1994/22",
+   "in_force": "2000-07-28",
+   "corrects": "ukpga/1994/22 2000-07-28..2000-08-24",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2000-07-28, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "e552e115b271754d96833dc1a7ed7202c29c4cf9",
+   "path": "ukpga/1994/22",
+   "in_force": "2000-08-25",
+   "corrects": "ukpga/1994/22 2000-08-25..2001-03-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2000-08-25, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "2727837aad7982308d473949132f75e5ee9a656f",
+   "path": "ukpga/1994/22",
+   "in_force": "2001-04-01",
+   "corrects": "ukpga/1994/22 2001-04-01..2001-05-10",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2001-04-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "2fbe1cbfdb1fdb41a1ca0a8947d8f8899808471f",
+   "path": "ukpga/1994/22",
+   "in_force": "2001-05-11",
+   "corrects": "ukpga/1994/22 2001-05-11..2001-06-30",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2001-05-11, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "a5511fe64c6c3641eb0ff4f19025f4451f39a9d6",
+   "path": "ukpga/1994/22",
+   "in_force": "2001-07-01",
+   "corrects": "ukpga/1994/22 2001-07-01..2002-07-23",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2001-07-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "9d6b607fe2798ca45a14be00124796f3dab3303e",
+   "path": "ukpga/1994/22",
+   "in_force": "2002-07-24",
+   "corrects": "ukpga/1994/22 2002-07-24..2002-09-16",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2002-07-24, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "09d4e4e24a5aab3a4658a79cc11943f143964b6a",
+   "path": "ukpga/1994/22",
+   "in_force": "2002-09-17",
+   "corrects": "ukpga/1994/22 2002-09-17..2002-10-09",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2002-09-17, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "e7c78526e28497f0f2b35d55d21fb25dceec27ff",
+   "path": "ukpga/1994/22",
+   "in_force": "2002-10-10",
+   "corrects": "ukpga/1994/22 2002-10-10..2003-04-05",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2002-10-10, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "503bd4f89b59393467f3db9f3b269c487a54035a",
+   "path": "ukpga/1994/22",
+   "in_force": "2003-04-06",
+   "corrects": "ukpga/1994/22 2003-04-06..2003-07-09",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2003-04-06, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "df344b1e1d0df0fd8871009adb75adbefda181a2",
+   "path": "ukpga/1994/22",
+   "in_force": "2003-07-10",
+   "corrects": "ukpga/1994/22 2003-07-10..2003-07-24",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2003-07-10, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "136160f4468cb5958c8b144a13f033d2eecbc079",
+   "path": "ukpga/1994/22",
+   "in_force": "2003-07-25",
+   "corrects": "ukpga/1994/22 2003-07-25..2003-07-27",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2003-07-25, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "7dc3493299d1bfc914ca91813f40ac72f05c7a21",
+   "path": "ukpga/1994/22",
+   "in_force": "2003-07-28",
+   "corrects": "ukpga/1994/22 2003-07-28..2003-11-29",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2003-07-28, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "94718ea9ef12397a10e6b13a55bc2cd2b31dd259",
+   "path": "ukpga/1994/22",
+   "in_force": "2003-11-30",
+   "corrects": "ukpga/1994/22 2003-11-30..2003-12-18",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2003-11-30, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "d5e42162bd1f32e91f7fa705dbeaf463d2a2df9b",
+   "path": "ukpga/1994/22",
+   "in_force": "2003-12-19",
+   "corrects": "ukpga/1994/22 2003-12-19..2004-03-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2003-12-19, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "8b6bf1d1c56192c8aa058558f5434eb2270bdc8c",
+   "path": "ukpga/1994/22",
+   "in_force": "2004-04-01",
+   "corrects": "ukpga/1994/22 2004-04-01..2004-07-21",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2004-04-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "5419328d501389177072ee389d0bf6e0620e1c54",
+   "path": "ukpga/1994/22",
+   "in_force": "2004-07-22",
+   "corrects": "ukpga/1994/22 2004-07-22..2004-08-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2004-07-22, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "e7297e90760397a01885f0db33c64c3e9a4ecd27",
+   "path": "ukpga/1994/22",
+   "in_force": "2004-09-01",
+   "corrects": "ukpga/1994/22 2004-09-01..2004-09-30",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2004-09-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "27aaf96d83f20739f828c13da0942774e2398137",
+   "path": "ukpga/1994/22",
+   "in_force": "2004-10-01",
+   "corrects": "ukpga/1994/22 2004-10-01..2004-11-10",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2004-10-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "dc5cc46e1df8b8ce6c93d45756e1cde166a9d4e7",
+   "path": "ukpga/1994/22",
+   "in_force": "2004-11-11",
+   "corrects": "ukpga/1994/22 2004-11-11..2005-04-06",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2004-11-11, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "00b425dfc49759e74ed45ecd6daa58be99827b65",
+   "path": "ukpga/1994/22",
+   "in_force": "2005-04-07",
+   "corrects": "ukpga/1994/22 2005-04-07..2005-06-30",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2005-04-07, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "5a52f46018ed8738d33f01621adfa4da6d6b943d",
+   "path": "ukpga/1994/22",
+   "in_force": "2005-07-01",
+   "corrects": "ukpga/1994/22 2005-07-01..2005-07-19",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2005-07-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "c51afb5350452bb42cea4bae4bc7cb722955aebc",
+   "path": "ukpga/1994/22",
+   "in_force": "2005-07-20",
+   "corrects": "ukpga/1994/22 2005-07-20..2005-08-01",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2005-07-20, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "08a9eb7355c8df382cdcd2ccee4f444a346143ab",
+   "path": "ukpga/1994/22",
+   "in_force": "2005-08-02",
+   "corrects": "ukpga/1994/22 2005-08-02..2006-03-22",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2005-08-02, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "18fa9e086b70026ee1fdb064596aab263d2960a3",
+   "path": "ukpga/1994/22",
+   "in_force": "2006-03-23",
+   "corrects": "ukpga/1994/22 2006-03-23..2006-06-30",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2006-03-23, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "d58c27c0f1508cac9a2def6cc48a53a885413bfd",
+   "path": "ukpga/1994/22",
+   "in_force": "2006-07-01",
+   "corrects": "ukpga/1994/22 2006-07-01..2006-07-18",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2006-07-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "bc666f321c7428d539735c17ec856c90d5190313",
+   "path": "ukpga/1994/22",
+   "in_force": "2006-07-19",
+   "corrects": "ukpga/1994/22 2006-07-19..2007-02-07",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2006-07-19, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "4dc6ec5a541398bfcd38282bcd7a564aa75cfcd6",
+   "path": "ukpga/1994/22",
+   "in_force": "2007-02-08",
+   "corrects": "ukpga/1994/22 2007-02-08..2007-02-28",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2007-02-08, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "4e5463f476ec94f605559dd315a361693795f97d",
+   "path": "ukpga/1994/22",
+   "in_force": "2007-03-01",
+   "corrects": "ukpga/1994/22 2007-03-01..2007-07-18",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2007-03-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "3d4a307c35058f0edd30bf78831852ef6e9eaf47",
+   "path": "ukpga/1994/22",
+   "in_force": "2007-07-19",
+   "corrects": "ukpga/1994/22 2007-07-19..2008-07-20",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2007-07-19, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "e97bb04d3625637b3ec47947c1bce255eea06247",
+   "path": "ukpga/1994/22",
+   "in_force": "2008-07-21",
+   "corrects": "ukpga/1994/22 2008-07-21..2008-12-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2008-07-21, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "803509ced7159dfd96e3eec70a8335d9e713a0ed",
+   "path": "ukpga/1994/22",
+   "in_force": "2009-01-01",
+   "corrects": "ukpga/1994/22 2009-01-01..2009-03-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2009-01-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "6311b80a19fc2619904ba408791578f9eb5fad26",
+   "path": "ukpga/1994/22",
+   "in_force": "2009-04-01",
+   "corrects": "ukpga/1994/22 2009-04-01..2009-04-28",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2009-04-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "e63ad83f781cfc6b8541ccee892a618aff6f60cb",
+   "path": "ukpga/1994/22",
+   "in_force": "2009-04-29",
+   "corrects": "ukpga/1994/22 2009-04-29..2009-07-20",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2009-04-29, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "03fb5bd5343e1beb9d2af60bc780542dc3fa1c08",
+   "path": "ukpga/1994/22",
+   "in_force": "2009-07-21",
+   "corrects": "ukpga/1994/22 2009-07-21..2010-03-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2009-07-21, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "4eacd2fc449ecc399eeb4bc10e210b099021a413",
+   "path": "ukpga/1994/22",
+   "in_force": "2010-04-01",
+   "corrects": "ukpga/1994/22 2010-04-01..2010-04-07",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2010-04-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "3a25420720aa44fae4e09fb85e9599a7f3589d30",
+   "path": "ukpga/1994/22",
+   "in_force": "2010-04-08",
+   "corrects": "ukpga/1994/22 2010-04-08..2011-07-18",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2010-04-08, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "22f90c74beb617544ee0c5b6b054907446cdc5a3",
+   "path": "ukpga/1994/22",
+   "in_force": "2011-07-19",
+   "corrects": "ukpga/1994/22 2011-07-19..2012-06-30",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2011-07-19, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "4fd1d5a4b5798be4f3a87ade2fa879dfd26d6373",
+   "path": "ukpga/1994/22",
+   "in_force": "2012-07-01",
+   "corrects": "ukpga/1994/22 2012-07-01..2012-07-16",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2012-07-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "97d865b0ebcaae080c66edb03cbbe1093318d8bd",
+   "path": "ukpga/1994/22",
+   "in_force": "2012-07-17",
+   "corrects": "ukpga/1994/22 2012-07-17..2013-03-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2012-07-17, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "3c14df449effc1c206df39ddc44fced29f6cd7e9",
+   "path": "ukpga/1994/22",
+   "in_force": "2013-04-01",
+   "corrects": "ukpga/1994/22 2013-04-01..2013-04-07",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2013-04-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "c1e5253c3e537f0ad3aeb67dfbb8450096b843e7",
+   "path": "ukpga/1994/22",
+   "in_force": "2013-04-08",
+   "corrects": "ukpga/1994/22 2013-04-08..2013-07-16",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2013-04-08, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "1234dd10d54ed1814ef8fcfa3940363ed152410f",
+   "path": "ukpga/1994/22",
+   "in_force": "2013-07-17",
+   "corrects": "ukpga/1994/22 2013-07-17..2013-09-30",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2013-07-17, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "c4c5b0eb847a214705fc12ddde3d40005c934556",
+   "path": "ukpga/1994/22",
+   "in_force": "2013-10-01",
+   "corrects": "ukpga/1994/22 2013-10-01..2014-03-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2013-10-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "1e2a867dd5a124ce2aa3e31b9c219beaa59ff646",
+   "path": "ukpga/1994/22",
+   "in_force": "2014-04-01",
+   "corrects": "ukpga/1994/22 2014-04-01..2014-04-21",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2014-04-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "1f59bd38a521cbe26a4d1f3501b5a5f3ed84beee",
+   "path": "ukpga/1994/22",
+   "in_force": "2014-04-22",
+   "corrects": "ukpga/1994/22 2014-04-22..2014-07-16",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2014-04-22, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "cbe78de3aa809603ccbc36686355983c1539e0e8",
+   "path": "ukpga/1994/22",
+   "in_force": "2014-07-17",
+   "corrects": "ukpga/1994/22 2014-07-17..2014-09-30",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2014-07-17, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "b16ee690182fe66e81415896c23e378f68f8a954",
+   "path": "ukpga/1994/22",
+   "in_force": "2014-10-01",
+   "corrects": "ukpga/1994/22 2014-10-01..2015-03-25",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2014-10-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "0658cb7c0a78c1b2a424220b257bfcdda7b75388",
+   "path": "ukpga/1994/22",
+   "in_force": "2015-03-26",
+   "corrects": "ukpga/1994/22 2015-03-26..2015-03-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2015-03-26, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "a44ddf13e2b7c70bf125f4fd11a933a9db43653d",
+   "path": "ukpga/1994/22",
+   "in_force": "2015-04-01",
+   "corrects": "ukpga/1994/22 2015-04-01..2015-04-12",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2015-04-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "8589763fc9e64ee2fa9b1224ebbb2d69f8adfc09",
+   "path": "ukpga/1994/22",
+   "in_force": "2015-04-13",
+   "corrects": "ukpga/1994/22 2015-04-13..2015-11-17",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2015-04-13, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "d739b2c1a06f7dc657bf3fa5df593c7cf57f2413",
+   "path": "ukpga/1994/22",
+   "in_force": "2015-11-18",
+   "corrects": "ukpga/1994/22 2015-11-18..2016-03-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2015-11-18, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "a875a86bc44c0995675ffefbb660f3673de3ecd3",
+   "path": "ukpga/1994/22",
+   "in_force": "2016-04-01",
+   "corrects": "ukpga/1994/22 2016-04-01..2016-09-14",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2016-04-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "6fa37be0a78e7e66c282419e942391f7cde33595",
+   "path": "ukpga/1994/22",
+   "in_force": "2016-09-15",
+   "corrects": "ukpga/1994/22 2016-09-15..2016-12-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2016-09-15, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "b77cf037e0fb9fc46d9a435767854c459af0117f",
+   "path": "ukpga/1994/22",
+   "in_force": "2017-01-01",
+   "corrects": "ukpga/1994/22 2017-01-01..2017-03-09",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2017-01-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "7ade67181831230fec203a1324213a85b3d95bc5",
+   "path": "ukpga/1994/22",
+   "in_force": "2017-03-10",
+   "corrects": "ukpga/1994/22 2017-03-10..2017-03-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2017-03-10, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "c2ff5ce5eeaf1fa93aa2d9d59c6ee0e7f213a844",
+   "path": "ukpga/1994/22",
+   "in_force": "2017-04-01",
+   "corrects": "ukpga/1994/22 2017-04-01..2017-04-26",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2017-04-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "cb73dcf856fc0ab0d4cee0deaf48b82bd6539b8b",
+   "path": "ukpga/1994/22",
+   "in_force": "2017-04-27",
+   "corrects": "ukpga/1994/22 2017-04-27..2018-03-14",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2017-04-27, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "a02ed840c09e9af6312210c7a7d7580b6e9e1a69",
+   "path": "ukpga/1994/22",
+   "in_force": "2018-03-15",
+   "corrects": "ukpga/1994/22 2018-03-15..2018-07-18",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2018-03-15, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "cc034f294bfbd56348546b6ef0d95050d7246a88",
+   "path": "ukpga/1994/22",
+   "in_force": "2018-07-19",
+   "corrects": "ukpga/1994/22 2018-07-19..2019-02-11",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2018-07-19, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "d3765ba57636c8ee5f1f084e19930b36e03df8ba",
+   "path": "ukpga/1994/22",
+   "in_force": "2019-02-12",
+   "corrects": "ukpga/1994/22 2019-02-12..2020-03-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2019-02-12, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "7eb0f2653c948f796f2969db329b52f85d079a55",
+   "path": "ukpga/1994/22",
+   "in_force": "2020-04-01",
+   "corrects": "ukpga/1994/22 2020-04-01..2020-07-21",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2020-04-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "ca331d30db30c300d544f73242d519ca27277ce9",
+   "path": "ukpga/1994/22",
+   "in_force": "2020-07-22",
+   "corrects": "ukpga/1994/22 2020-07-22..2020-08-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2020-07-22, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "97374f681b95a97d1269d716f8ed4d399051f0d6",
+   "path": "ukpga/1994/22",
+   "in_force": "2020-09-01",
+   "corrects": "ukpga/1994/22 2020-09-01..2020-11-30",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2020-09-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "309f240e8f1149fbde3a80cb478f224a87e98d34",
+   "path": "ukpga/1994/22",
+   "in_force": "2020-12-01",
+   "corrects": "ukpga/1994/22 2020-12-01..2020-12-16",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2020-12-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "08a9a022e458310b1c22367f7816981155c7878f",
+   "path": "ukpga/1994/22",
+   "in_force": "2020-12-17",
+   "corrects": "ukpga/1994/22 2020-12-17..2020-12-30",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2020-12-17, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "9c11fc0e8f668f7baefaf9a74f59fcc56b24c42a",
+   "path": "ukpga/1994/22",
+   "in_force": "2020-12-31",
+   "corrects": "ukpga/1994/22 2020-12-31..2021-03-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2020-12-31, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "206625cf468afb4678a76ded2f316cf2461e04c3",
+   "path": "ukpga/1994/22",
+   "in_force": "2021-04-01",
+   "corrects": "ukpga/1994/22 2021-04-01..2021-07-25",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2021-04-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "f6796a3612d21c568fe3a1003978e17c0e2afe60",
+   "path": "ukpga/1994/22",
+   "in_force": "2021-07-26",
+   "corrects": "ukpga/1994/22 2021-07-26..2022-02-23",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2021-07-26, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "0597ac30b21f02b3dfe7b42348c054b8b46a2735",
+   "path": "ukpga/1994/22",
+   "in_force": "2022-02-24",
+   "corrects": "ukpga/1994/22 2022-02-24..2022-03-20",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2022-02-24, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "5b4117dba94a56a6c910691296515c05ec8ae3e0",
+   "path": "ukpga/1994/22",
+   "in_force": "2022-03-21",
+   "corrects": "ukpga/1994/22 2022-03-21..2022-03-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2022-03-21, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "ae9d7057e24b5b89bf7cd29b63af79f9bda0ca7b",
+   "path": "ukpga/1994/22",
+   "in_force": "2022-04-01",
+   "corrects": "ukpga/1994/22 2022-04-01..2023-03-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2022-04-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "f94a2ba7aa62a9716d83525dffa83598acfa797a",
+   "path": "ukpga/1994/22",
+   "in_force": "2023-04-01",
+   "corrects": "ukpga/1994/22 2023-04-01..2023-07-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2023-04-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "0206396db869e97ad4b3392f36edc66bf122258f",
+   "path": "ukpga/1994/22",
+   "in_force": "2023-08-01",
+   "corrects": "ukpga/1994/22 2023-08-01..2024-02-21",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2023-08-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "ea3ec9dc6fe3edb8525060163c8102f95f2f8894",
+   "path": "ukpga/1994/22",
+   "in_force": "2024-02-22",
+   "corrects": "ukpga/1994/22 2024-02-22..2025-03-20",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2024-02-22, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "ffd54cb35efbdc433bf21d3355b0a5dbfe1e96d2",
+   "path": "ukpga/1994/22",
+   "in_force": "2025-03-21",
+   "corrects": "ukpga/1994/22 2025-03-21..2025-03-31",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2025-03-21, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "9a9c732634162d73824ad40f78cff44a110d1b42",
+   "path": "ukpga/1994/22",
+   "in_force": "2025-04-01",
+   "corrects": "ukpga/1994/22 2025-04-01..2026-03-17",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2025-04-01, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "a458dfb657c5a67bcb3c2045ae90663ccc789b6f",
+   "path": "ukpga/1994/22",
+   "in_force": "2026-03-18",
+   "corrects": "ukpga/1994/22 2026-03-18..2026-07-14",
+   "supersedes": "none",
+   "reason": "earlier version found later: the text legislation.gov.uk publishes as in force from 2026-03-18, which this history did not hold",
+   "batch": "backfill-2026-12-14"
+  },
+  {
+   "commit": "48080690c8e79e97700d9be27fdf10f9a9196356",
+   "path": "ukpga/1994/22",
+   "in_force": "2026-07-15",
+   "corrects": "ukpga/1994/22 2026-07-15..",
+   "supersedes": "3a85f736cf1a05e37648fd5890ff0bcfb508a3bb",
+   "reason": "the text in force now, restored at the tip after the corrections to earlier versions",
+   "batch": "backfill-2026-12-14"
   }
  ]
 }
