@@ -163,3 +163,16 @@ legalize-uk. It adds:
 - **28 October 2026.** The repository was made public, then made private on the user's instruction. This file was
   added in a commit of its own, so that the commits already published, which other repositories refer to, keep their
   hashes. A full rebuild puts this file in the documentation commit.
+
+<!-- backfill-2026-12-14: begin -->
+## Earlier versions found later, and statutory instruments added (14 December 2026)
+
+Sources: legislation.gov.uk only. For each instrument the build read its contents page (`/<instrument>/contents/data.xml`, whose `hasVersion` links list its point-in-time versions), every listed version as one document (`/<instrument>/<date>/data.xml`, and `/made/data.xml` for a statutory instrument's text as made), and every page of its changes register (`/changes/affected/<instrument>/data.feed?results-count=500&page=<p>`). 1,084 pages were read on 14 December 2026, with up to 3 connections and at most 3 requests a second; each page's sha256 is in [`data/backfill-2026-12-14-sources.tsv`](data/backfill-2026-12-14-sources.tsv).
+
+- **Text.** Each version is split into one file per provision, in the layout and format of the Acts already here (the same render, checked against this history's own files for the Finance Act 2003, the Civil Procedure Rules 1998 and the Stamp Duty Land Tax (Temporary Relief) Act 2020, all files equal).
+- **New instruments** (11): one commit per version, oldest first, dated noon Europe/London of the version's day (`In-force:`), with `Made:`, `Source:` and an `Affecting:` trailer for each instrument the changes register dates to that day. An instrument's text as made is its first commit, dated the day it was made.
+- **Back-fills** (1): each earlier version is a commit with `Kind: correction`, a closed range `Corrects: <path> <from>..<day before the next version>` and `Supersedes: none` (the history held no text for those days). A last correction restores the current text exactly as it was (`Corrects: <path> <from>..`, `Supersedes:` the commit that added it), so the files at the tip are unchanged. [`data/date-corrections.json`](data/date-corrections.json) lists them.
+- **Versions with the same words** as the version before (19 of them, where only the date of the point-in-time version changes) make no commit; the version before covers their days.
+- **Identities and dates.** Author and committer are `Lexifina <united-kingdom-law@lexifina.com>`; the author date is noon Europe/London of the `In-force:` day, the committer date one second after the parent's.
+- **Checks.** Every version committed was read back by date, on its day and on the day before, with the rule of `tools/ukhistory.py on`, and compared with the text rendered from the saved page: all equal. Sampled files were also compared with legislation.gov.uk's per-provision XML.
+<!-- backfill-2026-12-14: end -->
