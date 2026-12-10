@@ -104,14 +104,13 @@ changed there.
 
 ## What an AI model did
 
-This repository was built on 28 October 2026 in **Claude Code**, Anthropic's coding tool, by the model **Claude Opus
-5.5** (model id `claude-opus-5-5`), working from a goal set by the user at Lexifina. The goal was to build a git
+This repository was built on 28 October 2026 by an AI model, working from a goal set by the user at Lexifina. The goal was to build a git
 history of UK law with proper dates, after researching projects such as c3e/grundgesetz, using the data Lexifina
 already had, with a public repository and a reader on lexifina.com.
 
 The model:
 
-- **Researched the prior art.** It did this with a research sub-agent of the same model, which read the
+- **Researched the prior art.** It did this with the same model, which read the
   repositories, their commits through the GitHub API, and legislation.gov.uk's documentation. The findings are in
   the next section.
 - **Read the legislation.gov.uk XML** to work out how versions, changes and dates are recorded.
