@@ -27,8 +27,8 @@ Archives under the Open Government Licence v3.0. Nothing was typed in, summarise
 | The changes register for each instrument | `https://www.legislation.gov.uk/changes/affected/<instrument>/data.feed?results-count=500&page=<p>` | 3 |
 | Each instrument's introduction, for its title and its enacted, made, laid and in-force dates | `…/<instrument>/introduction/data.xml` | 11 |
 
-The data was retrieved on 28 October 2026, at about two requests a second. The repository has since moved
-to `lexifina/uk-law-history`, and later builds name that address.
+The data was retrieved on 28 October 2026, at about two requests a second. The repository has since moved to
+`lexifina/uk-law-history`, and later builds name that address.
 
 ## The build, step by step
 
@@ -154,7 +154,7 @@ legalize-uk. It adds:
 
 - **28 October 2026.** A later commit added `tools/ukhistory.py on <date> <path>`, which reads a provision on a date
   by its `In-force` trailer, so the answer does not depend on the reader's time zone. It also made `repo` refuse a
-  non-empty directory, because running it twice had added a second copy of the history.
+  non-empty directory, because running it twice had added a second copy of the history. The repository moved from a personal account to the `lexifina` organisation the same day.
 - **28 October 2026.** The repository was made public. This file was added in a commit of its own, so that the
   commits already published, which other repositories refer to, keep their hashes. A full rebuild puts this file in
   the documentation commit.
