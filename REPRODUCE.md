@@ -162,7 +162,7 @@ legalize-uk. It adds:
 <!-- backfill-2026-12-14: begin -->
 ## Earlier versions found later, and statutory instruments added (14 December 2026)
 
-Sources: legislation.gov.uk only. Each page's sha256 is in [`data/backfill-2026-12-14-sources.tsv`](data/backfill-2026-12-14-sources.tsv).
+Sources: legislation.gov.uk only.
 
 - **Text.** Each version is split into one file per provision, in the layout and format of the Acts already here (the same render, checked against this history's own files for the Finance Act 2003, the Civil Procedure Rules 1998 and the Stamp Duty Land Tax (Temporary Relief) Act 2020, all files equal).
 - **New instruments** (26): one commit per version, oldest first, dated noon Europe/London of the version's day (`In-force:`), with `Made:`, `Source:` and an `Affecting:` trailer for each instrument the changes register dates to that day. An instrument's text as made is its first commit, dated the day it was made.
